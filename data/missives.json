@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07",
+  "exemple": true,
+  "themes": {
+    "auto-marche": {
+      "texte": "Novembre affiche +13 % de voitures neuves immatriculées en France, soit environ 150 200 véhicules. Attention à l'effet calendrier : il y avait un jour ouvré de plus qu'en novembre 2025. À nombre de jours égal, la hausse retombe à 7,3 %.\nLa vraie dynamique vient des particuliers : +31,4 %, et ils représentent désormais 57,6 % du marché contre 49,5 % un an plus tôt. Les sociétés ne progressent que de 2,4 % en brut et reculent de 2,7 % à jours égaux. Les ventes tactiques, celles des marques et des concessions, continuent de baisser.\nÀ lui seul, Tesla explique environ 7 600 des quelque 17 300 immatriculations supplémentaires du mois.",
+      "sources": [
+        {"nom": "Auto Infos", "url": "https://www.auto-infos.fr/article/automobile-les-particuliers-reprennent-le-pouvoir-sur-le-marche-francais.294646"},
+        {"nom": "Économie Matin", "url": "https://www.economiematin.fr/?p=245400"},
+        {"nom": "Journal de l'Automobile", "url": "https://journalauto.com/constructeurs/les-10-points-marquants-du-marche-automobile-en-novembre-2026-lelectrique-domine-lhybride/"}
+      ]
+    },
+    "stellantis": {
+      "texte": "En voitures particulières, Stellantis gagne 7,68 % en novembre, à 32 850 unités, porté surtout par Citroën et Fiat.\nMais en ajoutant les utilitaires, le groupe fait presque du surplace : +0,59 % à 41 236 unités, quand l'ensemble des véhicules légers progresse de 9,1 %.\nÀ surveiller : la répartition par canal de vente du groupe pour novembre n'est pas encore publiée. Pour mémoire, au premier trimestre 2026, Stellantis était le constructeur qui recourait le plus aux immatriculations tactiques en volume.",
+      "sources": [
+        {"nom": "Zonebourse via Tradingsat", "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-focus-sur-le-marche-automobile-francais-en-novembre-1174691.html"},
+        {"nom": "Idéal Investisseur", "url": "https://www.ideal-investisseur.fr/actions-b/marche-auto-en-novembre-renault-recule-de-59-et-stellantis-stagne/30625.html"},
+        {"nom": "Journal de l'Automobile", "url": "https://journalauto.com/data-center/stellantis-champion-2026-des-immatriculations-tactiques/"}
+      ]
+    },
+    "auto-normes": {
+      "texte": "Exemple : ici, votre missive détaillée sur les normes, comme Euro 7 ou la vignette Crit'Air, avec ce qui change concrètement et pour qui.",
+      "sources": []
+    },
+    "geopolitique": {
+      "texte": "Exemple : ici, votre missive géopolitique détaillée du jour, avec le contexte et plusieurs sources de points de vue différents.",
+      "sources": []
+    },
+    "economie": {
+      "texte": "Exemple : ici, votre missive économique détaillée, avec les chiffres expliqués simplement.",
+      "sources": []
+    },
+    "jeux-video": {
+      "texte": "Exemple : ici, votre missive jeux vidéo, avec les annonces officielles, les dates et les rumeurs vérifiées.",
+      "sources": []
+    }
+  },
+  "local": {
+    "vesoul": {
+      "titre": "Vesoul et environs",
+      "communes": ["vesoul", "chariez", "noidans-les-vesoul", "echenoz-la-meline", "vaivre-et-montoille", "montigny-les-vesoul", "frotey-les-vesoul", "navenne", "pusey", "quincey"],
+      "texte": "Exemple : ici, les nouvelles de Vesoul et des villages autour, préparées chaque nuit.",
+      "sources": []
+    }
+  },
+  "bonneNouvelle": "Malgré la grisaille, le hibou a déniché une bonne nouvelle : les particuliers reviennent en concession, et c'est bon signe pour les usines.",
+  "formule": "Que votre café soit chaud et votre journée légère comme une plume."
+}
