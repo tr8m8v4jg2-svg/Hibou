@@ -59,11 +59,11 @@ function ciel(id, aube) {
 const ETOILES = '<g fill="#fff"><circle cx="30" cy="40" r="1.2"/><circle cx="90" cy="90" r=".9"/><circle cx="150" cy="30" r="1.3"/><circle cx="215" cy="70" r="1"/><circle cx="330" cy="120" r=".8"/><circle cx="60" cy="150" r="1"/><circle cx="250" cy="150" r=".9"/><circle cx="175" cy="120" r="1.1"/><path d="M118 52 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z" fill="#fac775" opacity=".9"/></g>';
 const LUNE = '<circle cx="320" cy="60" r="46" fill="url(#halo)"/><path d="M326 40 a22 22 0 1 0 11 41 a17 17 0 1 1 -11 -41z" fill="#fff6d8"/>';
 const HALO = '<radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4" stop-opacity=".85"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient>';
+const COLLINES = (y, h) => `<path d="M0 ${y + 60} C70 ${y + 32} 130 ${y + 44} 190 ${y + 28} C260 ${y + 12} 320 ${y + 36} 390 ${y + 24} L390 ${h} L0 ${h}z" fill="#3a2550"/>`;
 function chateau(y, couleur) {
   // Château original : donjon, tours, fenêtres éclairées, bannières aux couleurs de la maison.
   const f = '#ffcf73', b = 'var(--deep)';
   return `<g transform="translate(0 ${y})">
-  <path d="M0 120 C70 92 130 104 190 88 C260 72 320 96 390 84 L390 200 L0 200z" fill="#3a2550"/>
   <g fill="#120c26">
     <rect x="70" y="40" width="36" height="90"/><path d="M64 40 L88 4 L112 40z"/>
     <rect x="112" y="64" width="120" height="66"/>
@@ -78,18 +78,17 @@ function chateau(y, couleur) {
   <rect x="128" y="84" width="7" height="11" rx="3.5"/><rect x="200" y="84" width="7" height="11" rx="3.5"/><rect x="250" y="70" width="8" height="12" rx="4"/></g>
   <path d="M160 130 v-22 a12 12 0 0 1 24 0 v22z" fill="#2a1a10"/>
   <rect x="152" y="86" width="40" height="20" fill="${b}" opacity=".9"/><path d="M152 106 l10 8 l10 -8 l10 8 l10 -8" fill="${b}" opacity=".9"/>
-  <path d="M0 150 C90 130 200 155 390 132 L390 200 L0 200z" fill="#1c1236"/>
   </g>`;
 }
 function sceneMatin(hauteur = 300) {
   const aube = !nuit();
   return `<svg class="decor" viewBox="0 0 390 ${hauteur}" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>${ciel('cm', aube)}${HALO}</defs>
-  <rect width="390" height="${hauteur}" fill="url(#cm)"/>${ETOILES}${aube ? '' : LUNE}${chateau(hauteur - 175)}</svg>`;
+  <rect width="390" height="${hauteur}" fill="url(#cm)"/>${ETOILES}${aube ? '' : LUNE}${COLLINES(hauteur - 110, hauteur)}<g transform="translate(70 ${hauteur - 150}) scale(.72)">${chateau(0)}</g><path d="M0 ${hauteur - 40} C90 ${hauteur - 60} 200 ${hauteur - 35} 390 ${hauteur - 58} L390 ${hauteur} L0 ${hauteur}z" fill="#1c1236"/></svg>`;
 }
 function sceneArrivee() {
   const aube = !nuit();
   return `<svg class="decor" viewBox="0 0 390 844" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>${ciel('ca', aube)}${HALO}</defs>
-  <rect width="390" height="844" fill="url(#ca)"/>${ETOILES}<g transform="translate(0 110)">${ETOILES}</g>${LUNE}${chateau(660)}</svg>`;
+  <rect width="390" height="844" fill="url(#ca)"/>${ETOILES}<g transform="translate(0 110)">${ETOILES}</g>${LUNE}${COLLINES(700, 844)}${chateau(660)}<path d="M0 800 C90 780 200 805 390 782 L390 844 L0 844z" fill="#1c1236"/></svg>`;
 }
 const HIBOU_VOL = `<svg class="vol" viewBox="0 0 300 180" aria-hidden="true"><defs><linearGradient id="aile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8804c"/><stop offset="1" stop-color="#5e4123"/></linearGradient></defs>
 <g class="ailes"><path d="M142 54 C90 -10 20 0 -10 20 C30 18 55 30 70 42 C40 38 22 50 10 62 C50 54 80 60 110 70z" fill="url(#aile)"/>
@@ -139,7 +138,8 @@ function pageAccueil() {
     d.suivreVille = coche('suivre'); d.voix = coche('voix'); d.enfants = coche('enfants');
     const err = $('#err');
     if (!d.prenom) { err.textContent = 'Indiquez un prénom.'; err.hidden = false; return; }
-    if (!d.ville) { err.textContent = 'Choisissez votre ville dans la liste.'; err.hidden = false; return; }
+    if (!d.ville && $('#ville').value.trim().length > 1) d.ville = { nom: $('#ville').value.trim().replace(/\s*\(.*$/, ''), cp: '' };
+    if (!d.ville) { err.textContent = 'Indiquez votre ville.'; err.hidden = false; return; }
     R = d; ecrire(R); aller('maison');
   };
 }
@@ -199,7 +199,7 @@ function pageGrimoire() {
   <textarea id="prec" maxlength="400" aria-label="Mes précisions pour le hibou" placeholder="Je travaille dans l'automobile, je veux les chiffres par canal de vente.">${esc(R.precisions)}</textarea>
   <p class="famille">⚜ Mon logis</p>
   <label for="ville">Ma ville habituelle</label>
-  <input type="text" id="ville" autocomplete="off" value="${esc(R.ville.nom + ' (' + R.ville.cp + ')')}">
+  <input type="text" id="ville" autocomplete="off" value="${esc(R.ville.nom + (R.ville.cp ? ' (' + R.ville.cp + ')' : ''))}">
   <div class="suggestions" id="sugg"></div>
   ${inter('suivre', 'Suivre ma ville automatiquement', 'Seul le nom de la ville est noté, pour la météo et les infos locales.', R.suivreVille)}
   ${inter('voix', 'Lecture à voix haute', 'Le hibou lit ses missives quand vous décachetez sa lettre.', R.voix)}
@@ -223,7 +223,8 @@ function pageGrimoire() {
   $('#sceller').onclick = () => {
     const e = $('#err');
     if (!choix.size) { e.textContent = 'Choisissez au moins un thème.'; e.hidden = false; return; }
-    if (!ville) { e.textContent = 'Choisissez votre ville dans la liste.'; e.hidden = false; return; }
+    if (!ville && $('#ville').value.trim().length > 1) ville = { nom: $('#ville').value.trim().replace(/\s*\(.*$/, ''), cp: '' };
+    if (!ville) { e.textContent = 'Indiquez votre ville.'; e.hidden = false; return; }
     R = { ...R, themes: FAMILLES.flatMap(f => f[1].map(x => x[0])).filter(id => choix.has(id)), precisions: $('#prec').value.trim(), ville,
       suivreVille: coche('suivre'), voix: coche('voix'), enfants: coche('enfants') };
     ecrire(R); aller('matin');
@@ -249,6 +250,7 @@ async function ouSuisJe() {
   return { nom: 'votre position', lat: p.lat, lon: p.lon, ici: true };
 }
 async function meteo(v) {
+  if (v.lat == null) throw new Error('sans coordonnées');
   const m = await json(`https://api.open-meteo.com/v1/forecast?latitude=${v.lat}&longitude=${v.lon}&current=temperature_2m,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&hourly=precipitation_probability,temperature_2m&forecast_days=1&timezone=auto`);
   const t = Math.round(m.current.temperature_2m), max = Math.round(m.daily.temperature_2m_max[0]), min = Math.round(m.daily.temperature_2m_min[0]);
   const pluie = m.daily.precipitation_probability_max[0] ?? 0, vent = Math.round(m.current.wind_speed_10m);
