@@ -1,2 +1,5 @@
 # Hibou
-Hibou - votre hibou du matin. Une création de Joris, avec Claude.
+
+Chaque matin, votre hibou vous apporte les nouvelles du monde.
+
+Joris by Claude
