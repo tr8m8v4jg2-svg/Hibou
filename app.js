@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '0.26120701';
+const APP_VERSION = '0.26121301';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
@@ -32,7 +32,7 @@ const blasonSVG = (m, taille = 74) => `<svg width="${taille}" height="${taille *
 /* ---------- Réglages (sur ce téléphone pour l'instant) ---------- */
 const CLE = 'hibou.reglages';
 function lire() { try { return JSON.parse(localStorage.getItem(CLE)) || null; } catch (e) { return null; } }
-function ecrire(r) { try { localStorage.setItem(CLE, JSON.stringify(r)); } catch (e) {} }
+function ecrire(r) { try { localStorage.setItem(CLE, JSON.stringify(r)); } catch (e) {} envoyerPlusTard(); }
 let R = lire();
 
 /* ---------- Outils ---------- */
@@ -100,6 +100,85 @@ const HIBOU_VOL = `<svg class="vol" viewBox="0 0 300 180" aria-hidden="true"><de
 <circle cx="-10" cy="-17" r="2.4" fill="#fff"/><circle cx="16" cy="-17" r="2.4" fill="#fff"/><path d="M-4 -4 L0 6 L4 -4z" fill="#ef9f27"/>
 <g transform="translate(-26 46) rotate(-8)"><rect width="52" height="34" rx="2" fill="#f6ead0" stroke="#c9a76a"/><path d="M0 0 L26 18 L52 0" fill="none" stroke="#c9a76a"/><circle cx="26" cy="20" r="7" fill="var(--deep)"/></g></g></svg>`;
 
+/* ---------- Compte (Firebase, sans bibliothèque) ---------- */
+const FB = { apiKey: 'AIzaSyDG8t0WFwI6PZ7nxK7rGV3n8rLJIhxsrcc', projectId: 'hibou-83edf' };
+const CLE_S = 'hibou.session';
+let S = (() => { try { return JSON.parse(localStorage.getItem(CLE_S)) || null; } catch (e) { return null; } })();
+const garderS = s => { S = s; try { s ? localStorage.setItem(CLE_S, JSON.stringify(s)) : localStorage.removeItem(CLE_S); } catch (e) {} };
+const FB_ERR = { EMAIL_EXISTS: "Cette adresse a déjà un compte : touchez « J'ai déjà un compte ».", INVALID_LOGIN_CREDENTIALS: 'E-mail ou mot de passe incorrect.', INVALID_PASSWORD: 'E-mail ou mot de passe incorrect.', EMAIL_NOT_FOUND: 'E-mail ou mot de passe incorrect.', WEAK_PASSWORD: 'Mot de passe trop court (6 caractères minimum).', INVALID_EMAIL: 'Adresse e-mail invalide.', TOO_MANY_ATTEMPTS_TRY_LATER: 'Trop d\'essais : réessayez dans quelques minutes.', MISSING_PASSWORD: 'Saisissez le mot de passe.', USER_DISABLED: 'Ce compte est désactivé.' };
+async function fbPost(url, body) {
+  let r; try { r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); } catch (e) { throw new Error('Pas de connexion internet.'); }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { const code = ((j.error && j.error.message) || '').split(' ')[0]; throw new Error(FB_ERR[code] || 'Erreur de connexion (' + (code || r.status) + ').'); }
+  return j;
+}
+const idt = (chemin, corps) => fbPost('https://identitytoolkit.googleapis.com/v1/accounts:' + chemin + '?key=' + FB.apiKey, corps);
+const jeton = (j, s = {}) => ({ ...s, uid: j.localId || j.user_id || s.uid, email: j.email || s.email, idToken: j.idToken || j.id_token, refresh: j.refreshToken || j.refresh_token || s.refresh, exp: Date.now() + (+(j.expiresIn || j.expires_in) || 3600) * 1000 });
+async function jetonValide() {
+  if (!S) throw new Error('Non connecté');
+  if (S.idToken && Date.now() < S.exp - 60000) return S;
+  const j = await fbPost('https://securetoken.googleapis.com/v1/token?key=' + FB.apiKey, { grant_type: 'refresh_token', refresh_token: S.refresh });
+  garderS(jeton(j, S)); return S;
+}
+const docUrl = uid => `https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/utilisateurs/${uid}`;
+async function lireCompte() {
+  const s = await jetonValide();
+  const r = await fetch(docUrl(s.uid), { headers: { Authorization: 'Bearer ' + s.idToken } });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('Lecture impossible (' + r.status + ').');
+  const d = await r.json();
+  try { return JSON.parse(d.fields.reglages.stringValue); } catch (e) { return null; }
+}
+let envoiT = null;
+function envoyerPlusTard() { if (!S) return; clearTimeout(envoiT); envoiT = setTimeout(() => envoyerCompte().catch(() => {}), 800); }
+async function envoyerCompte() {
+  if (!S || !R) return;
+  const s = await jetonValide();
+  await fetch(docUrl(s.uid), { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ fields: { reglages: { stringValue: JSON.stringify(R) }, maj: { timestampValue: new Date().toISOString() } } }) });
+}
+function pageConnexion() {
+  let creer = false;
+  const rendre = () => {
+    $('#app').innerHTML = `${marque()}
+    <div class="centre" style="margin-top:22px">${HIBOU_SVG}<h2 style="margin-top:8px">${creer ? 'Entrez au château' : 'Bon retour au château'}</h2>
+    <p class="muted petit" style="margin-top:6px;line-height:1.5">${creer ? 'Créez votre compte : vos réglages vous suivront sur tous vos appareils.' : 'Connectez-vous pour retrouver votre maison et votre grimoire.'}</p></div>
+    <label for="mail">Adresse e-mail</label><input type="text" id="mail" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false">
+    <label for="mdp">Mot de passe${creer ? ' (6 caractères minimum)' : ''}</label><input type="password" id="mdp" autocomplete="${creer ? 'new-password' : 'current-password'}">
+    <p class="erreur" id="err" hidden></p>
+    <button class="btn btn-or" id="go" style="margin-top:22px">${creer ? 'Créer mon compte' : 'Se connecter'}</button>
+    <button class="btn btn-lien" id="bascule" style="margin-top:8px">${creer ? "J'ai déjà un compte" : 'Créer un compte'}</button>
+    ${creer ? '' : '<button class="btn btn-lien" id="oubli">Mot de passe oublié</button>'}
+    <p class="note centre">Votre adresse sert uniquement à vous reconnecter. Hibou n'envoie aucune publicité.</p>
+    <p class="signature">Joris by Claude</p>`;
+    const err = m => { const e = $('#err'); e.textContent = m; e.hidden = false; };
+    $('#bascule').onclick = () => { creer = !creer; rendre(); };
+    const o = $('#oubli'); if (o) o.onclick = async () => {
+      const mail = $('#mail').value.trim(); if (!mail) return err('Indiquez votre adresse e-mail, puis touchez à nouveau « Mot de passe oublié ».');
+      try { await idt('sendOobCode', { requestType: 'PASSWORD_RESET', email: mail }); err('Un e-mail vous a été envoyé pour choisir un nouveau mot de passe.'); } catch (e) { err(e.message); }
+    };
+    $('#go').onclick = async () => {
+      const email = $('#mail').value.trim(), password = $('#mdp').value, b = $('#go');
+      if (!email || !password) return err('Indiquez votre adresse e-mail et votre mot de passe.');
+      b.disabled = true; b.textContent = 'Le pont-levis s\'abaisse…';
+      try {
+        garderS(jeton(await idt(creer ? 'signUp' : 'signInWithPassword', { email, password, returnSecureToken: true })));
+        const distant = await lireCompte().catch(() => null);
+        if (distant) { R = distant; try { localStorage.setItem(CLE, JSON.stringify(R)); } catch (e) {} }
+        else if (R) await envoyerCompte().catch(() => {});
+        location.hash = ''; afficher();
+      } catch (e) { err(e.message); b.disabled = false; b.textContent = creer ? 'Créer mon compte' : 'Se connecter'; }
+    };
+  };
+  rendre();
+}
+function deconnexion() { garderS(null); R = null; try { localStorage.removeItem(CLE); } catch (e) {} location.hash = ''; afficher(); }
+// Au démarrage : on récupère les réglages du compte s'ils sont plus récents (autre appareil).
+async function synchroDepart() {
+  if (!S) return;
+  try { const d = await lireCompte(); if (d && JSON.stringify(d) !== JSON.stringify(R)) { const vu = R && R.vuLe; R = { ...d, vuLe: vu || d.vuLe }; try { localStorage.setItem(CLE, JSON.stringify(R)); } catch (e) {} } } catch (e) {}
+}
+
 /* ---------- Navigation ---------- */
 function aller(page) { location.hash = page; }
 window.addEventListener('hashchange', afficher);
@@ -108,6 +187,7 @@ function afficher() {
   arreterVoix(); appliquerMaison();
   const main = $('#app'); main.className = '';
   const p = location.hash.slice(1);
+  if (!S) return pageConnexion();
   if (!R) return pageAccueil();
   if (!R.maison || p === 'maison') return pageMaison();
   if (!R.themes || !R.themes.length || p === 'grimoire') return pageGrimoire();
@@ -208,6 +288,7 @@ function pageGrimoire() {
   <button class="sceller" id="sceller">Sceller ✦</button>
   <button class="lien-livre" id="maison">Changer de maison (${esc(MAISONS[R.maison].nom)})</button>
   <button class="lien-livre" id="partager">Partager le sortilège</button>
+  <button class="lien-livre" id="sortir">Se déconnecter${S && S.email ? ' (' + esc(S.email) + ')' : ''}</button>
   <p class="signature">Joris by Claude · version ${APP_VERSION}</p>
   </div></div></div>`;
   const nb = () => { $('#nb').textContent = `${choix.size} thème${choix.size > 1 ? 's' : ''}`; };
@@ -220,6 +301,7 @@ function pageGrimoire() {
   let ville = R.ville; champVille(v => { ville = v; });
   $('#maison').onclick = () => aller('maison');
   $('#partager').onclick = () => aller('partage');
+  $('#sortir').onclick = deconnexion;
   $('#sceller').onclick = () => {
     const e = $('#err');
     if (!choix.size) { e.textContent = 'Choisissez au moins un thème.'; e.hidden = false; return; }
@@ -433,3 +515,4 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
 if ('speechSynthesis' in window) { try { speechSynthesis.getVoices(); } catch (e) {} }
 document.addEventListener('input', () => { const e = $('#err'); if (e) e.hidden = true; });
 afficher();
+synchroDepart();

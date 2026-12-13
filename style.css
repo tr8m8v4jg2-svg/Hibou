@@ -83,8 +83,8 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 @keyframes vacille{from{opacity:.75;transform:scaleY(.92)}to{opacity:1;transform:scaleY(1.06)}}
 /* ---- Formulaires ---- */
 label{display:block;font-size:13px;color:var(--lavande);margin-top:16px}
-input[type=text]{width:100%;margin-top:6px;background:var(--violet);border:1px solid transparent;border-radius:12px;padding:13px 14px;color:var(--clair);font:inherit;font-size:16px}
-input[type=text]:focus{outline:none;border-color:var(--or)}
+input[type=text],input[type=password]{width:100%;margin-top:6px;background:var(--violet);border:1px solid transparent;border-radius:12px;padding:13px 14px;color:var(--clair);font:inherit;font-size:16px}
+input[type=text]:focus,input[type=password]:focus{outline:none;border-color:var(--or)}
 .suggestions button{display:block;width:100%;text-align:left;padding:10px 14px;border-bottom:1px solid var(--violet2);font-size:15px}
 .inter{display:flex;gap:14px;align-items:flex-start;margin-top:18px}
 .inter div{flex:1}
