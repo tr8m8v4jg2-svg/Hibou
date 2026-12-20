@@ -1,0 +1,27 @@
+{
+  "_note": "Lecteurs dont les missives sont rédigées en détail chaque nuit. Le fichier de lecture est lu à voix haute par le raccourci de l'iPhone.",
+  "lecteurs": [
+    {
+      "prenom": "Joris",
+      "fichier": "joris-9f90bca4.txt",
+      "maison": "aube",
+      "ville": {
+        "nom": "Chariez",
+        "cp": "70000",
+        "lat": 47.62,
+        "lon": 6.09
+      },
+      "reveil": "04:30",
+      "enfants": true,
+      "themes": [
+        "geopolitique",
+        "economie",
+        "auto-marche",
+        "stellantis",
+        "auto-normes",
+        "jeux-video"
+      ],
+      "precisions": "Travaille dans l'automobile. Veut les chiffres détaillés, avec la répartition par canal de vente (particuliers, sociétés, ventes tactiques) et les comparaisons à nombre de jours ouvrés égal."
+    }
+  ]
+}
