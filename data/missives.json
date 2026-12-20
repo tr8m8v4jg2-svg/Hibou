@@ -1,48 +1,133 @@
 {
-  "date": "2026-12-07",
-  "exemple": true,
+  "date": "2026-12-21",
+  "exemple": false,
   "themes": {
-    "auto-marche": {
-      "texte": "Novembre affiche +13 % de voitures neuves immatriculées en France, soit environ 150 200 véhicules. Attention à l'effet calendrier : il y avait un jour ouvré de plus qu'en novembre 2025. À nombre de jours égal, la hausse retombe à 7,3 %.\nLa vraie dynamique vient des particuliers : +31,4 %, et ils représentent désormais 57,6 % du marché contre 49,5 % un an plus tôt. Les sociétés ne progressent que de 2,4 % en brut et reculent de 2,7 % à jours égaux. Les ventes tactiques, celles des marques et des concessions, continuent de baisser.\nÀ lui seul, Tesla explique environ 7 600 des quelque 17 300 immatriculations supplémentaires du mois.",
+    "geopolitique": {
+      "texte": "Ukraine : Moscou et Kiev ont confirmé cette semaine qu'ils observeraient trois trêves pendant les fêtes, à Noël, au Nouvel An et au Noël orthodoxe début janvier. Vendredi 18 décembre, Volodymyr Zelensky a estimé que ces pauses donnaient une vraie chance d'aboutir à un cessez-le-feu durable, à condition que la Russie le veuille. Il dit en avoir parlé avec Donald Trump.\nSur le terrain, les frappes continuent. Kiev revendique une attaque contre la raffinerie d'Ilsky, dans la région de Krasnodar, dans la nuit de vendredi. Côté russe, un décret publié le 18 décembre porte l'effectif autorisé des forces armées à 2 443 830 personnes, dont 1 552 700 militaires : c'est la cinquième hausse de l'année.\nAutre signal à Kiev : Valeri Zaloujny, ancien chef des armées et rival politique de Zelensky, a démissionné de son poste d'ambassadeur au Royaume-Uni.\nProche-Orient : le ministre français des Affaires étrangères, Jean-Noël Barrot, effectue une visite de 48 heures en Israël pour renouer le dialogue avec le nouveau gouvernement de Gadi Eisenkot, sans condition préalable selon Le Monde. Washington a de son côté approuvé une vente d'armes à Israël d'environ 7 milliards de dollars ; une sénatrice démocrate reproche à la Maison-Blanche d'avoir attendu la fin de la session parlementaire pour l'annoncer.\nEn Jordanie, neuf condamnés pour terrorisme ont été exécutés, dont trois liés à l'attaque d'une église orthodoxe en octobre ; c'est la vague la plus importante depuis près de dix ans dans le royaume.",
       "sources": [
-        {"nom": "Auto Infos", "url": "https://www.auto-infos.fr/article/automobile-les-particuliers-reprennent-le-pouvoir-sur-le-marche-francais.294646"},
-        {"nom": "Économie Matin", "url": "https://www.economiematin.fr/?p=245400"},
-        {"nom": "Journal de l'Automobile", "url": "https://journalauto.com/constructeurs/les-10-points-marquants-du-marche-automobile-en-novembre-2026-lelectrique-domine-lhybride/"}
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-espere-un-cessez-le-feu-grace-aux-treves-poutine-accroit-les-effectifs-de-larmee-russe-le-point-sur-la-nuit-21e5f616-fb61-11f1-ac39-07ca3283b1bc"
+        },
+        {
+          "nom": "LaPresse",
+          "url": "https://ma.lapresse.it/etranger/2026/12/18/ukraine-zelensky-la-treve-de-noel-une-occasion-pour-un-cessez-le-feu-permanent/"
+        },
+        {
+          "nom": "Le Monde (via Presse Évasion, 19 décembre)",
+          "url": "https://www.presse-evasion.fr/article/revue-presse-19-12-2026"
+        },
+        {
+          "nom": "Le Monde (Jordanie)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+        }
+      ]
+    },
+    "economie": {
+      "texte": "La Banque de France a revu ses projections à la baisse le 18 décembre. La croissance ne serait que de 0,2 pour cent en 2026 (contre 0,4 attendu auparavant) et d'environ 0,5 pour cent en 2027, alors qu'elle tablait sur 0,9 en septembre. La reprise viendrait ensuite : 1 pour cent en 2028, 1,2 en 2029.\nL'inflation remonterait à 2,9 pour cent en 2027, contre 1,9 prévu jusque-là, avant de refluer à 2,1 en 2028. En cause : la persistance du choc énergétique lié au conflit au Moyen-Orient, qui renchérit pétrole et gaz et rogne le pouvoir d'achat, et la hausse des taux longs qui freine l'investissement. Le chômage culminerait à 8,4 pour cent en 2027.\nCôté finances publiques, la banque centrale prévoit un déficit de 5,5 pour cent du PIB en 2026 et 5,4 en 2027, au-dessus des 5 pour cent visés par le gouvernement. Son gouverneur, Emmanuel Moulin, juge cet objectif encore atteignable avec une vigilance constante, et écarte tout risque de spirale inflationniste. L'Insee, de son côté, voit le PIB progresser de 0,3 pour cent au quatrième trimestre, puis de 0,1 pour cent seulement aux deux premiers trimestres 2027.\nDans les entreprises, BFM Business annonce la liquidation judiciaire probable du BHV, avec 660 salariés licenciés.\nEnfin, Le Monde décrit des grands patrons du CAC 40 encore en quête d'un candidat qui leur convienne pour la présidentielle de 2027.",
+      "sources": [
+        {
+          "nom": "Banque de France",
+          "url": "https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026"
+        },
+        {
+          "nom": "Boursorama (AFP)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/avec-une-croissance-de-0-5-et-un-deficit-de-5-4-la-banque-de-france-revoit-ses-previsions-pour-l-annee-2027-02350ef282be09d8e760b727660670f7"
+        },
+        {
+          "nom": "24matins",
+          "url": "https://www.24matins.fr/croissance-deficit-inflation-lalerte-plus-nette-de-la-banque-de-france-1426175"
+        },
+        {
+          "nom": "Presse Évasion (BFM Business, Le Monde)",
+          "url": "https://www.presse-evasion.fr/article/revue-presse-20-12-2026"
+        }
       ]
     },
     "stellantis": {
-      "texte": "En voitures particulières, Stellantis gagne 7,68 % en novembre, à 32 850 unités, porté surtout par Citroën et Fiat.\nMais en ajoutant les utilitaires, le groupe fait presque du surplace : +0,59 % à 41 236 unités, quand l'ensemble des véhicules légers progresse de 9,1 %.\nÀ surveiller : la répartition par canal de vente du groupe pour novembre n'est pas encore publiée. Pour mémoire, au premier trimestre 2026, Stellantis était le constructeur qui recourait le plus aux immatriculations tactiques en volume.",
+      "texte": "Semaine noire en Bourse pour Stellantis. Le titre a perdu environ 72 pour cent depuis janvier, et 90 pour cent depuis son sommet de mars 2024. Mercredi 16 décembre, la capitalisation du groupe est passée sous celle de Renault, alors que Stellantis a vendu 5,5 millions de véhicules en 2025 contre 2,34 millions pour Renault. Lundi 14, l'action avait déjà chuté de 6 pour cent après l'annonce d'arrêts temporaires dans neuf usines nord-américaines en début d'année.\nJeudi 17 décembre au soir, le groupe a démenti formellement préparer une augmentation de capital, et contesté les rumeurs de retards de paiement aux fournisseurs, que Bloomberg évoquait pour au moins quatre d'entre eux. Le titre a repris 2,4 pour cent après ce communiqué. Les agences restent prudentes : Moody's (Baa3) et S&P (BBB moins) ont placé leur note sous perspective négative.\nCôté production, le groupe réduit la voilure. En Europe, l'objectif est de retirer plus de 800 000 véhicules de capacité annuelle d'ici 2030, sans fermer de site. Melfi, en Italie, s'arrête à partir d'aujourd'hui, 21 décembre, jusqu'au 10 février. Mirafiori passera à une seule équipe en janvier. En France, Sochaux supprime une demi-équipe de nuit et Rennes a connu de nombreuses périodes de chômage partiel cette année. Aux États-Unis, l'usine de Toledo, qui fabrique le Wrangler, sera à l'arrêt presque tout janvier.\nAntonio Filosa maintient l'objectif d'un flux de trésorerie industriel positif en 2027, que plusieurs analystes jugent désormais difficile à tenir. Il prendra en janvier la présidence de l'ACEA, qui réunit les constructeurs européens.",
       "sources": [
-        {"nom": "Zonebourse via Tradingsat", "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-focus-sur-le-marche-automobile-francais-en-novembre-1174691.html"},
-        {"nom": "Idéal Investisseur", "url": "https://www.ideal-investisseur.fr/actions-b/marche-auto-en-novembre-renault-recule-de-59-et-stellantis-stagne/30625.html"},
-        {"nom": "Journal de l'Automobile", "url": "https://journalauto.com/data-center/stellantis-champion-2026-des-immatriculations-tactiques/"}
+        {
+          "nom": "BFM Bourse",
+          "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-a-l-agonie-en-bourse-72-en-2026-stellantis-ecarte-une-increment-de-capital-et-le-titre-rebre-un-pue-1175891.html"
+        },
+        {
+          "nom": "Boursorama (AFP)",
+          "url": "https://www.boursorama.com/bourse/actualites/face-a-la-crise-stellantis-reduit-ses-capacites-de-production-e4a81e6a287631b4af64f38e2fbe88f7"
+        },
+        {
+          "nom": "MotorsActu",
+          "url": "https://motorsactu.com/stellantis-dement-augmentation-capital-rumeurs-marche-fournisseurs-decembre-2026"
+        },
+        {
+          "nom": "MotorsActu",
+          "url": "https://motorsactu.com/stellantis-filosa-couts-fixes-goldman-sachs-decembre-2026-bourse/"
+        }
       ]
     },
     "auto-normes": {
-      "texte": "Exemple : ici, votre missive détaillée sur les normes, comme Euro 7 ou la vignette Crit'Air, avec ce qui change concrètement et pour qui.",
-      "sources": []
-    },
-    "geopolitique": {
-      "texte": "Exemple : ici, votre missive géopolitique détaillée du jour, avec le contexte et plusieurs sources de points de vue différents.",
-      "sources": []
-    },
-    "economie": {
-      "texte": "Exemple : ici, votre missive économique détaillée, avec les chiffres expliqués simplement.",
-      "sources": []
+      "texte": "Le Parlement européen a adopté le 15 décembre sa position sur la révision des normes de CO2 des voitures et utilitaires légers neufs, par 363 voix pour, 189 contre et 102 abstentions. Le rapporteur est l'Italien Massimiliano Salini (PPE).\nL'objectif pour 2035 n'est plus une baisse de 100 pour cent des émissions moyennes, qui revenait à n'autoriser que des véhicules zéro émission, mais de 95 pour cent par rapport à 2021. La Commission proposait 90 pour cent. Les amendements pour revenir à 100 pour cent ou descendre à 75 pour cent ont été rejetés. L'étape de 2030 reste une baisse de 55 pour cent.\nPlusieurs souplesses s'ajoutent. Un constructeur pourra descendre à 87,5 pour cent s'il compense jusqu'à 7,5 points en utilisant de l'acier bas carbone produit dans l'Union. Les petites électriques européennes de 4,20 mètres maximum compteraient pour 1,4 véhicule dans le calcul, et les électriques très sobres pour 1,2. Certaines voitures roulant uniquement aux carburants renouvelables ou bas carbone pourraient être classées zéro émission, sous conditions.\nSelon l'ONG Transport et Environment, ce texte plafonnerait la part de l'électrique à 69 pour cent des ventes européennes en 2035.\nRien n'est encore définitif : le vote donne au Parlement un mandat pour négocier avec les États membres, qui n'ont pas encore de position commune. D'ici l'accord final, le règlement de 2023 continue de s'appliquer.",
+      "sources": [
+        {
+          "nom": "Journal de l'Automobile",
+          "url": "https://journalauto.com/industrie/industrie-automobile-le-parlement-europeen-confirme-lassouplissement-des-objectifs-co2-pour-2035/"
+        },
+        {
+          "nom": "L'Automobiliste",
+          "url": "https://lautomobiliste.fr/16/12/2026/voitures-thermiques-2035-vote-parlement-europeen/"
+        },
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/economie/transports/voiture/le-parlement-europeen-approuve-le-ralentissement-du-verdissement-des-voitures-la-fin-du-moteur-thermique-en-2035-seloigne-c470409e-f896-11f1-8d3c-6c4c1e8f88a2"
+        }
+      ]
     },
     "jeux-video": {
-      "texte": "Exemple : ici, votre missive jeux vidéo, avec les annonces officielles, les dates et les rumeurs vérifiées.",
-      "sources": []
+      "texte": "Rendez-vous demain, mardi 22 décembre à 15 heures, pour un Nintendo Direct entièrement consacré au film The Legend of Zelda. Réalisé par Wes Ball, avec Bo Bragason en Zelda et Benjamin Evan Ainsworth en Link, il doit sortir en salles le 30 avril 2027. Nintendo prévoit aussi un Metroid Direct le 7 janvier, centré sur Metroid Ravenous.\nIO Interactive, le studio danois de Hitman, a confirmé une suite à 007 First Light, avec Amazon MGM Studios, sans titre ni date pour l'instant. La version Switch 2 du premier épisode est attendue le 18 mars 2027.\nDu côté des reports, Tomb Raider Catalyst glisse à 2028 sur consoles, tout comme DokeV, de Pearl Abyss. À l'inverse, Mega Man Dual Override a une date : le 23 avril 2027, et Lords of the Fallen II arrive le 29 avril.\nValve a annulé l'édition de février 2027 du Steam Next Fest, le grand festival de démos de la plateforme.\nCôté succès, Persona 3 Reload a dépassé les 4 millions d'exemplaires vendus. Falcom annonce un remake en 3D de Trails in the Sky 3rd Chapter. Enfin, Xbox et Skydance travaillent sur un film Halo et une série Warcraft.\nPour les abonnés, Astro Bot et Mass Effect Édition Légendaire rejoignent le PS Plus Extra et Premium ce mois-ci, et des démos d'Ace Combat 8 et de Fate Extra Record sont disponibles.",
+      "sources": [
+        {
+          "nom": "S2PMag",
+          "url": "https://s2pmag.ch/actualite-jeu-video-du-20-decembre-2026-james-bond-prepare-son-retour-nintendo-devoilera-son-film-zelda-et-valve-revoit-sa-strategie/"
+        },
+        {
+          "nom": "Consoles Mag",
+          "url": "https://consolesmag.com/2026/12/20/l-actualite-jeu-video-quil-ne-fallait-pas-manquer-semaine-du-13-au-20-decembre-2026"
+        }
+      ]
     }
   },
   "local": {
     "vesoul": {
       "titre": "Vesoul et environs",
-      "communes": ["vesoul", "chariez", "noidans-les-vesoul", "echenoz-la-meline", "vaivre-et-montoille", "montigny-les-vesoul", "frotey-les-vesoul", "navenne", "pusey", "quincey"],
-      "texte": "Exemple : ici, les nouvelles de Vesoul et des villages autour, préparées chaque nuit.",
-      "sources": []
+      "communes": [
+        "vesoul",
+        "chariez",
+        "noidans-les-vesoul",
+        "navenne",
+        "echenoz-la-meline",
+        "frotey-les-vesoul",
+        "quincey",
+        "vaivre-et-montoille",
+        "pusey",
+        "port-sur-saone"
+      ],
+      "texte": "À Vesoul, il reste quatre soirs pour voir le spectacle de projection lumineuse « Franche-Contée » sur la façade de l'église Saint-Georges, visible jusqu'au 24 décembre. Vingt tableaux y font revivre les figures légendaires de la région, comme la Tante Arie ou la Vouivre.\nAu marché de Vesoul, les commerçants des Halles et de l'extérieur montent une nouvelle association pour animer le marché toute l'année et attirer une nouvelle clientèle ; leur première animation de Noël s'est tenue ce samedi.\nCôté météo, la journée de lundi s'annonce grise et humide, avec des températures bien au-dessus des normales de saison.",
+      "sources": [
+        {
+          "nom": "L'Est Républicain (via Titres Presse)",
+          "url": "https://www.titrespresse.com/32574302603/haute-saone-vesoul"
+        },
+        {
+          "nom": "L'Est Républicain (via Titres Presse)",
+          "url": "https://www.titrespresse.com/32872842603/haute-saone-vesoul"
+        },
+        {
+          "nom": "La Chaîne Météo",
+          "url": "https://www.lachainemeteo.be/meteo-france/ville-12025/previsions-meteo-vesoul-demain"
+        }
+      ]
     }
   },
-  "bonneNouvelle": "Malgré la grisaille, le hibou a déniché une bonne nouvelle : les particuliers reviennent en concession, et c'est bon signe pour les usines.",
-  "formule": "Que votre café soit chaud et votre journée légère comme une plume."
+  "bonneNouvelle": "Russie et Ukraine ont toutes deux confirmé qu'elles observeraient trois trêves pendant les fêtes, de Noël au Noël orthodoxe, et Kiev y voit une vraie chance d'aller vers un cessez-le-feu durable.",
+  "formule": "Que cette journée grise cache pour vous une petite étincelle dorée : un sourire, un café bien chaud et une idée lumineuse avant midi."
 }
