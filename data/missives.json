@@ -45,7 +45,7 @@
       ]
     },
     "stellantis": {
-      "texte": "Semaine noire en Bourse pour Stellantis. Le titre a perdu environ 72 pour cent depuis janvier, et 90 pour cent depuis son sommet de mars 2024. Mercredi 16 décembre, la capitalisation du groupe est passée sous celle de Renault, alors que Stellantis a vendu 5,5 millions de véhicules en 2025 contre 2,34 millions pour Renault. Lundi 14, l'action avait déjà chuté de 6 pour cent après l'annonce d'arrêts temporaires dans neuf usines nord-américaines en début d'année.\nJeudi 17 décembre au soir, le groupe a démenti formellement préparer une augmentation de capital, et contesté les rumeurs de retards de paiement aux fournisseurs, que Bloomberg évoquait pour au moins quatre d'entre eux. Le titre a repris 2,4 pour cent après ce communiqué. Les agences restent prudentes : Moody's (Baa3) et S&P (BBB moins) ont placé leur note sous perspective négative.\nCôté production, le groupe réduit la voilure. En Europe, l'objectif est de retirer plus de 800 000 véhicules de capacité annuelle d'ici 2030, sans fermer de site. Melfi, en Italie, s'arrête à partir d'aujourd'hui, 21 décembre, jusqu'au 10 février. Mirafiori passera à une seule équipe en janvier. En France, Sochaux supprime une demi-équipe de nuit et Rennes a connu de nombreuses périodes de chômage partiel cette année. Aux États-Unis, l'usine de Toledo, qui fabrique le Wrangler, sera à l'arrêt presque tout janvier.\nAntonio Filosa maintient l'objectif d'un flux de trésorerie industriel positif en 2027, que plusieurs analystes jugent désormais difficile à tenir. Il prendra en janvier la présidence de l'ACEA, qui réunit les constructeurs européens.",
+      "texte": "Semaine noire en Bourse pour Stellantis. Le titre a perdu environ 72 pour cent depuis janvier, et 90 pour cent depuis son sommet de mars 2024. Mercredi 16 décembre, la capitalisation du groupe est passée sous celle de Renault, alors que Stellantis a vendu 5,5 millions de véhicules en 2025 contre 2,34 millions pour Renault.\nJeudi 17 décembre au soir, le groupe a démenti formellement préparer une augmentation de capital, et contesté les rumeurs de retards de paiement aux fournisseurs, que Bloomberg évoquait pour au moins quatre d'entre eux. Le titre a repris 2,4 pour cent après ce communiqué.\nLe retard commercial se lit aussi dans les chiffres, selon Milano Finanza. En Europe, les immatriculations du groupe ont baissé de 8 pour cent en octobre, quand le marché montait de 3,4 pour cent ; sur dix mois, 1,68 million de véhicules (plus 3,5 pour cent, contre plus 6 pour le marché), et une part qui glisse de 14,7 à 14,4 pour cent. Fiat (plus 25,7) et Alfa Romeo (plus 26,1) tirent le groupe, Citroën gagne 11,1 pour cent, Peugeot perd 3,9. Aux États-Unis, 168 jours de stock chez les concessionnaires, contre environ 90 pour le secteur.\nCôté production, le groupe réduit la voilure. En Europe, l'objectif est de retirer plus de 800 000 véhicules de capacité annuelle d'ici 2030, sans fermer de site. Melfi, en Italie, s'arrête à partir d'aujourd'hui, 21 décembre, jusqu'au 10 février. En France, Sochaux supprime une demi-équipe de nuit. Aux États-Unis, l'usine de Toledo, qui fabrique le Wrangler, sera à l'arrêt presque tout janvier.\nAntonio Filosa maintient l'objectif d'un flux de trésorerie industriel positif en 2027, que plusieurs analystes jugent désormais difficile à tenir.",
       "sources": [
         {
           "nom": "BFM Bourse",
@@ -62,6 +62,10 @@
         {
           "nom": "MotorsActu",
           "url": "https://motorsactu.com/stellantis-filosa-couts-fixes-goldman-sachs-decembre-2026-bourse/"
+        },
+        {
+          "nom": "Milano Finanza",
+          "url": "https://www.milanofinanza.it/news/perche-stellantis-fatica-a-vendere-auto-202612171031592293"
         }
       ]
     },
@@ -111,7 +115,7 @@
         "pusey",
         "port-sur-saone"
       ],
-      "texte": "À Vesoul, il reste quatre soirs pour voir le spectacle de projection lumineuse « Franche-Contée » sur la façade de l'église Saint-Georges, visible jusqu'au 24 décembre. Vingt tableaux y font revivre les figures légendaires de la région, comme la Tante Arie ou la Vouivre.\nAu marché de Vesoul, les commerçants des Halles et de l'extérieur montent une nouvelle association pour animer le marché toute l'année et attirer une nouvelle clientèle ; leur première animation de Noël s'est tenue ce samedi.\nCôté météo, la journée de lundi s'annonce grise et humide, avec des températures bien au-dessus des normales de saison.",
+      "texte": "À Vesoul, il reste quatre soirs pour voir le spectacle de projection lumineuse « Franche-Contée » sur la façade de l'église Saint-Georges, visible jusqu'au 24 décembre. Vingt tableaux y font revivre les figures légendaires de la région, comme la Tante Arie ou la Vouivre.\nAu marché de Vesoul, les commerçants des Halles et de l'extérieur montent une nouvelle association pour animer le marché toute l'année et attirer une nouvelle clientèle ; leur première animation de Noël s'est tenue ce samedi.\nCôté météo, lundi gris et humide autour de Vesoul : entre 5 et 7 degrés, averses probables à 8 heures et vers 14 heures, vent faible de sud-ouest.",
       "sources": [
         {
           "nom": "L'Est Républicain (via Titres Presse)",
@@ -122,8 +126,8 @@
           "url": "https://www.titrespresse.com/32872842603/haute-saone-vesoul"
         },
         {
-          "nom": "La Chaîne Météo",
-          "url": "https://www.lachainemeteo.be/meteo-france/ville-12025/previsions-meteo-vesoul-demain"
+          "nom": "Tutiempo",
+          "url": "https://fr.tutiempo.net/vesoul.html"
         }
       ]
     }
