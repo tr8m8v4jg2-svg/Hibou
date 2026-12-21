@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '0.26121301';
+const APP_VERSION = '0.26122101';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
@@ -474,7 +474,12 @@ function texteParle(m, ici) {
   return morceaux.join('\n');
 }
 let voixActive = false;
-function arreterVoix() { try { speechSynthesis.cancel(); } catch (e) {} voixActive = false; }
+// Garde l'écran allumé pendant la lecture : sinon le téléphone se met en veille et la voix s'arrête.
+let verrouEcran = null;
+async function garderEcran() { try { if ('wakeLock' in navigator && !verrouEcran) { verrouEcran = await navigator.wakeLock.request('screen'); verrouEcran.addEventListener('release', () => { verrouEcran = null; }); } } catch (e) {} }
+function libererEcran() { try { if (verrouEcran) verrouEcran.release(); } catch (e) {} verrouEcran = null; }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && voixActive) garderEcran(); });
+function arreterVoix() { try { speechSynthesis.cancel(); } catch (e) {} voixActive = false; libererEcran(); }
 function basculerVoix(texte, bouton, forcer = false, suite = false) {
   if (!('speechSynthesis' in window)) { bouton.textContent = 'Lecture indisponible sur cet appareil'; return; }
   if (voixActive && !forcer) { arreterVoix(); bouton.textContent = '✧ Écouter le hibou'; return; }
@@ -482,11 +487,11 @@ function basculerVoix(texte, bouton, forcer = false, suite = false) {
   const fr = speechSynthesis.getVoices().filter(v => v.lang && v.lang.startsWith('fr'));
   // On découpe par phrases : certains téléphones coupent les textes longs.
   const phrases = texte.replace(/%/g, ' pour cent').match(/[^.!?\n]+[.!?]?/g) || [];
-  voixActive = true; bouton.textContent = '■ Arrêter la lecture';
+  voixActive = true; bouton.textContent = '■ Arrêter la lecture'; garderEcran();
   phrases.forEach((p, i) => {
     const u = new SpeechSynthesisUtterance(p.trim()); u.lang = 'fr-FR'; u.rate = 1;
     if (fr[0]) u.voice = fr.find(v => v.lang === 'fr-FR') || fr[0];
-    if (i === phrases.length - 1) u.onend = () => { if (!voixEnAttente) { voixActive = false; bouton.textContent = '✧ Écouter le hibou'; } };
+    if (i === phrases.length - 1) u.onend = () => { if (!voixEnAttente) { voixActive = false; libererEcran(); bouton.textContent = '✧ Écouter le hibou'; } };
     speechSynthesis.speak(u);
   });
 }
