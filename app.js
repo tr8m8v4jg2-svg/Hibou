@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '0.26122202';
+const APP_VERSION = '0.26122203';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
@@ -153,10 +153,10 @@ async function envoyerCompte() {
   const s = await jetonValide();
   await fetch(docUrl(s.uid), { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
     body: JSON.stringify({ fields: { reglages: { stringValue: JSON.stringify(R) }, maj: { timestampValue: new Date().toISOString() } } }) });
-  // Liste des villes à couvrir chaque matin (noms de villes seulement, rien d'autre).
+  // Ce que le hibou doit préparer chaque matin : villes, rubriques et façon de lire (aucun nom ni adresse).
   const villes = [R.ville, ...(R.autres || [])].filter(Boolean).map(v => ({ mapValue: { fields: { nom: { stringValue: v.nom }, cp: { stringValue: v.cp || '' }, lat: { doubleValue: +v.lat || 0 }, lon: { doubleValue: +v.lon || 0 } } } }));
   await fetch(`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/villes/${s.uid}`, { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ fields: { villes: { arrayValue: { values: villes } }, maj: { timestampValue: new Date().toISOString() } } }) }).catch(() => {});
+    body: JSON.stringify({ fields: { villes: { arrayValue: { values: villes } }, themes: { arrayValue: { values: (R.themes || []).map(t => ({ stringValue: t })) } }, facon: { stringValue: R.facon || 'detaille' }, enfants: { booleanValue: !!R.enfants }, maj: { timestampValue: new Date().toISOString() } } }) }).catch(() => {});
 }
 function pageConnexion() {
   let creer = false;

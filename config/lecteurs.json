@@ -1,5 +1,5 @@
 {
-  "_note": "Lecteurs dont les missives sont rédigées en détail chaque nuit. Le fichier de lecture est lu à voix haute par le raccourci de l'iPhone.",
+  "_note": "Lecteurs dont les missives sont rédigées en détail chaque nuit. Si un lecteur a un uid, ses rubriques, sa façon de lire, ses villes et l'option enfants choisies dans l'appli (document Firestore villes/<uid>) remplacent celles d'ici.",
   "lecteurs": [
     {
       "prenom": "Joris",
@@ -22,7 +22,8 @@
         "jeux-video"
       ],
       "precisions": "Travaille dans l'automobile. Veut les chiffres détaillés, avec la répartition par canal de vente (particuliers, sociétés, ventes tactiques) et les comparaisons à nombre de jours ouvrés égal.",
-      "facon": "analyse"
+      "facon": "analyse",
+      "uid": "L3T9qhONojf7odiI4oWP8NBfO0E2"
     }
   ]
 }
