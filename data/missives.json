@@ -1,101 +1,89 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "exemple": false,
   "themes": {
     "geopolitique": {
-      "texte": "Ukraine : Moscou et Kiev ont confirmé cette semaine qu'ils observeraient trois trêves pendant les fêtes, à Noël, au Nouvel An et au Noël orthodoxe début janvier. Vendredi 18 décembre, Volodymyr Zelensky a estimé que ces pauses donnaient une vraie chance d'aboutir à un cessez-le-feu durable, à condition que la Russie le veuille. Il dit en avoir parlé avec Donald Trump.\nSur le terrain, les frappes continuent. Kiev revendique une attaque contre la raffinerie d'Ilsky, dans la région de Krasnodar, dans la nuit de vendredi. Côté russe, un décret publié le 18 décembre porte l'effectif autorisé des forces armées à 2 443 830 personnes, dont 1 552 700 militaires : c'est la cinquième hausse de l'année.\nAutre signal à Kiev : Valeri Zaloujny, ancien chef des armées et rival politique de Zelensky, a démissionné de son poste d'ambassadeur au Royaume-Uni.\nProche-Orient : le ministre français des Affaires étrangères, Jean-Noël Barrot, effectue une visite de 48 heures en Israël pour renouer le dialogue avec le nouveau gouvernement de Gadi Eisenkot, sans condition préalable selon Le Monde. Washington a de son côté approuvé une vente d'armes à Israël d'environ 7 milliards de dollars ; une sénatrice démocrate reproche à la Maison-Blanche d'avoir attendu la fin de la session parlementaire pour l'annoncer.\nEn Jordanie, neuf condamnés pour terrorisme ont été exécutés, dont trois liés à l'attaque d'une église orthodoxe en octobre ; c'est la vague la plus importante depuis près de dix ans dans le royaume.",
+      "texte": "Ukraine : le calendrier des trêves de fin d'année se précise. Selon le ministère russe de la Défense, trois pauses sont prévues, heure de Kiev : du 23 décembre à 23 h au 25 décembre à 23 h, du 30 décembre au 1er janvier, puis du 5 au 7 janvier pour le Noël orthodoxe. Moscou promet de suspendre artillerie, missiles et drones pendant ces fenêtres, tout en menaçant de riposter en cas de violation. Les dates annoncées auparavant par Donald Trump ne coïncident pas exactement avec celles de Moscou.\nLe 18 décembre, Volodymyr Zelensky a dit avoir proposé aux négociateurs américains une trêve continue du 24 décembre au 8 janvier, prolongeable. Le Kremlin n'avait pas répondu, et l'institut américain ISW note que la Russie a jusqu'ici refusé toute trêve longue. Dans la nuit du 17 au 18, l'Ukraine a frappé le pont de Kertch vers la Crimée ; Kiev et Moscou divergent sur l'ampleur des dégâts, le trafic ayant repris le 18 au matin.\nMoyen-Orient : le nouveau Premier ministre israélien Gadi Eisenkot doit rencontrer Donald Trump pour la première fois ce mardi, selon son gouvernement. Autour de l'Iran, le blocus naval américain a presque tari les exportations de pétrole iranien, et Goldman Sachs prévient que le coût du fret maritime restera élevé tant que le conflit durera.\nCommerce : la Turquie a annoncé qu'elle défendrait ses intérêts face aux futures règles européennes de préférence « Made in Europe ».",
       "sources": [
         {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-espere-un-cessez-le-feu-grace-aux-treves-poutine-accroit-les-effectifs-de-larmee-russe-le-point-sur-la-nuit-21e5f616-fb61-11f1-ac39-07ca3283b1bc"
+          "nom": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
         },
         {
-          "nom": "LaPresse",
-          "url": "https://ma.lapresse.it/etranger/2026/12/18/ukraine-zelensky-la-treve-de-noel-une-occasion-pour-un-cessez-le-feu-permanent/"
+          "nom": "ISW / Critical Threats",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026"
         },
         {
-          "nom": "Le Monde (via Presse Évasion, 19 décembre)",
-          "url": "https://www.presse-evasion.fr/article/revue-presse-19-12-2026"
+          "nom": "FDD Overnight Brief",
+          "url": "https://www.fdd.org/overnight-brief/december-18-2026/"
         },
         {
-          "nom": "Le Monde (Jordanie)",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+          "nom": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
         }
       ]
     },
     "economie": {
-      "texte": "La Banque de France a revu ses projections à la baisse le 18 décembre. La croissance ne serait que de 0,2 pour cent en 2026 (contre 0,4 attendu auparavant) et d'environ 0,5 pour cent en 2027, alors qu'elle tablait sur 0,9 en septembre. La reprise viendrait ensuite : 1 pour cent en 2028, 1,2 en 2029.\nL'inflation remonterait à 2,9 pour cent en 2027, contre 1,9 prévu jusque-là, avant de refluer à 2,1 en 2028. En cause : la persistance du choc énergétique lié au conflit au Moyen-Orient, qui renchérit pétrole et gaz et rogne le pouvoir d'achat, et la hausse des taux longs qui freine l'investissement. Le chômage culminerait à 8,4 pour cent en 2027.\nCôté finances publiques, la banque centrale prévoit un déficit de 5,5 pour cent du PIB en 2026 et 5,4 en 2027, au-dessus des 5 pour cent visés par le gouvernement. Son gouverneur, Emmanuel Moulin, juge cet objectif encore atteignable avec une vigilance constante, et écarte tout risque de spirale inflationniste. L'Insee, de son côté, voit le PIB progresser de 0,3 pour cent au quatrième trimestre, puis de 0,1 pour cent seulement aux deux premiers trimestres 2027.\nDans les entreprises, BFM Business annonce la liquidation judiciaire probable du BHV, avec 660 salariés licenciés.\nEnfin, Le Monde décrit des grands patrons du CAC 40 encore en quête d'un candidat qui leur convienne pour la présidentielle de 2027.",
+      "texte": "La Banque de France a publié ses projections de décembre, bâties sur des hypothèses arrêtées fin novembre. Le tableau est celui d'une économie au ralenti : la croissance du PIB tomberait à 0,2 pour cent en 2026, après 0,9 pour cent en 2025, avant de remonter vers 0,5 pour cent en 2027, 1 pour cent en 2028 et 1,2 pour cent en 2029.\nL'inflation, mesurée par l'indice harmonisé, atteindrait 2,5 pour cent en moyenne cette année et 2,9 pour cent en 2027, poussée par l'énergie : l'institution retient un pic du baril vers 94 euros et du gaz vers 87 euros le mégawattheure au quatrième trimestre. Elle reviendrait sous 2 pour cent en 2029. En novembre, l'Insee mesurait déjà 3,2 pour cent sur un an.\nCôté emploi, le chômage, à 8,2 pour cent au troisième trimestre, culminerait à 8,4 pour cent en 2027 avant de redescendre à 8 pour cent en 2029. Les salaires par tête progresseraient de 2,1 pour cent en 2026 puis 3,1 pour cent en 2027.\nLes finances publiques restent le point dur : déficit de 5,5 pour cent du PIB cette année et 5,4 pour cent l'an prochain, et une dette qui continuerait de grimper jusqu'à environ 126 pour cent du PIB en 2029. Ces chiffres reposent sur les versions initiales des budgets 2027, dont l'adoption reste au cœur du débat politique.",
       "sources": [
         {
           "nom": "Banque de France",
-          "url": "https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026"
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026"
         },
         {
-          "nom": "Boursorama (AFP)",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/avec-une-croissance-de-0-5-et-un-deficit-de-5-4-la-banque-de-france-revoit-ses-previsions-pour-l-annee-2027-02350ef282be09d8e760b727660670f7"
-        },
-        {
-          "nom": "24matins",
-          "url": "https://www.24matins.fr/croissance-deficit-inflation-lalerte-plus-nette-de-la-banque-de-france-1426175"
-        },
-        {
-          "nom": "Presse Évasion (BFM Business, Le Monde)",
-          "url": "https://www.presse-evasion.fr/article/revue-presse-20-12-2026"
+          "nom": "Europe 1",
+          "url": "https://www.europe1.fr/economie"
         }
       ]
     },
     "stellantis": {
-      "texte": "Semaine noire en Bourse pour Stellantis. Le titre a perdu environ 72 pour cent depuis janvier, et 90 pour cent depuis son sommet de mars 2024. Mercredi 16 décembre, la capitalisation du groupe est passée sous celle de Renault, alors que Stellantis a vendu 5,5 millions de véhicules en 2025 contre 2,34 millions pour Renault.\nJeudi 17 décembre au soir, le groupe a démenti formellement préparer une augmentation de capital, et contesté les rumeurs de retards de paiement aux fournisseurs, que Bloomberg évoquait pour au moins quatre d'entre eux. Le titre a repris 2,4 pour cent après ce communiqué.\nLe retard commercial se lit aussi dans les chiffres, selon Milano Finanza. En Europe, les immatriculations du groupe ont baissé de 8 pour cent en octobre, quand le marché montait de 3,4 pour cent ; sur dix mois, 1,68 million de véhicules (plus 3,5 pour cent, contre plus 6 pour le marché), et une part qui glisse de 14,7 à 14,4 pour cent. Fiat (plus 25,7) et Alfa Romeo (plus 26,1) tirent le groupe, Citroën gagne 11,1 pour cent, Peugeot perd 3,9. Aux États-Unis, 168 jours de stock chez les concessionnaires, contre environ 90 pour le secteur.\nCôté production, le groupe réduit la voilure. En Europe, l'objectif est de retirer plus de 800 000 véhicules de capacité annuelle d'ici 2030, sans fermer de site. Melfi, en Italie, s'arrête à partir d'aujourd'hui, 21 décembre, jusqu'au 10 février. En France, Sochaux supprime une demi-équipe de nuit. Aux États-Unis, l'usine de Toledo, qui fabrique le Wrangler, sera à l'arrêt presque tout janvier.\nAntonio Filosa maintient l'objectif d'un flux de trésorerie industriel positif en 2027, que plusieurs analystes jugent désormais difficile à tenir.",
+      "texte": "Point d'étape sur un mois de décembre agité pour le groupe. En Bourse, l'action a perdu autour de 72 pour cent depuis janvier, au point que Stellantis pèse désormais moins que Renault. Le 17 décembre, le groupe a démenti toute rumeur d'augmentation de capital ; le 18, JPMorgan a retiré son soutien au titre, selon Zonebourse.\nLe 3 décembre, devant Goldman Sachs à Londres, Antonio Filosa a promis d'être plus décisif sur les coûts fixes et a chiffré à plusieurs milliards d'euros le surcoût des puces et des matières premières attendu en 2027. Il maintient l'objectif d'un flux de trésorerie industriel positif en 2027. Pour mémoire, le troisième trimestre s'était soldé par une perte nette de 0,5 milliard d'euros, une marge ajustée de 0,7 pour cent et une consommation de trésorerie de 4 milliards ; l'Europe élargie est la seule région en recul.\nEn France, des arrêts de production sont programmés à Sochaux, Mulhouse et Rennes entre décembre et janvier.\nAu Canada, Ottawa, l'Ontario et le syndicat Unifor ont signé un accord de trois ans pour relancer l'usine de Brampton, arrêtée depuis fin 2023, avec jusqu'à 159 millions de dollars canadiens par an. Chez Maserati, Enrico Galliera prendra la direction générale au 1er janvier 2027.",
       "sources": [
-        {
-          "nom": "BFM Bourse",
-          "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-a-l-agonie-en-bourse-72-en-2026-stellantis-ecarte-une-increment-de-capital-et-le-titre-rebre-un-pue-1175891.html"
-        },
-        {
-          "nom": "Boursorama (AFP)",
-          "url": "https://www.boursorama.com/bourse/actualites/face-a-la-crise-stellantis-reduit-ses-capacites-de-production-e4a81e6a287631b4af64f38e2fbe88f7"
-        },
-        {
-          "nom": "MotorsActu",
-          "url": "https://motorsactu.com/stellantis-dement-augmentation-capital-rumeurs-marche-fournisseurs-decembre-2026"
-        },
         {
           "nom": "MotorsActu",
           "url": "https://motorsactu.com/stellantis-filosa-couts-fixes-goldman-sachs-decembre-2026-bourse/"
         },
         {
-          "nom": "Milano Finanza",
-          "url": "https://www.milanofinanza.it/news/perche-stellantis-fatica-a-vendere-auto-202612171031592293"
+          "nom": "TradingSat / Zonebourse",
+          "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-stellantis-scelle-un-accord-au-canada-pour-relancer-un-site-alphavalue-reagit-au-mouvement-chez-maserati-1175445.html"
+        },
+        {
+          "nom": "MotorsActu",
+          "url": "https://motorsactu.com/tag/stellantis-immatriculations-europe-2026/"
         }
       ]
     },
     "auto-normes": {
-      "texte": "Le Parlement européen a adopté le 15 décembre sa position sur la révision des normes de CO2 des voitures et utilitaires légers neufs, par 363 voix pour, 189 contre et 102 abstentions. Le rapporteur est l'Italien Massimiliano Salini (PPE).\nL'objectif pour 2035 n'est plus une baisse de 100 pour cent des émissions moyennes, qui revenait à n'autoriser que des véhicules zéro émission, mais de 95 pour cent par rapport à 2021. La Commission proposait 90 pour cent. Les amendements pour revenir à 100 pour cent ou descendre à 75 pour cent ont été rejetés. L'étape de 2030 reste une baisse de 55 pour cent.\nPlusieurs souplesses s'ajoutent. Un constructeur pourra descendre à 87,5 pour cent s'il compense jusqu'à 7,5 points en utilisant de l'acier bas carbone produit dans l'Union. Les petites électriques européennes de 4,20 mètres maximum compteraient pour 1,4 véhicule dans le calcul, et les électriques très sobres pour 1,2. Certaines voitures roulant uniquement aux carburants renouvelables ou bas carbone pourraient être classées zéro émission, sous conditions.\nSelon l'ONG Transport et Environment, ce texte plafonnerait la part de l'électrique à 69 pour cent des ventes européennes en 2035.\nRien n'est encore définitif : le vote donne au Parlement un mandat pour négocier avec les États membres, qui n'ont pas encore de position commune. D'ici l'accord final, le règlement de 2023 continue de s'appliquer.",
+      "texte": "Le Parlement européen a arrêté sa position sur la révision des normes CO2 des voitures neuves. Le 15 décembre à Strasbourg, les députés ont voté par 363 voix contre 189, avec 102 abstentions selon L'Automobiliste. Les amendements qui voulaient revenir à 100 pour cent de réduction, ou descendre à 75 pour cent, ont été rejetés.\nConcrètement, l'objectif 2035 pour les voitures passe de 100 à 95 pour cent de réduction des émissions moyennes. Jusqu'à 7,5 points pourraient être compensés par des crédits liés à l'acier bas carbone produit dans l'Union, ce qui ramène l'effort direct à 87,5 pour cent ; avant fin 2034, ces crédits seraient plafonnés à 3 points. Pour les utilitaires, la cible 2035 tombe à 80 pour cent et celle de 2030 à 35 pour cent.\nD'autres souplesses sont prévues : un coefficient de 1,4 pour les petites électriques de moins de 4,20 mètres fabriquées en Europe, le maintien du calcul actuel des hybrides rechargeables jusqu'à fin 2029, et l'ouverture de la catégorie zéro émission aux véhicules roulant uniquement aux carburants renouvelables.\nLe texte n'est pas définitif : les États membres n'ont pas encore de position commune et les négociations avec le Conseil restent à mener. D'ici là, le règlement de 2023 s'applique. L'ONG Transport et Environnement estime que la part de l'électrique pourrait plafonner vers 69 pour cent des ventes en 2035.",
       "sources": [
         {
-          "nom": "Journal de l'Automobile",
-          "url": "https://journalauto.com/industrie/industrie-automobile-le-parlement-europeen-confirme-lassouplissement-des-objectifs-co2-pour-2035/"
+          "nom": "Toute l'Europe",
+          "url": "https://www.touteleurope.eu/economie-et-social/automobile-le-parlement-europeen-revoit-les-regles-du-jeu-pour-2035/"
         },
         {
           "nom": "L'Automobiliste",
           "url": "https://lautomobiliste.fr/16/12/2026/voitures-thermiques-2035-vote-parlement-europeen/"
         },
         {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/transports/voiture/le-parlement-europeen-approuve-le-ralentissement-du-verdissement-des-voitures-la-fin-du-moteur-thermique-en-2035-seloigne-c470409e-f896-11f1-8d3c-6c4c1e8f88a2"
+          "nom": "Journal de l'Automobile",
+          "url": "https://journalauto.com/industrie/industrie-automobile-le-parlement-europeen-confirme-lassouplissement-des-objectifs-co2-pour-2035/"
         }
       ]
     },
     "jeux-video": {
-      "texte": "Rendez-vous demain, mardi 22 décembre à 15 heures, pour un Nintendo Direct entièrement consacré au film The Legend of Zelda. Réalisé par Wes Ball, avec Bo Bragason en Zelda et Benjamin Evan Ainsworth en Link, il doit sortir en salles le 30 avril 2027. Nintendo prévoit aussi un Metroid Direct le 7 janvier, centré sur Metroid Ravenous.\nIO Interactive, le studio danois de Hitman, a confirmé une suite à 007 First Light, avec Amazon MGM Studios, sans titre ni date pour l'instant. La version Switch 2 du premier épisode est attendue le 18 mars 2027.\nDu côté des reports, Tomb Raider Catalyst glisse à 2028 sur consoles, tout comme DokeV, de Pearl Abyss. À l'inverse, Mega Man Dual Override a une date : le 23 avril 2027, et Lords of the Fallen II arrive le 29 avril.\nValve a annulé l'édition de février 2027 du Steam Next Fest, le grand festival de démos de la plateforme.\nCôté succès, Persona 3 Reload a dépassé les 4 millions d'exemplaires vendus. Falcom annonce un remake en 3D de Trails in the Sky 3rd Chapter. Enfin, Xbox et Skydance travaillent sur un film Halo et une série Warcraft.\nPour les abonnés, Astro Bot et Mass Effect Édition Légendaire rejoignent le PS Plus Extra et Premium ce mois-ci, et des démos d'Ace Combat 8 et de Fate Extra Record sont disponibles.",
+      "texte": "Les soldes d'hiver de Steam battent leur plein : lancées le jeudi 17 décembre à 19 heures, elles courent jusqu'au 4 janvier 2027, et les votes des Steam Awards sont ouverts en parallèle. De quoi rattraper les sorties de l'année à prix réduit.\nLa semaine des fêtes reste calme côté nouveautés. Sur PC, DRAMAtical Murder re:code est attendu sur Steam le 24 décembre, et le jeu Rest Stop le 28.\nLa semaine passée a surtout profité à la Switch 2, qui a reçu plusieurs portages : Commandos Origins avec son extension en Crète, Yooka-Laylee and the Impossible Lair en édition définitive, et Ravenswatch. Côté Nintendo toujours, Millenium rapporte qu'un Nintendo Direct d'environ un quart d'heure consacré au prochain Metroid serait le premier rendez-vous de 2027.\nÀ plus long terme, les retombées des Game Awards se poursuivent : le remake de Star Wars Knights of the Old Republic a été dévoilé, et FromSoftware a annoncé Armored Core Prisoner's Vigil pour 2027, tout en repoussant The Duskbloods à l'an prochain. Pour GTA 6, le mode en ligne ne serait pas attendu avant l'été 2027, selon des sources reprises par Millenium. Enfin, la démo de Tropico 7 est prolongée jusqu'au 6 janvier.",
       "sources": [
         {
-          "nom": "S2PMag",
-          "url": "https://s2pmag.ch/actualite-jeu-video-du-20-decembre-2026-james-bond-prepare-son-retour-nintendo-devoilera-son-film-zelda-et-valve-revoit-sa-strategie/"
+          "nom": "Millenium",
+          "url": "https://www.millenium.org/news"
         },
         {
-          "nom": "Consoles Mag",
-          "url": "https://consolesmag.com/2026/12/20/l-actualite-jeu-video-quil-ne-fallait-pas-manquer-semaine-du-13-au-20-decembre-2026"
+          "nom": "dLcompare",
+          "url": "https://www.dlcompare.fr/actualites-gaming/sorties-de-jeux-video-de-cette-semaine-decembre-2026-semaine-51"
+        },
+        {
+          "nom": "Gameblog",
+          "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859"
         }
       ]
     }
@@ -110,28 +98,28 @@
         "navenne",
         "echenoz-la-meline",
         "frotey-les-vesoul",
-        "quincey",
         "vaivre-et-montoille",
         "pusey",
-        "port-sur-saone"
+        "quincey",
+        "rioz"
       ],
-      "texte": "À Vesoul, il reste quatre soirs pour voir le spectacle de projection lumineuse « Franche-Contée » sur la façade de l'église Saint-Georges, visible jusqu'au 24 décembre. Vingt tableaux y font revivre les figures légendaires de la région, comme la Tante Arie ou la Vouivre.\nAu marché de Vesoul, les commerçants des Halles et de l'extérieur montent une nouvelle association pour animer le marché toute l'année et attirer une nouvelle clientèle ; leur première animation de Noël s'est tenue ce samedi.\nCôté météo, lundi gris et humide autour de Vesoul : entre 5 et 7 degrés, averses probables à 8 heures et vers 14 heures, vent faible de sud-ouest.",
+      "texte": "À Rioz, à une vingtaine de kilomètres de Vesoul, le groupe Abéo, spécialiste des équipements de sport, a été désigné fournisseur privilégié des Jeux olympiques et paralympiques de Los Angeles en 2028. L'annonce a été faite le 20 décembre par le comité d'organisation. L'entreprise haut-saônoise confirme ainsi une belle fidélité olympique : elle avait déjà équipé Londres, Rio, Tokyo et Paris.\nPour l'an prochain, la base aérienne de Luxeuil-Saint-Sauveur accueillera un meeting national de l'air les 18 et 19 septembre 2027.\nMétéo du jour sur le secteur : bruine le matin vers 4 degrés, brume l'après-midi et brouillard dense attendu en soirée, prudence sur les routes.",
       "sources": [
         {
-          "nom": "L'Est Républicain (via Titres Presse)",
-          "url": "https://www.titrespresse.com/32574302603/haute-saone-vesoul"
+          "nom": "macommune.info",
+          "url": "https://www.macommune.info/rioz-abeo-retenu-comme-equipementier-des-jeux-de-los-angeles-2028/"
         },
         {
-          "nom": "L'Est Républicain (via Titres Presse)",
-          "url": "https://www.titrespresse.com/32872842603/haute-saone-vesoul"
+          "nom": "macommune.info",
+          "url": "https://www.macommune.info/un-meeting-national-de-lair-se-tiendra-en-2027-a-la-ba116/"
         },
         {
-          "nom": "Tutiempo",
-          "url": "https://fr.tutiempo.net/vesoul.html"
+          "nom": "Météo Horizon",
+          "url": "https://www.meteohorizon.com/europe/france/bourgogne-franche-comte/haute-saone/vesoul/today"
         }
       ]
     }
   },
-  "bonneNouvelle": "Russie et Ukraine ont toutes deux confirmé qu'elles observeraient trois trêves pendant les fêtes, de Noël au Noël orthodoxe, et Kiev y voit une vraie chance d'aller vers un cessez-le-feu durable.",
-  "formule": "Que cette journée grise cache pour vous une petite étincelle dorée : un sourire, un café bien chaud et une idée lumineuse avant midi."
+  "bonneNouvelle": "L'entreprise haut-saônoise Abéo, installée à Rioz, équipera les Jeux olympiques et paralympiques de Los Angeles en 2028.",
+  "formule": "Que la bruine de ce matin vous soit légère, et que chaque goutte vous rapproche d'une journée qui brille de l'intérieur."
 }
