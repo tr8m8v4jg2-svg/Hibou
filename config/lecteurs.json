@@ -21,7 +21,8 @@
         "auto-normes",
         "jeux-video"
       ],
-      "precisions": "Travaille dans l'automobile. Veut les chiffres détaillés, avec la répartition par canal de vente (particuliers, sociétés, ventes tactiques) et les comparaisons à nombre de jours ouvrés égal."
+      "precisions": "Travaille dans l'automobile. Veut les chiffres détaillés, avec la répartition par canal de vente (particuliers, sociétés, ventes tactiques) et les comparaisons à nombre de jours ouvrés égal.",
+      "facon": "analyse"
     }
   ]
 }

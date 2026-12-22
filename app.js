@@ -1,15 +1,24 @@
 'use strict';
-const APP_VERSION = '0.26122201';
+const APP_VERSION = '0.26122202';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
-  ['Actualité', [['france','France'],['geopolitique','Géopolitique'],['europe','Europe'],['defense','Défense'],['justice','Justice']]],
-  ['Économie et travail', [['economie','Économie'],['bourse','Bourse'],['emploi','Emploi'],['immobilier','Immobilier'],['energie','Énergie'],['consommation','Consommation'],['industrie','Industrie']]],
-  ['Automobile', [['auto-marche','Marché et immatriculations'],['stellantis','Stellantis'],['auto-normes','Normes et réglementation'],['auto-electrique','Électrique'],['auto-chine','Constructeurs chinois'],['auto-essais','Essais et nouveautés'],['f1','Formule 1']]],
-  ['Sciences et technique', [['tech','Technologie'],['ia','Intelligence artificielle'],['espace','Espace'],['sante','Santé'],['climat','Climat'],['sciences','Sciences']]],
-  ['Loisirs et culture', [['jeux-video','Jeux vidéo'],['cinema','Cinéma et séries'],['musique','Musique'],['livres','Livres'],['voyage','Voyage'],['cuisine','Cuisine'],['jardin','Jardin'],['animaux','Animaux'],['insolite','Insolite']]],
-  ['Sport', [['football','Football'],['rugby','Rugby'],['tennis','Tennis'],['cyclisme','Cyclisme'],['basket','Basket'],['handball','Handball']]]
+  ['À la une', [['essentiel',"L'essentiel du jour"],['titres','Les grands titres']]],
+  ['International', [['europe','Europe'],['ameriques','Amériques'],['afrique','Afrique'],['asie','Asie'],['moyen-orient','Moyen-Orient'],['geopolitique','Géopolitique'],['defense','Défense']]],
+  ['France', [['politique','Politique'],['societe','Société'],['justice','Justice'],['education','Éducation'],['sante-publique','Santé publique'],['transports','Transports']]],
+  ['Ma région', [['haute-saone','Haute-Saône'],['franche-comte','Franche-Comté'],['doubs','Doubs'],['agenda','Agenda du week-end']]],
+  ['Économie', [['economie','Conjoncture'],['entreprises','Entreprises'],['bourse','Bourse et marchés'],['emploi','Emploi'],['consommation','Consommation'],['immobilier','Immobilier'],['energie','Énergie'],['agriculture','Agriculture']]],
+  ['Automobile', [['auto-marche','Marché et immatriculations'],['stellantis','Stellantis'],['auto-normes','Normes et réglementation'],['auto-electrique','Électrique'],['auto-chine','Constructeurs chinois'],['auto-essais','Essais et nouveautés'],['moto','Moto'],['f1','Formule 1']]],
+  ['Mon argent', [['impots','Impôts'],['retraite','Retraite'],['epargne','Épargne'],['prix','Prix et carburant'],['droits','Droits et démarches']]],
+  ['Sciences et techno', [['tech','Technologie'],['ia','Intelligence artificielle'],['espace','Espace'],['sante','Santé et médecine'],['climat','Climat'],['environnement','Environnement']]],
+  ['Culture', [['cinema','Cinéma'],['series','Séries'],['musique','Musique'],['livres','Livres'],['expositions','Expositions'],['theatre','Théâtre'],['patrimoine','Patrimoine']]],
+  ['Sport', [['football','Football'],['rugby','Rugby'],['tennis','Tennis'],['cyclisme','Cyclisme'],['basket','Basket'],['handball','Handball'],['ski','Ski'],['sports-meca','Sports mécaniques']]],
+  ['Loisirs', [['jeux-video','Jeux vidéo'],['cuisine','Cuisine'],['voyage','Voyage'],['jardin','Jardin'],['bricolage','Bricolage'],['animaux','Animaux'],['mode','Mode']]],
+  ['Les petits plus', [['histoire',"Ce jour-là dans l'histoire"],['mot-du-jour','Le mot du jour'],['saviez-vous','Le saviez-vous ?'],['insolite','Insolite'],['citation','Une citation du jour']]]
 ];
+// Anciens identifiants de thèmes, remplacés par les nouvelles rubriques.
+const ANCIENS = { france: 'politique', industrie: 'entreprises', sciences: 'tech' };
+const FACONS = [['bref', 'Bref'], ['detaille', 'Détaillé'], ['analyse', 'Analyse']];
 const NOM_THEME = Object.fromEntries(FAMILLES.flatMap(f => f[1]));
 
 /* ---------- Les quatre maisons (inventées pour Hibou) ---------- */
@@ -34,6 +43,14 @@ const CLE = 'hibou.reglages';
 function lire() { try { return JSON.parse(localStorage.getItem(CLE)) || null; } catch (e) { return null; } }
 function ecrire(r) { try { localStorage.setItem(CLE, JSON.stringify(r)); } catch (e) {} envoyerPlusTard(); }
 let R = lire();
+function migrer(r) {
+  if (!r || !Array.isArray(r.themes)) return r;
+  const ok = new Set(FAMILLES.flatMap(f => f[1].map(x => x[0])));
+  r.themes = [...new Set(r.themes.map(t => ANCIENS[t] || t))].filter(t => ok.has(t));
+  if (!r.facon) r.facon = 'detaille';
+  return r;
+}
+R = migrer(R);
 
 /* ---------- Outils ---------- */
 const $ = s => document.querySelector(s);
@@ -168,7 +185,7 @@ function pageConnexion() {
       try {
         garderS(jeton(await idt(creer ? 'signUp' : 'signInWithPassword', { email, password, returnSecureToken: true })));
         const distant = await lireCompte().catch(() => null);
-        if (distant) { R = distant; try { localStorage.setItem(CLE, JSON.stringify(R)); } catch (e) {} }
+        if (distant) { R = migrer(distant); try { localStorage.setItem(CLE, JSON.stringify(R)); } catch (e) {} }
         else if (R) await envoyerCompte().catch(() => {});
         location.hash = ''; afficher();
       } catch (e) { err(e.message); b.disabled = false; b.textContent = creer ? 'Créer mon compte' : 'Se connecter'; }
@@ -180,7 +197,7 @@ function deconnexion() { garderS(null); R = null; try { localStorage.removeItem(
 // Au démarrage : on récupère les réglages du compte s'ils sont plus récents (autre appareil).
 async function synchroDepart() {
   if (!S) return;
-  try { const d = await lireCompte(); if (d && JSON.stringify(d) !== JSON.stringify(R)) { const vu = R && R.vuLe; R = { ...d, vuLe: vu || d.vuLe }; try { localStorage.setItem(CLE, JSON.stringify(R)); } catch (e) {} } } catch (e) {}
+  try { const d = await lireCompte(); if (d && JSON.stringify(d) !== JSON.stringify(R)) { const vu = R && R.vuLe; R = migrer({ ...d, vuLe: vu || d.vuLe }); try { localStorage.setItem(CLE, JSON.stringify(R)); } catch (e) {} } } catch (e) {}
 }
 
 /* ---------- Navigation ---------- */
@@ -277,7 +294,10 @@ function pageGrimoire() {
   const main = $('#app'); main.className = 'plein';
   main.innerHTML = `<div class="livre"><div class="couv"><div class="page">
   ${ORNEMENT}<h2 style="margin-top:6px">Mon grimoire</h2>
-  <p class="sous">Ce que votre hibou doit chercher pour vous · <span id="nb"></span></p>
+  <p class="sous">Mes rubriques · <span id="nb"></span></p>
+  <p class="famille">⚜ Ma façon de lire</p>
+  <div class="facons" role="radiogroup" aria-label="Ma façon de lire">${FACONS.map(([id, nom]) => `<button class="facon" role="radio" data-id="${id}" aria-checked="${(R.facon || 'detaille') === id}">${nom}</button>`).join('')}</div>
+  <p class="note-livre" id="noteFacon"></p>
   ${FAMILLES.map(([f, l]) => `<p class="famille">⚜ ${f}</p><div class="chips">${l.map(([id, nom]) => `<button class="chip" data-id="${id}" aria-pressed="${choix.has(id)}">${nom}</button>`).join('')}</div>`).join('')}
   <p class="famille">⚜ Mes précisions</p>
   <textarea id="prec" maxlength="400" aria-label="Mes précisions pour le hibou" placeholder="Je travaille dans l'automobile, je veux les chiffres par canal de vente.">${esc(R.precisions)}</textarea>
@@ -312,6 +332,11 @@ function pageGrimoire() {
     b.setAttribute('aria-pressed', choix.has(id)); nb();
   });
   brancherInter();
+  let facon = R.facon || 'detaille';
+  const NOTES_FACON = { bref: "L'essentiel en quelques lignes par rubrique.", detaille: 'Chaque nouvelle racontée en détail.', analyse: 'Les chiffres décortiqués et le contexte, en plus du détail.' };
+  const dessinerFacon = () => { document.querySelectorAll('.facon').forEach(b => b.setAttribute('aria-checked', b.dataset.id === facon)); $('#noteFacon').textContent = NOTES_FACON[facon]; };
+  document.querySelectorAll('.facon').forEach(b => b.onclick = () => { facon = b.dataset.id; dessinerFacon(); });
+  dessinerFacon();
   let ville = R.ville; champVille(v => { ville = v; });
   // Autres villes à suivre (3 au plus)
   let autres = [...(R.autres || [])], aAjouter = null;
@@ -340,7 +365,7 @@ function pageGrimoire() {
     if (!ville && $('#ville').value.trim().length > 1) ville = { nom: $('#ville').value.trim().replace(/\s*\(.*$/, ''), cp: '' };
     if (!ville) { e.textContent = 'Indiquez votre ville.'; e.hidden = false; return; }
     R = { ...R, themes: FAMILLES.flatMap(f => f[1].map(x => x[0])).filter(id => choix.has(id)), precisions: $('#prec').value.trim(), ville,
-      suivreVille: coche('suivre'), voix: coche('voix'), enfants: coche('enfants'), autres };
+      suivreVille: coche('suivre'), voix: coche('voix'), enfants: coche('enfants'), autres, facon };
     ecrire(R); aller('matin');
   };
 }
@@ -454,8 +479,14 @@ async function tableau(lireAussitot) {
     if (voixEnAttente) { voixEnAttente = false; basculerVoix(texte, bouton, true, true); }
   }
 }
+function texteSelonFacon(mv) {
+  const f = (R && R.facon) || 'detaille';
+  if (f === 'bref') return mv.bref || String(mv.texte || '').split(/\n+/)[0];
+  if (f === 'analyse' && mv.analyse) return `${mv.texte}\n${mv.analyse}`;
+  return mv.texte || '';
+}
 function blocMissive(titre, mv, sceau) {
-  const paras = String(mv.texte || '').split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('');
+  const paras = String(texteSelonFacon(mv)).split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('');
   const src = (mv.sources || []).map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a>` : esc(s.nom)).join(' · ');
   const n = (mv.sources || []).length;
   return `<article class="parch court">${sceau ? '<div class="sceau" aria-hidden="true">✦</div>' : ''}<h3>Missive · ${esc(titre)}</h3><div class="texte">${paras}</div>
@@ -507,7 +538,7 @@ function texteParle(m, ici) {
   const morceaux = [`${salut()} ${R.prenom}. Votre hibou vient d'arriver.`];
   if (m) morceaux.push(`Le ciel de ${ici.nom}. Il fait ${m.t} degrés. ${m.ciel} ${m.jour} ${m.conseil} ${R.enfants ? m.enfants : ''}`.replace(/km\/h/g, 'kilomètres heure').replace(/°/g, ' degrés'));
   const l = missivesAffichees(ici, ici.ici && cleVille(ici.nom) !== cleVille(R.ville.nom));
-  for (const [t, mv] of l) morceaux.push(`${t}. ${mv.texte}`);
+  for (const [t, mv] of l) morceaux.push(`${t}. ${texteSelonFacon(mv)}`);
   morceaux.push(motDeFin());
   return morceaux.join('\n');
 }

@@ -137,3 +137,6 @@ main.plein>.ciel-txt{margin-left:max(18px,calc(50% - 262px));margin-right:max(18
 #ajoutVille{margin-top:10px}
 #ajoutVille .ajouter{margin-top:8px;background:#a3741b;color:#fff;border-radius:8px;padding:10px 16px;font-size:15px;min-height:44px}
 .note-livre{font-size:12px;color:#8a5a14;margin-top:8px}
+.facons{display:flex;gap:6px}
+.facon{flex:1;font-family:var(--serif);font-size:14px;padding:9px 4px;border:1px solid #c9a76a;border-radius:8px;color:#6b4510;background:#f7ead0;min-height:44px}
+.facon[aria-checked=true]{background:#a3741b;color:#fff;border-color:#a3741b}
