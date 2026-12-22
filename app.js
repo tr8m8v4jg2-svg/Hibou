@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '0.26122101';
+const APP_VERSION = '0.26122201';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
@@ -136,6 +136,10 @@ async function envoyerCompte() {
   const s = await jetonValide();
   await fetch(docUrl(s.uid), { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
     body: JSON.stringify({ fields: { reglages: { stringValue: JSON.stringify(R) }, maj: { timestampValue: new Date().toISOString() } } }) });
+  // Liste des villes à couvrir chaque matin (noms de villes seulement, rien d'autre).
+  const villes = [R.ville, ...(R.autres || [])].filter(Boolean).map(v => ({ mapValue: { fields: { nom: { stringValue: v.nom }, cp: { stringValue: v.cp || '' }, lat: { doubleValue: +v.lat || 0 }, lon: { doubleValue: +v.lon || 0 } } } }));
+  await fetch(`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/villes/${s.uid}`, { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ fields: { villes: { arrayValue: { values: villes } }, maj: { timestampValue: new Date().toISOString() } } }) }).catch(() => {});
 }
 function pageConnexion() {
   let creer = false;
@@ -230,8 +234,8 @@ function inter(id, titre, desc, on) {
 function brancherInter() {
   document.querySelectorAll('.switch').forEach(b => b.onclick = () => b.setAttribute('aria-checked', b.getAttribute('aria-checked') !== 'true'));
 }
-function champVille(choisir) {
-  const champ = $('#ville'), sugg = $('#sugg'); let t;
+function champVille(choisir, idChamp = 'ville', idSugg = 'sugg') {
+  const champ = $('#' + idChamp), sugg = $('#' + idSugg); let t;
   champ.oninput = () => {
     choisir(null); clearTimeout(t);
     const q = champ.value.trim(); if (q.length < 2) { sugg.innerHTML = ''; return; }
@@ -282,6 +286,16 @@ function pageGrimoire() {
   <input type="text" id="ville" autocomplete="off" value="${esc(R.ville.nom + (R.ville.cp ? ' (' + R.ville.cp + ')' : ''))}">
   <div class="suggestions" id="sugg"></div>
   ${inter('suivre', 'Suivre ma ville automatiquement', 'Seul le nom de la ville est noté, pour la météo et les infos locales.', R.suivreVille)}
+  <p class="famille">⚜ Autres villes à suivre</p>
+  <p class="sous" style="text-align:left">Le hibou vous apporte aussi les nouvelles de ces villes, chaque matin.</p>
+  <div id="autres"></div>
+  <div id="ajoutVille">
+    <input type="text" id="autre" autocomplete="off" placeholder="Ajouter une ville…" aria-label="Ajouter une ville">
+    <div class="suggestions" id="suggAutre"></div>
+    <input type="text" id="etiquette" maxlength="20" placeholder="Petit mot (facultatif) : le travail, la famille…" aria-label="Petit mot pour cette ville">
+    <button class="ajouter" id="ajouter">Ajouter</button>
+  </div>
+  <p class="note-livre" id="noteAutres">Jusqu'à 3 villes en plus de la vôtre.</p>
   ${inter('voix', 'Lecture à voix haute', 'Le hibou lit ses missives quand vous décachetez sa lettre.', R.voix)}
   ${inter('enfants', "J'ai des enfants à préparer pour l'école", "Un conseil d'habillement pour eux, selon la météo du matin et de la sortie d'école.", !!R.enfants)}
   <p class="erreur" id="err" hidden></p>
@@ -299,6 +313,24 @@ function pageGrimoire() {
   });
   brancherInter();
   let ville = R.ville; champVille(v => { ville = v; });
+  // Autres villes à suivre (3 au plus)
+  let autres = [...(R.autres || [])], aAjouter = null;
+  const dessinerAutres = () => {
+    $('#autres').innerHTML = autres.map((v, i) => `<div class="ville-suivie"><span>${esc(v.nom)} <small>${v.cp ? '(' + esc(v.cp) + ')' : ''}${v.etiquette ? ' · ' + esc(v.etiquette) : ''}</small></span><button data-i="${i}" aria-label="Retirer ${esc(v.nom)}">×</button></div>`).join('');
+    $('#autres').querySelectorAll('button').forEach(b => b.onclick = () => { autres.splice(+b.dataset.i, 1); dessinerAutres(); });
+    $('#ajoutVille').hidden = autres.length >= 3;
+    $('#noteAutres').textContent = autres.length >= 3 ? 'Trois villes suivies : retirez-en une pour en ajouter une autre.' : "Jusqu'à 3 villes en plus de la vôtre.";
+  };
+  dessinerAutres();
+  champVille(v => { aAjouter = v; }, 'autre', 'suggAutre');
+  $('#ajouter').onclick = () => {
+    const e = $('#err');
+    if (!aAjouter && $('#autre').value.trim().length > 1) aAjouter = { nom: $('#autre').value.trim().replace(/\s*\(.*$/, ''), cp: '' };
+    if (!aAjouter) { e.textContent = 'Tapez une ville, puis choisissez-la dans la liste.'; e.hidden = false; return; }
+    if (cleVille(aAjouter.nom) === cleVille((ville || R.ville).nom) || autres.some(v => cleVille(v.nom) === cleVille(aAjouter.nom))) { e.textContent = 'Cette ville est déjà suivie.'; e.hidden = false; return; }
+    autres.push({ ...aAjouter, etiquette: $('#etiquette').value.trim() });
+    aAjouter = null; $('#autre').value = ''; $('#etiquette').value = ''; dessinerAutres();
+  };
   $('#maison').onclick = () => aller('maison');
   $('#partager').onclick = () => aller('partage');
   $('#sortir').onclick = deconnexion;
@@ -308,7 +340,7 @@ function pageGrimoire() {
     if (!ville && $('#ville').value.trim().length > 1) ville = { nom: $('#ville').value.trim().replace(/\s*\(.*$/, ''), cp: '' };
     if (!ville) { e.textContent = 'Indiquez votre ville.'; e.hidden = false; return; }
     R = { ...R, themes: FAMILLES.flatMap(f => f[1].map(x => x[0])).filter(id => choix.has(id)), precisions: $('#prec').value.trim(), ville,
-      suivreVille: coche('suivre'), voix: coche('voix'), enfants: coche('enfants') };
+      suivreVille: coche('suivre'), voix: coche('voix'), enfants: coche('enfants'), autres };
     ecrire(R); aller('matin');
   };
 }
@@ -441,6 +473,12 @@ function missivesAffichees(ici, ailleurs) {
     l.push([`${ici.nom} et environs`, z || { texte: `Votre hibou découvre ${ici.nom}. Les nouvelles détaillées d'ici arriveront demain matin.`, sources: [] }]);
   }
   const zm = zone(kMaison); if (zm) l.push([zm.titre || `${R.ville.nom} et environs`, zm]);
+  for (const v of R.autres || []) {
+    const k = cleVille(v.nom); if (k === kIci && ailleurs) continue;
+    const z = zone(k), zt = z && (z.titre || `${v.nom} et environs`);
+    if (z && !l.some(x => x[1] === z)) l.push([zt, z]);
+    else if (!z) l.push([`${v.nom} et environs`, { texte: `Les nouvelles de ${v.nom} arriveront dès demain matin.`, sources: [] }]);
+  }
   for (const id of R.themes) { const mv = (missives.themes || {})[id]; if (mv) l.push([NOM_THEME[id] || id, mv]); }
   return l;
 }
