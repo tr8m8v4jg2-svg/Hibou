@@ -1,125 +1,57 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "exemple": false,
   "themes": {
     "geopolitique": {
-      "texte": "Ukraine : le calendrier des trêves de fin d'année se précise. Selon le ministère russe de la Défense, trois pauses sont prévues, heure de Kiev : du 23 décembre à 23 h au 25 décembre à 23 h, du 30 décembre au 1er janvier, puis du 5 au 7 janvier pour le Noël orthodoxe. Moscou promet de suspendre artillerie, missiles et drones pendant ces fenêtres, tout en menaçant de riposter en cas de violation. Les dates annoncées auparavant par Donald Trump ne coïncident pas exactement avec celles de Moscou.\nLe 18 décembre, Volodymyr Zelensky a dit avoir proposé aux négociateurs américains une trêve continue du 24 décembre au 8 janvier, prolongeable. Le Kremlin n'avait pas répondu, et l'institut américain ISW note que la Russie a jusqu'ici refusé toute trêve longue. Dans la nuit du 17 au 18, l'Ukraine a frappé le pont de Kertch vers la Crimée ; Kiev et Moscou divergent sur l'ampleur des dégâts, le trafic ayant repris le 18 au matin.\nMoyen-Orient : le nouveau Premier ministre israélien Gadi Eisenkot doit rencontrer Donald Trump pour la première fois ce mardi, selon son gouvernement. Autour de l'Iran, le blocus naval américain a presque tari les exportations de pétrole iranien, et Goldman Sachs prévient que le coût du fret maritime restera élevé tant que le conflit durera.\nCommerce : la Turquie a annoncé qu'elle défendrait ses intérêts face aux futures règles européennes de préférence « Made in Europe ».",
+      "bref": "Première rencontre en face à face entre Donald Trump et le nouveau Premier ministre israélien Gadi Eisenkot, mardi en Floride : Iran, Gaza et aide militaire au menu, sans annonce commune.",
+      "texte": "Donald Trump a reçu mardi 22 décembre à Mar-a-Lago, en Floride, le nouveau Premier ministre israélien Gadi Eisenkot, douze jours après son entrée en fonction. Aucune déclaration commune n'a été publiée.\nSur l'Iran, le président américain a assuré n'avoir « aucun plan immédiat », tout en jugeant le pays très affaibli. Les deux dirigeants disent partager le même objectif : empêcher Téhéran d'obtenir l'arme nucléaire. Avant la rencontre, l'entourage d'Eisenkot avait fait savoir qu'il préférait cet objectif à la recherche d'un changement de régime, et qu'il voulait une stratégie commune visant les quelque 440 kilos d'uranium hautement enrichi détenus par l'Iran, selon CBS.\nSur Gaza, Eisenkot se dit attaché au plan américain en 20 points, avec un calendrier de 18 mois pour démanteler les capacités militaires et politiques du Hamas, d'après un de ses conseillers cité par Fox News. Le Hezbollah a aussi été évoqué.\nPoint sensible : l'aide militaire. Donald Trump a affirmé qu'Israël n'aurait bientôt plus besoin de l'argent américain, sans préciser si l'accord actuel, qui prévoit 3,8 milliards de dollars par an jusqu'en 2028, serait honoré jusqu'au bout. Eisenkot comptait au contraire demander sa prolongation de cinq ans ; il ne s'est pas exprimé publiquement sur ce point après l'entretien. Interrogé sur les appels à manifester lancés par Benyamin Netanyahou en Israël, Trump a dit s'attendre à un apaisement.",
+      "analyse": "Cette première rencontre sert surtout à fixer le ton de l'après-Netanyahou. Sur l'Iran, le changement est de méthode plus que d'objectif : l'uranium enrichi devient la cible prioritaire, ce qui éloigne l'idée d'une opération pour renverser le pouvoir mais laisse ouverte l'option militaire. Le vrai signal nouveau concerne l'argent : 3,8 milliards de dollars par an, c'est l'essentiel du soutien militaire américain à Israël. Si Washington ne renouvelle pas l'accord après 2028, Israël devra financer davantage sa défense sur son propre budget, au moment où le nouveau gouvernement doit aussi gérer une forte contestation intérieure. Les deux versions, celle d'une demande de prolongation et celle d'un sevrage annoncé par Trump, ne sont pas encore conciliées : c'est le dossier à suivre.",
       "sources": [
         {
-          "nom": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+          "nom": "Fox News via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-says-no-immediate-plan-223321768.html"
         },
         {
-          "nom": "ISW / Critical Threats",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026"
+          "nom": "CBS News",
+          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
         },
         {
-          "nom": "FDD Overnight Brief",
-          "url": "https://www.fdd.org/overnight-brief/december-18-2026/"
-        },
-        {
-          "nom": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
-        }
-      ]
-    },
-    "economie": {
-      "texte": "La Banque de France a publié ses projections de décembre, bâties sur des hypothèses arrêtées fin novembre. Le tableau est celui d'une économie au ralenti : la croissance du PIB tomberait à 0,2 pour cent en 2026, après 0,9 pour cent en 2025, avant de remonter vers 0,5 pour cent en 2027, 1 pour cent en 2028 et 1,2 pour cent en 2029.\nL'inflation, mesurée par l'indice harmonisé, atteindrait 2,5 pour cent en moyenne cette année et 2,9 pour cent en 2027, poussée par l'énergie : l'institution retient un pic du baril vers 94 euros et du gaz vers 87 euros le mégawattheure au quatrième trimestre. Elle reviendrait sous 2 pour cent en 2029. En novembre, l'Insee mesurait déjà 3,2 pour cent sur un an.\nCôté emploi, le chômage, à 8,2 pour cent au troisième trimestre, culminerait à 8,4 pour cent en 2027 avant de redescendre à 8 pour cent en 2029. Les salaires par tête progresseraient de 2,1 pour cent en 2026 puis 3,1 pour cent en 2027.\nLes finances publiques restent le point dur : déficit de 5,5 pour cent du PIB cette année et 5,4 pour cent l'an prochain, et une dette qui continuerait de grimper jusqu'à environ 126 pour cent du PIB en 2029. Ces chiffres reposent sur les versions initiales des budgets 2027, dont l'adoption reste au cœur du débat politique.",
-      "sources": [
-        {
-          "nom": "Banque de France",
-          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026"
-        },
-        {
-          "nom": "Europe 1",
-          "url": "https://www.europe1.fr/economie"
+          "nom": "CTV News (AP)",
+          "url": "https://www.ctvnews.ca/world/article/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
         }
       ]
     },
     "stellantis": {
-      "texte": "Point d'étape sur un mois de décembre agité pour le groupe. En Bourse, l'action a perdu autour de 72 pour cent depuis janvier, au point que Stellantis pèse désormais moins que Renault. Le 17 décembre, le groupe a démenti toute rumeur d'augmentation de capital ; le 18, JPMorgan a retiré son soutien au titre, selon Zonebourse.\nLe 3 décembre, devant Goldman Sachs à Londres, Antonio Filosa a promis d'être plus décisif sur les coûts fixes et a chiffré à plusieurs milliards d'euros le surcoût des puces et des matières premières attendu en 2027. Il maintient l'objectif d'un flux de trésorerie industriel positif en 2027. Pour mémoire, le troisième trimestre s'était soldé par une perte nette de 0,5 milliard d'euros, une marge ajustée de 0,7 pour cent et une consommation de trésorerie de 4 milliards ; l'Europe élargie est la seule région en recul.\nEn France, des arrêts de production sont programmés à Sochaux, Mulhouse et Rennes entre décembre et janvier.\nAu Canada, Ottawa, l'Ontario et le syndicat Unifor ont signé un accord de trois ans pour relancer l'usine de Brampton, arrêtée depuis fin 2023, avec jusqu'à 159 millions de dollars canadiens par an. Chez Maserati, Enrico Galliera prendra la direction générale au 1er janvier 2027.",
+      "bref": "Stellantis prolonge les arrêts de production en France : Rennes fermé tout le mois de février, sept jours et demi de plus à Sochaux. Le groupe renonce aussi au salon CES de Las Vegas.",
+      "texte": "Les arrêts déjà programmés dans les usines françaises vont s'allonger, a confirmé Stellantis mardi 22 décembre, selon Reuters. Le motif : des stocks trop élevés. Un porte-parole explique que le groupe s'adapte à une demande qui n'est pas à son plus haut.\nÀ Rennes, où environ 2 000 salariés fabriquent le Citroën C5 Aircross, la production sera stoppée durant tout le mois de février, après deux semaines d'arrêt déjà prévues en janvier. À Sochaux, qui assemble des Peugeot, s'ajoutent sept jours et demi d'arrêt en février. Mulhouse et Poissy connaîtront aussi des pauses temporaires dans les prochaines semaines, sans dates précisées. En Amérique du Nord, toutes les usines réduiront leur production au premier trimestre 2027. Le titre a touché mardi son plus bas niveau depuis la création du groupe en janvier 2021.\nAutre signe de rigueur : Stellantis ne participera pas au CES 2027 de Las Vegas, où Antonio Filosa devait prendre la parole le 6 janvier. Le groupe dit recentrer ses moyens sur le développement des produits, la qualité et ses marchés, et affirme que la décision date d'environ un mois. Il reste présent aux salons de Detroit et de Bruxelles en janvier.",
+      "analyse": "Pour la région, Sochaux est le point clé : sept jours et demi de plus en février, cela représente environ un tiers des jours ouvrés du mois, en plus des arrêts de décembre et de janvier. Rennes, avec un mois entier, est encore plus touché, et c'est le signe que le C5 Aircross, pourtant récent, s'écoule moins vite que prévu. Réduire la production plutôt que pousser les volumes est cohérent avec la ligne d'Antonio Filosa : limiter les stocks pour ne pas les écouler à prix cassés, donc moins de ventes tactiques et de véhicules de démonstration en début d'année. Le revers, c'est un trimestre de chômage partiel pour les salariés et des volumes de facturation en baisse au premier trimestre. Le retrait du CES, quant à lui, coûte peu mais confirme que chaque poste de dépense est revu, avec un objectif de trésorerie industrielle positive en 2027.",
       "sources": [
         {
-          "nom": "MotorsActu",
-          "url": "https://motorsactu.com/stellantis-filosa-couts-fixes-goldman-sachs-decembre-2026-bourse/"
+          "nom": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/motoring/2026-12-22-stellantis-to-extend-stoppages-at-french-factories/"
         },
         {
-          "nom": "TradingSat / Zonebourse",
-          "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-stellantis-scelle-un-accord-au-canada-pour-relancer-un-site-alphavalue-reagit-au-mouvement-chez-maserati-1175445.html"
-        },
-        {
-          "nom": "MotorsActu",
-          "url": "https://motorsactu.com/tag/stellantis-immatriculations-europe-2026/"
-        }
-      ]
-    },
-    "auto-normes": {
-      "texte": "Le Parlement européen a arrêté sa position sur la révision des normes CO2 des voitures neuves. Le 15 décembre à Strasbourg, les députés ont voté par 363 voix contre 189, avec 102 abstentions selon L'Automobiliste. Les amendements qui voulaient revenir à 100 pour cent de réduction, ou descendre à 75 pour cent, ont été rejetés.\nConcrètement, l'objectif 2035 pour les voitures passe de 100 à 95 pour cent de réduction des émissions moyennes. Jusqu'à 7,5 points pourraient être compensés par des crédits liés à l'acier bas carbone produit dans l'Union, ce qui ramène l'effort direct à 87,5 pour cent ; avant fin 2034, ces crédits seraient plafonnés à 3 points. Pour les utilitaires, la cible 2035 tombe à 80 pour cent et celle de 2030 à 35 pour cent.\nD'autres souplesses sont prévues : un coefficient de 1,4 pour les petites électriques de moins de 4,20 mètres fabriquées en Europe, le maintien du calcul actuel des hybrides rechargeables jusqu'à fin 2029, et l'ouverture de la catégorie zéro émission aux véhicules roulant uniquement aux carburants renouvelables.\nLe texte n'est pas définitif : les États membres n'ont pas encore de position commune et les négociations avec le Conseil restent à mener. D'ici là, le règlement de 2023 s'applique. L'ONG Transport et Environnement estime que la part de l'électrique pourrait plafonner vers 69 pour cent des ventes en 2035.",
-      "sources": [
-        {
-          "nom": "Toute l'Europe",
-          "url": "https://www.touteleurope.eu/economie-et-social/automobile-le-parlement-europeen-revoit-les-regles-du-jeu-pour-2035/"
-        },
-        {
-          "nom": "L'Automobiliste",
-          "url": "https://lautomobiliste.fr/16/12/2026/voitures-thermiques-2035-vote-parlement-europeen/"
-        },
-        {
-          "nom": "Journal de l'Automobile",
-          "url": "https://journalauto.com/industrie/industrie-automobile-le-parlement-europeen-confirme-lassouplissement-des-objectifs-co2-pour-2035/"
+          "nom": "Just Auto",
+          "url": "https://www.just-auto.com/news/stellantis-pulls-out-ces-2027/"
         }
       ]
     },
     "jeux-video": {
-      "texte": "Les soldes d'hiver de Steam battent leur plein : lancées le jeudi 17 décembre à 19 heures, elles courent jusqu'au 4 janvier 2027, et les votes des Steam Awards sont ouverts en parallèle. De quoi rattraper les sorties de l'année à prix réduit.\nLa semaine des fêtes reste calme côté nouveautés. Sur PC, DRAMAtical Murder re:code est attendu sur Steam le 24 décembre, et le jeu Rest Stop le 28.\nLa semaine passée a surtout profité à la Switch 2, qui a reçu plusieurs portages : Commandos Origins avec son extension en Crète, Yooka-Laylee and the Impossible Lair en édition définitive, et Ravenswatch. Côté Nintendo toujours, Millenium rapporte qu'un Nintendo Direct d'environ un quart d'heure consacré au prochain Metroid serait le premier rendez-vous de 2027.\nÀ plus long terme, les retombées des Game Awards se poursuivent : le remake de Star Wars Knights of the Old Republic a été dévoilé, et FromSoftware a annoncé Armored Core Prisoner's Vigil pour 2027, tout en repoussant The Duskbloods à l'an prochain. Pour GTA 6, le mode en ligne ne serait pas attendu avant l'été 2027, selon des sources reprises par Millenium. Enfin, la démo de Tropico 7 est prolongée jusqu'au 6 janvier.",
+      "bref": "La première bande-annonce du film The Legend of Zelda a été dévoilée mardi, avec de nouveaux noms au casting, dont Sam Neill en roi Rhoam.",
+      "texte": "Le Nintendo Direct de mardi a tenu sa promesse : la première vraie bande-annonce du film The Legend of Zelda en prises de vue réelles est en ligne. On y aperçoit notamment l'Arbre Mojo, le château d'Hyrule et les Gorons, avec des clins d'œil à Ocarina of Time et à Tears of the Kingdom selon Nintendo Life.\nLe casting s'est étoffé. Outre le duo déjà connu, on sait désormais qu'Uli Latukefu incarne Ganondorf, Dichen Lachman joue Impa, Sam Neill prête ses traits au roi Rhoam et Simon Helberg, vu dans The Big Bang Theory, interprète le marchand Beedle. Shigeru Miyamoto et Avi Arad produisent le film, coproduit par Sony.\nAucun nouveau jeu n'a été annoncé pendant cette présentation, entièrement consacrée au cinéma. Les premières réactions des fans sur les réseaux sociaux sont largement enthousiastes.",
       "sources": [
         {
-          "nom": "Millenium",
-          "url": "https://www.millenium.org/news"
+          "nom": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
         },
         {
-          "nom": "dLcompare",
-          "url": "https://www.dlcompare.fr/actualites-gaming/sorties-de-jeux-video-de-cette-semaine-decembre-2026-semaine-51"
-        },
-        {
-          "nom": "Gameblog",
-          "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859"
+          "nom": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released"
         }
       ]
     }
   },
-  "local": {
-    "vesoul": {
-      "titre": "Vesoul et environs",
-      "communes": [
-        "vesoul",
-        "chariez",
-        "noidans-les-vesoul",
-        "navenne",
-        "echenoz-la-meline",
-        "frotey-les-vesoul",
-        "vaivre-et-montoille",
-        "pusey",
-        "quincey",
-        "rioz"
-      ],
-      "texte": "À Rioz, à une vingtaine de kilomètres de Vesoul, le groupe Abéo, spécialiste des équipements de sport, a été désigné fournisseur privilégié des Jeux olympiques et paralympiques de Los Angeles en 2028. L'annonce a été faite le 20 décembre par le comité d'organisation. L'entreprise haut-saônoise confirme ainsi une belle fidélité olympique : elle avait déjà équipé Londres, Rio, Tokyo et Paris.\nPour l'an prochain, la base aérienne de Luxeuil-Saint-Sauveur accueillera un meeting national de l'air les 18 et 19 septembre 2027.\nMétéo du jour sur le secteur : bruine le matin vers 4 degrés, brume l'après-midi et brouillard dense attendu en soirée, prudence sur les routes.",
-      "sources": [
-        {
-          "nom": "macommune.info",
-          "url": "https://www.macommune.info/rioz-abeo-retenu-comme-equipementier-des-jeux-de-los-angeles-2028/"
-        },
-        {
-          "nom": "macommune.info",
-          "url": "https://www.macommune.info/un-meeting-national-de-lair-se-tiendra-en-2027-a-la-ba116/"
-        },
-        {
-          "nom": "Météo Horizon",
-          "url": "https://www.meteohorizon.com/europe/france/bourgogne-franche-comte/haute-saone/vesoul/today"
-        }
-      ]
-    }
-  },
-  "bonneNouvelle": "L'entreprise haut-saônoise Abéo, installée à Rioz, équipera les Jeux olympiques et paralympiques de Los Angeles en 2028.",
-  "formule": "Que la bruine de ce matin vous soit légère, et que chaque goutte vous rapproche d'une journée qui brille de l'intérieur."
+  "local": {},
+  "bonneNouvelle": "Grâce à cinquante ans d'interdiction de la chasse, le rorqual boréal sort de la catégorie des espèces en danger : ils seraient environ 45 000 adultes aujourd'hui, trois fois plus qu'au milieu des années 1970.",
+  "formule": "Que cette avant-veille de Noël vous trouve léger comme un flocon et lumineux comme une guirlande qu'on allume pour la première fois."
 }
