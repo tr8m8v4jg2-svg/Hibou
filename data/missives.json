@@ -1,57 +1,63 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "exemple": false,
   "themes": {
     "geopolitique": {
-      "bref": "Première rencontre en face à face entre Donald Trump et le nouveau Premier ministre israélien Gadi Eisenkot, mardi en Floride : Iran, Gaza et aide militaire au menu, sans annonce commune.",
-      "texte": "Donald Trump a reçu mardi 22 décembre à Mar-a-Lago, en Floride, le nouveau Premier ministre israélien Gadi Eisenkot, douze jours après son entrée en fonction. Aucune déclaration commune n'a été publiée.\nSur l'Iran, le président américain a assuré n'avoir « aucun plan immédiat », tout en jugeant le pays très affaibli. Les deux dirigeants disent partager le même objectif : empêcher Téhéran d'obtenir l'arme nucléaire. Avant la rencontre, l'entourage d'Eisenkot avait fait savoir qu'il préférait cet objectif à la recherche d'un changement de régime, et qu'il voulait une stratégie commune visant les quelque 440 kilos d'uranium hautement enrichi détenus par l'Iran, selon CBS.\nSur Gaza, Eisenkot se dit attaché au plan américain en 20 points, avec un calendrier de 18 mois pour démanteler les capacités militaires et politiques du Hamas, d'après un de ses conseillers cité par Fox News. Le Hezbollah a aussi été évoqué.\nPoint sensible : l'aide militaire. Donald Trump a affirmé qu'Israël n'aurait bientôt plus besoin de l'argent américain, sans préciser si l'accord actuel, qui prévoit 3,8 milliards de dollars par an jusqu'en 2028, serait honoré jusqu'au bout. Eisenkot comptait au contraire demander sa prolongation de cinq ans ; il ne s'est pas exprimé publiquement sur ce point après l'entretien. Interrogé sur les appels à manifester lancés par Benyamin Netanyahou en Israël, Trump a dit s'attendre à un apaisement.",
-      "analyse": "Cette première rencontre sert surtout à fixer le ton de l'après-Netanyahou. Sur l'Iran, le changement est de méthode plus que d'objectif : l'uranium enrichi devient la cible prioritaire, ce qui éloigne l'idée d'une opération pour renverser le pouvoir mais laisse ouverte l'option militaire. Le vrai signal nouveau concerne l'argent : 3,8 milliards de dollars par an, c'est l'essentiel du soutien militaire américain à Israël. Si Washington ne renouvelle pas l'accord après 2028, Israël devra financer davantage sa défense sur son propre budget, au moment où le nouveau gouvernement doit aussi gérer une forte contestation intérieure. Les deux versions, celle d'une demande de prolongation et celle d'un sevrage annoncé par Trump, ne sont pas encore conciliées : c'est le dossier à suivre.",
+      "bref": "La première trêve des fêtes a démarré mercredi soir en Ukraine, juste après l'une des plus lourdes vagues de frappes russes du mois : au moins dix morts dans le pays.",
+      "texte": "Quelques heures avant l'entrée en vigueur de la première pause de 48 heures, la Russie a lancé mercredi 23 décembre une attaque massive sur l'Ukraine. Selon Volodymyr Zelensky, 36 missiles balistiques, une quarantaine de missiles de croisière et plus de 240 drones ont été tirés. Faute d'intercepteurs en nombre suffisant, peu de missiles balistiques ont pu être abattus.\nLe bilan relevé par CBS fait état d'au moins dix morts dans le pays, dont sept à Zaporijjia, parmi lesquels une mère et ses deux filles. À Kiev, les autorités ont compté des victimes dans au moins quatre quartiers, et environ 360 000 habitants ont été un temps privés d'électricité. Un drone a touché le bâtiment principal du Comité international de la Croix-Rouge dans la capitale, ainsi qu'une résidence diplomatique canadienne ; Ottawa a convoqué l'ambassadeur russe.\nMoscou affirme avoir visé des sites militaires, énergétiques et portuaires ainsi que des usines d'armement, et accuse Kiev d'avoir lui-même envoyé des centaines de drones. Les deux camps nient viser les civils. La trêve, négociée par Washington, a ensuite commencé dans la nuit comme prévu.",
+      "analyse": "Le scénario n'est pas nouveau : chaque camp cherche à frapper fort juste avant une pause pour arriver en position de force. Le chiffre clé est celui des missiles balistiques, 36 en une nuit, car ce sont les plus difficiles à intercepter et l'Ukraine dit manquer de munitions pour les arrêter. La frappe sur la Croix-Rouge et sur une résidence canadienne élargit le cercle des pays directement concernés, ce qui pèsera sur le ton des discussions. Pour la suite, le test est simple : si ces 48 heures se passent sans incident majeur, les deux autres trêves prévues, au Nouvel An puis début janvier, gagneront en crédibilité ; une violation fournirait à chacun un argument pour accuser l'autre.",
       "sources": [
         {
-          "nom": "Fox News via Yahoo",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-says-no-immediate-plan-223321768.html"
-        },
-        {
           "nom": "CBS News",
-          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+          "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
         },
         {
-          "nom": "CTV News (AP)",
-          "url": "https://www.ctvnews.ca/world/article/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
         }
       ]
     },
     "stellantis": {
-      "bref": "Stellantis prolonge les arrêts de production en France : Rennes fermé tout le mois de février, sept jours et demi de plus à Sochaux. Le groupe renonce aussi au salon CES de Las Vegas.",
-      "texte": "Les arrêts déjà programmés dans les usines françaises vont s'allonger, a confirmé Stellantis mardi 22 décembre, selon Reuters. Le motif : des stocks trop élevés. Un porte-parole explique que le groupe s'adapte à une demande qui n'est pas à son plus haut.\nÀ Rennes, où environ 2 000 salariés fabriquent le Citroën C5 Aircross, la production sera stoppée durant tout le mois de février, après deux semaines d'arrêt déjà prévues en janvier. À Sochaux, qui assemble des Peugeot, s'ajoutent sept jours et demi d'arrêt en février. Mulhouse et Poissy connaîtront aussi des pauses temporaires dans les prochaines semaines, sans dates précisées. En Amérique du Nord, toutes les usines réduiront leur production au premier trimestre 2027. Le titre a touché mardi son plus bas niveau depuis la création du groupe en janvier 2021.\nAutre signe de rigueur : Stellantis ne participera pas au CES 2027 de Las Vegas, où Antonio Filosa devait prendre la parole le 6 janvier. Le groupe dit recentrer ses moyens sur le développement des produits, la qualité et ses marchés, et affirme que la décision date d'environ un mois. Il reste présent aux salons de Detroit et de Bruxelles en janvier.",
-      "analyse": "Pour la région, Sochaux est le point clé : sept jours et demi de plus en février, cela représente environ un tiers des jours ouvrés du mois, en plus des arrêts de décembre et de janvier. Rennes, avec un mois entier, est encore plus touché, et c'est le signe que le C5 Aircross, pourtant récent, s'écoule moins vite que prévu. Réduire la production plutôt que pousser les volumes est cohérent avec la ligne d'Antonio Filosa : limiter les stocks pour ne pas les écouler à prix cassés, donc moins de ventes tactiques et de véhicules de démonstration en début d'année. Le revers, c'est un trimestre de chômage partiel pour les salariés et des volumes de facturation en baisse au premier trimestre. Le retrait du CES, quant à lui, coûte peu mais confirme que chaque poste de dépense est revu, avec un objectif de trésorerie industrielle positive en 2027.",
+      "bref": "L'action Stellantis a aligné mardi une cinquième séance de hausse, aidée par la vente d'une participation dans le cuivre à Rio Tinto pour 228 millions de dollars.",
+      "texte": "Après avoir touché son plus bas historique, le titre Stellantis se reprend : il a gagné 2,6 pour cent mardi à Milan, à 2,92 euros, sa cinquième hausse d'affilée selon Investing.com.\nLe principal moteur est une cession annoncée le 21 décembre : Stellantis vend à Rio Tinto sa participation de 18,2 pour cent dans McEwen Copper, la société qui porte le projet de mine de cuivre de Los Azules, en Argentine, pour 228 millions de dollars. Le groupe avait pris cette part pour sécuriser du cuivre destiné à ses véhicules électriques.\nLe marché salue aussi la réduction des stocks engagée par la direction. Malgré ce rebond, l'action reste en baisse d'environ 68 pour cent depuis janvier, très loin de son plus haut de l'année, près de 9,85 euros.",
+      "analyse": "228 millions de dollars, c'est peu à l'échelle du groupe, mais c'est de la trésorerie immédiate. Le signal compte autant que le montant : Stellantis préfère désormais vendre des actifs non essentiels plutôt que lever de l'argent auprès des actionnaires. Revendre une part dans une mine de cuivre montre aussi que la sécurisation des matières premières pour l'électrique n'est plus prioritaire face au besoin de liquidités. Cinq séances de hausse ne font pas une tendance : à 2,92 euros, le titre reste à moins d'un tiers de son niveau de janvier.",
       "sources": [
         {
-          "nom": "Reuters via TimesLIVE",
-          "url": "https://www.timeslive.co.za/motoring/2026-12-22-stellantis-to-extend-stoppages-at-french-factories/"
-        },
-        {
-          "nom": "Just Auto",
-          "url": "https://www.just-auto.com/news/stellantis-pulls-out-ces-2027/"
-        }
-      ]
-    },
-    "jeux-video": {
-      "bref": "La première bande-annonce du film The Legend of Zelda a été dévoilée mardi, avec de nouveaux noms au casting, dont Sam Neill en roi Rhoam.",
-      "texte": "Le Nintendo Direct de mardi a tenu sa promesse : la première vraie bande-annonce du film The Legend of Zelda en prises de vue réelles est en ligne. On y aperçoit notamment l'Arbre Mojo, le château d'Hyrule et les Gorons, avec des clins d'œil à Ocarina of Time et à Tears of the Kingdom selon Nintendo Life.\nLe casting s'est étoffé. Outre le duo déjà connu, on sait désormais qu'Uli Latukefu incarne Ganondorf, Dichen Lachman joue Impa, Sam Neill prête ses traits au roi Rhoam et Simon Helberg, vu dans The Big Bang Theory, interprète le marchand Beedle. Shigeru Miyamoto et Avi Arad produisent le film, coproduit par Sony.\nAucun nouveau jeu n'a été annoncé pendant cette présentation, entièrement consacrée au cinéma. Les premières réactions des fans sur les réseaux sociaux sont largement enthousiastes.",
-      "sources": [
-        {
-          "nom": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
-        },
-        {
-          "nom": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released"
+          "nom": "Investing.com",
+          "url": "https://investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040"
         }
       ]
     }
   },
-  "local": {},
-  "bonneNouvelle": "Grâce à cinquante ans d'interdiction de la chasse, le rorqual boréal sort de la catégorie des espèces en danger : ils seraient environ 45 000 adultes aujourd'hui, trois fois plus qu'au milieu des années 1970.",
-  "formule": "Que cette avant-veille de Noël vous trouve léger comme un flocon et lumineux comme une guirlande qu'on allume pour la première fois."
+  "local": {
+    "vesoul": {
+      "titre": "Vesoul et environs",
+      "communes": [
+        "vesoul",
+        "chariez",
+        "noidans-les-vesoul",
+        "navenne",
+        "echenoz-la-meline",
+        "frotey-les-vesoul",
+        "vaivre-et-montoille",
+        "pusey",
+        "quincey",
+        "saulx"
+      ],
+      "bref": "Vesoul a voté son budget 2027 : 6,73 millions d'euros d'investissements, en hausse de 42 pour cent, sans hausse des taux d'impôts locaux.",
+      "texte": "Le conseil municipal de Vesoul a adopté le 19 décembre son budget pour 2027. Il atteint 28,67 millions d'euros au total, dont 21,94 millions pour le fonctionnement, en hausse d'un peu plus de 2 pour cent. Les investissements prévus montent à 6,73 millions d'euros, soit 42 pour cent de plus que dans le budget précédent. Les taux des impôts municipaux restent inchangés. Ces sommes sont des prévisions, pas un calendrier de chantiers.\nPratique : à Saulx, l'espace France Services du Triangle Vert est fermé jusqu'au vendredi 25 décembre inclus, et l'accueil du relais petite enfance ne reprendra qu'après le 5 janvier.",
+      "sources": [
+        {
+          "nom": "JDS",
+          "url": "https://www.jds.fr/vesoul/actu/budget-municipal-de-vesoul-plus-de-6-7-millions-d-euros-pour-les-investissements-1903724_A"
+        },
+        {
+          "nom": "JDS",
+          "url": "https://www.jds.fr/vesoul/actu/fermeture-de-france-services-et-du-relais-petite-enfance-du-triangle-vert-a-saulx-1903736_A"
+        }
+      ]
+    }
+  },
+  "bonneNouvelle": "S.O.S Amitié prépare l'ouverture d'un poste d'écoute dans l'agglomération de Vesoul début février : trois bénévoles sont déjà en formation.",
+  "formule": "Que ce jour de veille de fête vous offre le plaisir des choses simples : une table qui se prépare, des rires qui arrivent et le temps de savourer."
 }
