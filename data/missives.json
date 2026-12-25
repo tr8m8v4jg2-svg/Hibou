@@ -1,63 +1,59 @@
 {
-  "date": "2026-12-24",
-  "exemple": false,
-  "themes": {
-    "geopolitique": {
-      "bref": "La première trêve des fêtes a démarré mercredi soir en Ukraine, juste après l'une des plus lourdes vagues de frappes russes du mois : au moins dix morts dans le pays.",
-      "texte": "Quelques heures avant l'entrée en vigueur de la première pause de 48 heures, la Russie a lancé mercredi 23 décembre une attaque massive sur l'Ukraine. Selon Volodymyr Zelensky, 36 missiles balistiques, une quarantaine de missiles de croisière et plus de 240 drones ont été tirés. Faute d'intercepteurs en nombre suffisant, peu de missiles balistiques ont pu être abattus.\nLe bilan relevé par CBS fait état d'au moins dix morts dans le pays, dont sept à Zaporijjia, parmi lesquels une mère et ses deux filles. À Kiev, les autorités ont compté des victimes dans au moins quatre quartiers, et environ 360 000 habitants ont été un temps privés d'électricité. Un drone a touché le bâtiment principal du Comité international de la Croix-Rouge dans la capitale, ainsi qu'une résidence diplomatique canadienne ; Ottawa a convoqué l'ambassadeur russe.\nMoscou affirme avoir visé des sites militaires, énergétiques et portuaires ainsi que des usines d'armement, et accuse Kiev d'avoir lui-même envoyé des centaines de drones. Les deux camps nient viser les civils. La trêve, négociée par Washington, a ensuite commencé dans la nuit comme prévu.",
-      "analyse": "Le scénario n'est pas nouveau : chaque camp cherche à frapper fort juste avant une pause pour arriver en position de force. Le chiffre clé est celui des missiles balistiques, 36 en une nuit, car ce sont les plus difficiles à intercepter et l'Ukraine dit manquer de munitions pour les arrêter. La frappe sur la Croix-Rouge et sur une résidence canadienne élargit le cercle des pays directement concernés, ce qui pèsera sur le ton des discussions. Pour la suite, le test est simple : si ces 48 heures se passent sans incident majeur, les deux autres trêves prévues, au Nouvel An puis début janvier, gagneront en crédibilité ; une violation fournirait à chacun un argument pour accuser l'autre.",
-      "sources": [
-        {
-          "nom": "CBS News",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
-        },
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
-        }
-      ]
+ "date": "2026-12-25",
+ "exemple": false,
+ "themes": {
+  "geopolitique": {
+   "bref": "Russes et Ukrainiens s'accusent de violer la trêve des fêtes ; Zelensky propose de la prolonger sans interruption jusqu'au 7 janvier.",
+   "texte": "La première trêve des fêtes est en place depuis mercredi 23 décembre à 22 heures, heure de Paris, pour 48 heures. Elle n'empêche pas les deux camps de s'accuser mutuellement.\nLe ministère russe de la Défense dit avoir relevé 346 violations côté ukrainien, avec des tirs d'artillerie et des attaques de drones. Volodymyr Zelensky signale de son côté des violations russes sur la ligne de front : petits drones de combat, artillerie, largages de munitions et armes légères, avec des morts et des blessés. Aucun de ces décomptes n'a pu être vérifié de façon indépendante.\nKiev a promis de répondre de la même manière en cas d'attaque, et Moscou menace d'une riposte massive et immédiate. Le président ukrainien propose aussi que la pause ne soit pas interrompue et dure au moins jusqu'au Noël orthodoxe, le 7 janvier, au lieu de trois pauses séparées. La deuxième est prévue du 31 décembre au 2 janvier, la troisième du 6 au 8 janvier.",
+   "analyse": "Le dispositif repose sur des pauses courtes négociées par Washington, avec un suivi passant par le commandement américain en Europe. Les accusations croisées des premières heures ressemblent à celles des trêves de Pâques passées, qui n'avaient pas débouché sur un arrêt durable. La proposition de Kiev de relier les trois pauses vise à tester la volonté de Moscou de prolonger le silence des armes ; le Kremlin, lui, conditionne la suite au comportement ukrainien. L'enjeu des prochains jours est donc moins le nombre d'incidents locaux que la tenue, ou non, des grandes frappes à distance.",
+   "sources": [
+    {
+     "nom": "BFMTV via Yahoo Actualités",
+     "url": "https://fr.news.yahoo.com/guerre-ukraine-russie-accuse-kiev-091733705.html"
     },
-    "stellantis": {
-      "bref": "L'action Stellantis a aligné mardi une cinquième séance de hausse, aidée par la vente d'une participation dans le cuivre à Rio Tinto pour 228 millions de dollars.",
-      "texte": "Après avoir touché son plus bas historique, le titre Stellantis se reprend : il a gagné 2,6 pour cent mardi à Milan, à 2,92 euros, sa cinquième hausse d'affilée selon Investing.com.\nLe principal moteur est une cession annoncée le 21 décembre : Stellantis vend à Rio Tinto sa participation de 18,2 pour cent dans McEwen Copper, la société qui porte le projet de mine de cuivre de Los Azules, en Argentine, pour 228 millions de dollars. Le groupe avait pris cette part pour sécuriser du cuivre destiné à ses véhicules électriques.\nLe marché salue aussi la réduction des stocks engagée par la direction. Malgré ce rebond, l'action reste en baisse d'environ 68 pour cent depuis janvier, très loin de son plus haut de l'année, près de 9,85 euros.",
-      "analyse": "228 millions de dollars, c'est peu à l'échelle du groupe, mais c'est de la trésorerie immédiate. Le signal compte autant que le montant : Stellantis préfère désormais vendre des actifs non essentiels plutôt que lever de l'argent auprès des actionnaires. Revendre une part dans une mine de cuivre montre aussi que la sécurisation des matières premières pour l'électrique n'est plus prioritaire face au besoin de liquidités. Cinq séances de hausse ne font pas une tendance : à 2,92 euros, le titre reste à moins d'un tiers de son niveau de janvier.",
-      "sources": [
-        {
-          "nom": "Investing.com",
-          "url": "https://investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040"
-        }
-      ]
+    {
+     "nom": "Political.org",
+     "url": "https://political.org/2026/12/24/zelenskyy-reports-violations-by-the-russian-side-as-trump-brokered-christmas-ceasefire-in-ukraine-begins/"
     }
+   ]
   },
-  "local": {
-    "vesoul": {
-      "titre": "Vesoul et environs",
-      "communes": [
-        "vesoul",
-        "chariez",
-        "noidans-les-vesoul",
-        "navenne",
-        "echenoz-la-meline",
-        "frotey-les-vesoul",
-        "vaivre-et-montoille",
-        "pusey",
-        "quincey",
-        "saulx"
-      ],
-      "bref": "Vesoul a voté son budget 2027 : 6,73 millions d'euros d'investissements, en hausse de 42 pour cent, sans hausse des taux d'impôts locaux.",
-      "texte": "Le conseil municipal de Vesoul a adopté le 19 décembre son budget pour 2027. Il atteint 28,67 millions d'euros au total, dont 21,94 millions pour le fonctionnement, en hausse d'un peu plus de 2 pour cent. Les investissements prévus montent à 6,73 millions d'euros, soit 42 pour cent de plus que dans le budget précédent. Les taux des impôts municipaux restent inchangés. Ces sommes sont des prévisions, pas un calendrier de chantiers.\nPratique : à Saulx, l'espace France Services du Triangle Vert est fermé jusqu'au vendredi 25 décembre inclus, et l'accueil du relais petite enfance ne reprendra qu'après le 5 janvier.",
-      "sources": [
-        {
-          "nom": "JDS",
-          "url": "https://www.jds.fr/vesoul/actu/budget-municipal-de-vesoul-plus-de-6-7-millions-d-euros-pour-les-investissements-1903724_A"
-        },
-        {
-          "nom": "JDS",
-          "url": "https://www.jds.fr/vesoul/actu/fermeture-de-france-services-et-du-relais-petite-enfance-du-triangle-vert-a-saulx-1903736_A"
-        }
-      ]
+  "stellantis": {
+   "bref": "Stellantis arrête cet hiver 19 de ses 45 usines d'assemblage, dont Mulhouse, Poissy et Melfi, et neuf en Amérique du Nord début 2027.",
+   "texte": "Les arrêts de production s'étendent bien au delà de la France. Selon Le Monde, repris par L'argus, 19 des 45 usines d'assemblage du groupe sont concernées cet hiver.\nEn France, quatre sites sur cinq sont touchés : en plus de Rennes et Sochaux, Mulhouse est à l'arrêt du 19 décembre au 11 janvier, et Poissy figure aussi sur la liste. En Italie, Melfi ne produit plus du 21 décembre au 10 février, tandis que Mirafiori, à Turin, passera en janvier à une seule équipe, ce qui met fin à 330 contrats temporaires. En Amérique du Nord, neuf usines fermeront temporairement au premier trimestre 2027, aux États-Unis, au Canada et au Mexique.",
+   "analyse": "Ces arrêts servent à écouler les stocks et à caler la production sur une demande plus faible. Ils s'inscrivent dans le plan FaSTLAne 2030, qui prévoit de réduire de plus de 800 000 véhicules par an la capacité européenne du groupe d'ici 2030. Pour les fournisseurs et les sous-traitants, notamment autour de Sochaux et Mulhouse, cela signifie des commandes au ralenti jusqu'à la mi-janvier au moins.",
+   "sources": [
+    {
+     "nom": "L'argus",
+     "url": "https://www.largus.fr/pros/actualite-automobile/stellantis-suspend-la-production-de-dix-neuf-usines-dans-le-monde-40023399.html"
     }
-  },
-  "bonneNouvelle": "S.O.S Amitié prépare l'ouverture d'un poste d'écoute dans l'agglomération de Vesoul début février : trois bénévoles sont déjà en formation.",
-  "formule": "Que ce jour de veille de fête vous offre le plaisir des choses simples : une table qui se prépare, des rires qui arrivent et le temps de savourer."
+   ]
+  }
+ },
+ "local": {
+  "vesoul": {
+   "titre": "Vesoul et environs",
+   "communes": [
+    "vesoul",
+    "chariez",
+    "noidans-les-vesoul",
+    "navenne",
+    "echenoz-la-meline",
+    "frotey-les-vesoul",
+    "vaivre-et-montoille",
+    "pusey",
+    "quincey",
+    "saulx"
+   ],
+   "bref": "L'agglomération de Vesoul augmente le prix de l'eau et de l'assainissement, une première depuis sept ans.",
+   "texte": "Le 17 décembre, les élus de l'agglomération de Vesoul ont voté une hausse des tarifs de l'eau potable et de l'assainissement, la première depuis sept ans. Elle porte à la fois sur l'abonnement et sur la part liée à la consommation, pour environ 8 500 compteurs.\nL'agglomération l'explique par la baisse des volumes d'eau vendus et la hausse du coût d'entretien des réseaux. Le montant exact de l'augmentation pour chaque foyer n'a pas encore été publié : il faudra regarder la prochaine facture.",
+   "sources": [
+    {
+     "nom": "JDS Vesoul",
+     "url": "https://www.jds.fr/vesoul/actu/hausse-des-tarifs-de-l-eau-et-de-l-assainissement-dans-l-agglomeration-de-vesoul-1906892_A"
+    }
+   ]
+  }
+ },
+ "bonneNouvelle": "Depuis le début de la trêve, selon Volodymyr Zelensky, la Russie n'a lancé aucun missile ni drone à longue portée sur l'Ukraine.",
+ "formule": "Que ce matin de Noël vous trouve le cœur léger, la maison chaude et des sourires à chaque coin de table."
 }
