@@ -1,59 +1,20 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "exemple": false,
  "themes": {
   "geopolitique": {
-   "bref": "Russes et Ukrainiens s'accusent de violer la trêve des fêtes ; Zelensky propose de la prolonger sans interruption jusqu'au 7 janvier.",
-   "texte": "La première trêve des fêtes est en place depuis mercredi 23 décembre à 22 heures, heure de Paris, pour 48 heures. Elle n'empêche pas les deux camps de s'accuser mutuellement.\nLe ministère russe de la Défense dit avoir relevé 346 violations côté ukrainien, avec des tirs d'artillerie et des attaques de drones. Volodymyr Zelensky signale de son côté des violations russes sur la ligne de front : petits drones de combat, artillerie, largages de munitions et armes légères, avec des morts et des blessés. Aucun de ces décomptes n'a pu être vérifié de façon indépendante.\nKiev a promis de répondre de la même manière en cas d'attaque, et Moscou menace d'une riposte massive et immédiate. Le président ukrainien propose aussi que la pause ne soit pas interrompue et dure au moins jusqu'au Noël orthodoxe, le 7 janvier, au lieu de trois pauses séparées. La deuxième est prévue du 31 décembre au 2 janvier, la troisième du 6 au 8 janvier.",
-   "analyse": "Le dispositif repose sur des pauses courtes négociées par Washington, avec un suivi passant par le commandement américain en Europe. Les accusations croisées des premières heures ressemblent à celles des trêves de Pâques passées, qui n'avaient pas débouché sur un arrêt durable. La proposition de Kiev de relier les trois pauses vise à tester la volonté de Moscou de prolonger le silence des armes ; le Kremlin, lui, conditionne la suite au comportement ukrainien. L'enjeu des prochains jours est donc moins le nombre d'incidents locaux que la tenue, ou non, des grandes frappes à distance.",
+   "bref": "La trêve de Noël a pris fin jeudi soir, et Kiev a été visée par des missiles balistiques environ une heure après. Le Kremlin dit n'avoir reçu aucune proposition concrète pour prolonger la pause.",
+   "texte": "La première trêve des fêtes a expiré jeudi 25 décembre au soir, au bout des 48 heures prévues. Environ une heure plus tard, autour de minuit heure de Kiev, la capitale ukrainienne a été la cible de missiles balistiques. Le maire Vitali Klitschko a appelé les habitants à rester dans les abris ; au moins deux explosions ont été entendues. Le bilan n'était pas connu au moment de la publication des premières dépêches.\nPendant la pause elle-même, l'Ukraine affirme que des frappes russes ont tué deux personnes dans la région de Donetsk. Moscou, de son côté, accuse désormais Kiev de plus de 3 000 violations, surtout par des drones.\nSur l'idée ukrainienne d'une pause continue jusqu'au Noël orthodoxe, le Kremlin répond que Vladimir Poutine n'a reçu aucune proposition concrète. Les deux pauses suivantes, au Nouvel An et au Noël orthodoxe, restent pour l'instant au programme.",
+   "analyse": "Le décompte russe des violations est passé d'environ 350 au premier jour à plus de 3 000 sur l'ensemble des 48 heures, un chiffre qu'aucune source indépendante ne peut vérifier, pas plus que les accusations ukrainiennes. La reprise rapide des tirs sur Kiev montre que la trêve a été appliquée comme une parenthèse datée, et non comme l'amorce d'un cessez-le-feu. En renvoyant la balle sur l'absence de proposition concrète, Moscou ne ferme pas la porte à une prolongation mais en laisse l'initiative à Kiev et à Washington, médiateur de ces pauses. Le prochain test sera la pause du Nouvel An : sa tenue dira si ce calendrier en trois temps survit à la reprise des frappes.",
    "sources": [
     {
-     "nom": "BFMTV via Yahoo Actualités",
-     "url": "https://fr.news.yahoo.com/guerre-ukraine-russie-accuse-kiev-091733705.html"
-    },
-    {
-     "nom": "Political.org",
-     "url": "https://political.org/2026/12/24/zelenskyy-reports-violations-by-the-russian-side-as-trump-brokered-christmas-ceasefire-in-ukraine-begins/"
-    }
-   ]
-  },
-  "stellantis": {
-   "bref": "Stellantis arrête cet hiver 19 de ses 45 usines d'assemblage, dont Mulhouse, Poissy et Melfi, et neuf en Amérique du Nord début 2027.",
-   "texte": "Les arrêts de production s'étendent bien au delà de la France. Selon Le Monde, repris par L'argus, 19 des 45 usines d'assemblage du groupe sont concernées cet hiver.\nEn France, quatre sites sur cinq sont touchés : en plus de Rennes et Sochaux, Mulhouse est à l'arrêt du 19 décembre au 11 janvier, et Poissy figure aussi sur la liste. En Italie, Melfi ne produit plus du 21 décembre au 10 février, tandis que Mirafiori, à Turin, passera en janvier à une seule équipe, ce qui met fin à 330 contrats temporaires. En Amérique du Nord, neuf usines fermeront temporairement au premier trimestre 2027, aux États-Unis, au Canada et au Mexique.",
-   "analyse": "Ces arrêts servent à écouler les stocks et à caler la production sur une demande plus faible. Ils s'inscrivent dans le plan FaSTLAne 2030, qui prévoit de réduire de plus de 800 000 véhicules par an la capacité européenne du groupe d'ici 2030. Pour les fournisseurs et les sous-traitants, notamment autour de Sochaux et Mulhouse, cela signifie des commandes au ralenti jusqu'à la mi-janvier au moins.",
-   "sources": [
-    {
-     "nom": "L'argus",
-     "url": "https://www.largus.fr/pros/actualite-automobile/stellantis-suspend-la-production-de-dix-neuf-usines-dans-le-monde-40023399.html"
+     "nom": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
     }
    ]
   }
  },
- "local": {
-  "vesoul": {
-   "titre": "Vesoul et environs",
-   "communes": [
-    "vesoul",
-    "chariez",
-    "noidans-les-vesoul",
-    "navenne",
-    "echenoz-la-meline",
-    "frotey-les-vesoul",
-    "vaivre-et-montoille",
-    "pusey",
-    "quincey",
-    "saulx"
-   ],
-   "bref": "L'agglomération de Vesoul augmente le prix de l'eau et de l'assainissement, une première depuis sept ans.",
-   "texte": "Le 17 décembre, les élus de l'agglomération de Vesoul ont voté une hausse des tarifs de l'eau potable et de l'assainissement, la première depuis sept ans. Elle porte à la fois sur l'abonnement et sur la part liée à la consommation, pour environ 8 500 compteurs.\nL'agglomération l'explique par la baisse des volumes d'eau vendus et la hausse du coût d'entretien des réseaux. Le montant exact de l'augmentation pour chaque foyer n'a pas encore été publié : il faudra regarder la prochaine facture.",
-   "sources": [
-    {
-     "nom": "JDS Vesoul",
-     "url": "https://www.jds.fr/vesoul/actu/hausse-des-tarifs-de-l-eau-et-de-l-assainissement-dans-l-agglomeration-de-vesoul-1906892_A"
-    }
-   ]
-  }
- },
- "bonneNouvelle": "Depuis le début de la trêve, selon Volodymyr Zelensky, la Russie n'a lancé aucun missile ni drone à longue portée sur l'Ukraine.",
- "formule": "Que ce matin de Noël vous trouve le cœur léger, la maison chaude et des sourires à chaque coin de table."
+ "local": {},
+ "bonneNouvelle": "",
+ "formule": "Que ce lendemain de fête vous offre un réveil sans hâte, une tasse bien chaude et le plaisir des restes partagés."
 }
