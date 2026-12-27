@@ -1,20 +1,46 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "exemple": false,
  "themes": {
   "geopolitique": {
-   "bref": "La trêve de Noël a pris fin jeudi soir, et Kiev a été visée par des missiles balistiques environ une heure après. Le Kremlin dit n'avoir reçu aucune proposition concrète pour prolonger la pause.",
-   "texte": "La première trêve des fêtes a expiré jeudi 25 décembre au soir, au bout des 48 heures prévues. Environ une heure plus tard, autour de minuit heure de Kiev, la capitale ukrainienne a été la cible de missiles balistiques. Le maire Vitali Klitschko a appelé les habitants à rester dans les abris ; au moins deux explosions ont été entendues. Le bilan n'était pas connu au moment de la publication des premières dépêches.\nPendant la pause elle-même, l'Ukraine affirme que des frappes russes ont tué deux personnes dans la région de Donetsk. Moscou, de son côté, accuse désormais Kiev de plus de 3 000 violations, surtout par des drones.\nSur l'idée ukrainienne d'une pause continue jusqu'au Noël orthodoxe, le Kremlin répond que Vladimir Poutine n'a reçu aucune proposition concrète. Les deux pauses suivantes, au Nouvel An et au Noël orthodoxe, restent pour l'instant au programme.",
-   "analyse": "Le décompte russe des violations est passé d'environ 350 au premier jour à plus de 3 000 sur l'ensemble des 48 heures, un chiffre qu'aucune source indépendante ne peut vérifier, pas plus que les accusations ukrainiennes. La reprise rapide des tirs sur Kiev montre que la trêve a été appliquée comme une parenthèse datée, et non comme l'amorce d'un cessez-le-feu. En renvoyant la balle sur l'absence de proposition concrète, Moscou ne ferme pas la porte à une prolongation mais en laisse l'initiative à Kiev et à Washington, médiateur de ces pauses. Le prochain test sera la pause du Nouvel An : sa tenue dira si ce calendrier en trois temps survit à la reprise des frappes.",
+   "bref": "Le bilan de la frappe russe sur Kiev, juste après la fin de la trêve, est d'un mort et treize blessés hospitalisés ; l'eau a été coupée sur la rive gauche du Dniepr. La Finlande enquête sur une possible violation de son espace aérien par un avion militaire russe.",
+   "texte": "Les secours ukrainiens font désormais état d'un mort et de treize blessés hospitalisés à Kiev après l'attaque lancée dans la nuit de jeudi à vendredi. Un immeuble de cinq étages a été endommagé dans le quartier de Desnianskyi. Moscou affirme avoir visé une centrale de production de chaleur et d'électricité qui alimenterait l'armée ukrainienne.\nSelon le maire, la frappe sur une installation a privé d'eau la rive gauche du Dniepr et une partie de la rive droite. Le gestionnaire du réseau électrique signale aussi des coupures dans la capitale et dans les régions de Volhynie, Jytomyr et Zaporijjia. L'armée de l'air ukrainienne recense des missiles balistiques et 73 drones, dont 56 abattus. À Zaporijjia, un immeuble de neuf étages a été touché : un mort et au moins quatre blessés.\nAu nord, le ministre finlandais de la Défense a annoncé une enquête : un avion militaire russe pourrait être entré dans l'espace aérien finlandais au-dessus du golfe de Finlande, au large de Porvoo. Cela survient trois jours après qu'un engin abattu au-dessus du pays a été jugé très probablement être un missile de croisière russe ; le président Alexander Stubb dit n'avoir, pour l'instant, aucune raison d'y voir un acte délibéré contre la Finlande.",
+   "analyse": "Le choix des cibles reste le même qu'avant la trêve : l'énergie et l'eau, au cœur de l'hiver, plutôt que des positions militaires. La revendication russe d'une centrale à usage militaire n'est vérifiable par aucune source indépendante. Côté finlandais, deux incidents en trois jours, un missile puis un avion, mettent le pays, membre de l'Otan depuis 2023, en première ligne des débordements du conflit ; la prudence de Helsinki, qui refuse pour l'instant de parler d'acte hostile, vise à éviter l'escalade tout en documentant les faits. Les dates des prochaines pauses, Nouvel An et Noël orthodoxe, diffèrent encore d'une source à l'autre, signe que ce calendrier reste fragile.",
    "sources": [
     {
-     "nom": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+     "nom": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    },
+    {
+     "nom": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "nom": "AP via News4Jax",
+     "url": "https://www.news4jax.com/news/world/2026/12/26/russia-hits-kyiv-after-christmas-truce-ends-as-finland-probes-suspected-russian-airspace-breach/"
+    }
+   ]
+  },
+  "jeux-video": {
+   "bref": "Roblox accepte un accord de 75 millions de dollars au Texas qui limite les discussions entre adultes et moins de 16 ans. Kingdom Hearts IV est annoncé pour 2027 par son co-réalisateur.",
+   "texte": "Roblox a conclu au Texas un accord de 75 millions de dollars. La plateforme doit restreindre les échanges entre adultes et joueurs de moins de 16 ans et renforcer le contrôle parental, des engagements valables jusqu'en 2028.\nCôté sorties, Tai Yasue, co-réalisateur de Kingdom Hearts IV, affirme que 2027 sera l'année où le développement s'achève et où le jeu sort. Il s'exprimait dans les entretiens de fin d'année du magazine japonais Famitsu, qui a interrogé 182 créateurs.\nEnfin, le jeu de combat Melty Blood Type Lumina dépasse les 800 000 exemplaires vendus dans le monde, contre 700 000 annoncés à la mi-décembre.",
+   "sources": [
+    {
+     "nom": "Gaming Route",
+     "url": "https://gamingroute.com/roblox-new-rules-for-kids-texas-settlement/"
+    },
+    {
+     "nom": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+    },
+    {
+     "nom": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
     }
    ]
   }
  },
  "local": {},
- "bonneNouvelle": "",
- "formule": "Que ce lendemain de fête vous offre un réveil sans hâte, une tasse bien chaude et le plaisir des restes partagés."
+ "bonneNouvelle": "Un échange de 1 400 prisonniers de guerre, 700 de chaque côté, est annoncé en préparation entre la Russie et l'Ukraine.",
+ "formule": "Que ce dimanche s'ouvre comme un livre qu'on aime : doucement, page après page, sans regarder l'heure."
 }
