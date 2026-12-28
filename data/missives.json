@@ -1,46 +1,28 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "exemple": false,
  "themes": {
   "geopolitique": {
-   "bref": "Le bilan de la frappe russe sur Kiev, juste après la fin de la trêve, est d'un mort et treize blessés hospitalisés ; l'eau a été coupée sur la rive gauche du Dniepr. La Finlande enquête sur une possible violation de son espace aérien par un avion militaire russe.",
-   "texte": "Les secours ukrainiens font désormais état d'un mort et de treize blessés hospitalisés à Kiev après l'attaque lancée dans la nuit de jeudi à vendredi. Un immeuble de cinq étages a été endommagé dans le quartier de Desnianskyi. Moscou affirme avoir visé une centrale de production de chaleur et d'électricité qui alimenterait l'armée ukrainienne.\nSelon le maire, la frappe sur une installation a privé d'eau la rive gauche du Dniepr et une partie de la rive droite. Le gestionnaire du réseau électrique signale aussi des coupures dans la capitale et dans les régions de Volhynie, Jytomyr et Zaporijjia. L'armée de l'air ukrainienne recense des missiles balistiques et 73 drones, dont 56 abattus. À Zaporijjia, un immeuble de neuf étages a été touché : un mort et au moins quatre blessés.\nAu nord, le ministre finlandais de la Défense a annoncé une enquête : un avion militaire russe pourrait être entré dans l'espace aérien finlandais au-dessus du golfe de Finlande, au large de Porvoo. Cela survient trois jours après qu'un engin abattu au-dessus du pays a été jugé très probablement être un missile de croisière russe ; le président Alexander Stubb dit n'avoir, pour l'instant, aucune raison d'y voir un acte délibéré contre la Finlande.",
-   "analyse": "Le choix des cibles reste le même qu'avant la trêve : l'énergie et l'eau, au cœur de l'hiver, plutôt que des positions militaires. La revendication russe d'une centrale à usage militaire n'est vérifiable par aucune source indépendante. Côté finlandais, deux incidents en trois jours, un missile puis un avion, mettent le pays, membre de l'Otan depuis 2023, en première ligne des débordements du conflit ; la prudence de Helsinki, qui refuse pour l'instant de parler d'acte hostile, vise à éviter l'escalade tout en documentant les faits. Les dates des prochaines pauses, Nouvel An et Noël orthodoxe, diffèrent encore d'une source à l'autre, signe que ce calendrier reste fragile.",
+   "bref": "Après la trêve, la Russie multiplie les frappes sur l'énergie ukrainienne, et la menace d'une nouvelle vague plane sur le Nouvel An. Plusieurs pays signalent des incursions.",
+   "texte": "Deux jours après la fin de la trêve de Noël, la pression russe ne retombe pas. Le quotidien belge La Libre décrit samedi une multiplication des frappes russes sur l'Ukraine, avec ses infrastructures énergétiques pour cibles principales.\nEuronews évoque de son côté la menace d'une nouvelle vague de frappes d'ici le Nouvel An, alors qu'une deuxième pause était justement attendue pour cette date. Le canadien La Tribune relaie enfin que plusieurs pays, et non plus la seule Finlande, signalent des incursions dans leur espace.\nFaute d'accès aux articles complets ce matin, ce point s'en tient aux titres de ces journaux, sans bilan chiffré.",
+   "analyse": "L'enjeu des prochains jours tient au calendrier. Viser le réseau énergétique au cœur de l'hiver touche d'abord le chauffage et l'eau des civils, et pèse sur le moral autant que sur l'économie. Si la pause annoncée pour le Nouvel An ne tient pas, le principe de trêves successives, déjà fragilisé, perdrait l'essentiel de sa portée pour les médiateurs. Les signalements d'incursions venus de plusieurs pays, eux, déplacent une partie de la tension vers les frontières de l'Union européenne et de l'Otan.",
    "sources": [
     {
-     "nom": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+     "nom": "La Libre",
+     "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/27/apres-la-treve-de-noel-la-russie-multiplie-les-frappes-sur-lukraine-et-ses-infrastructures-energetiques-HIBOXQUBSJCAFFLEHYQA4RG5CI/"
     },
     {
-     "nom": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+     "nom": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/27/ukraine-la-menace-dune-nouvelle-vague-de-frappes-russes-a-lapproche-du-nouvel-an"
     },
     {
-     "nom": "AP via News4Jax",
-     "url": "https://www.news4jax.com/news/world/2026/12/26/russia-hits-kyiv-after-christmas-truce-ends-as-finland-probes-suspected-russian-airspace-breach/"
-    }
-   ]
-  },
-  "jeux-video": {
-   "bref": "Roblox accepte un accord de 75 millions de dollars au Texas qui limite les discussions entre adultes et moins de 16 ans. Kingdom Hearts IV est annoncé pour 2027 par son co-réalisateur.",
-   "texte": "Roblox a conclu au Texas un accord de 75 millions de dollars. La plateforme doit restreindre les échanges entre adultes et joueurs de moins de 16 ans et renforcer le contrôle parental, des engagements valables jusqu'en 2028.\nCôté sorties, Tai Yasue, co-réalisateur de Kingdom Hearts IV, affirme que 2027 sera l'année où le développement s'achève et où le jeu sort. Il s'exprimait dans les entretiens de fin d'année du magazine japonais Famitsu, qui a interrogé 182 créateurs.\nEnfin, le jeu de combat Melty Blood Type Lumina dépasse les 800 000 exemplaires vendus dans le monde, contre 700 000 annoncés à la mi-décembre.",
-   "sources": [
-    {
-     "nom": "Gaming Route",
-     "url": "https://gamingroute.com/roblox-new-rules-for-kids-texas-settlement/"
-    },
-    {
-     "nom": "Gematsu",
-     "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
-    },
-    {
-     "nom": "Gematsu",
-     "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
+     "nom": "La Tribune",
+     "url": "https://www.latribune.ca/monde/2026/12/27/des-attaques-russes-font-10-morts-en-ukraine-et-des-pays-signalent-des-incursions-TCCVNT5NYRB4LIXP24APHZLS5E/"
     }
    ]
   }
  },
  "local": {},
- "bonneNouvelle": "Un échange de 1 400 prisonniers de guerre, 700 de chaque côté, est annoncé en préparation entre la Russie et l'Ukraine.",
- "formule": "Que ce dimanche s'ouvre comme un livre qu'on aime : doucement, page après page, sans regarder l'heure."
+ "bonneNouvelle": "Pour finir l'année, plusieurs éditeurs offrent des jeux sur ordinateur, une liste tenue à jour ce dimanche par le site Hardware and Co.",
+ "formule": "Que cette dernière semaine de l'année vous trouve léger comme une plume, et que chaque heure vous rapproche d'un joli souvenir."
 }
