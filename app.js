@@ -542,6 +542,16 @@ function texteParle(m, ici) {
   morceaux.push(motDeFin());
   return morceaux.join('\n');
 }
+// Voix préférée : Rador si l'appareil la propose, sinon une voix française.
+const VOIX_PREFEREE = 'rador';
+function choisirVoix() {
+  let toutes = []; try { toutes = speechSynthesis.getVoices(); } catch (e) {}
+  const nom = v => String(v.name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const rador = toutes.filter(v => nom(v).includes(VOIX_PREFEREE));
+  if (rador.length) return rador.find(v => v.lang && v.lang.startsWith('fr')) || rador[0];
+  const fr = toutes.filter(v => v.lang && v.lang.startsWith('fr'));
+  return fr.find(v => v.lang === 'fr-FR') || fr[0] || null;
+}
 let voixActive = false;
 // Garde l'écran allumé pendant la lecture : sinon le téléphone se met en veille et la voix s'arrête.
 let verrouEcran = null;
@@ -553,13 +563,12 @@ function basculerVoix(texte, bouton, forcer = false, suite = false) {
   if (!('speechSynthesis' in window)) { bouton.textContent = 'Lecture indisponible sur cet appareil'; return; }
   if (voixActive && !forcer) { arreterVoix(); bouton.textContent = '✧ Écouter le hibou'; return; }
   if (suite) texte = texte.split('\n').slice(1).join('\n'); // la salutation a déjà été dite
-  const fr = speechSynthesis.getVoices().filter(v => v.lang && v.lang.startsWith('fr'));
   // On découpe par phrases : certains téléphones coupent les textes longs.
   const phrases = texte.replace(/%/g, ' pour cent').match(/[^.!?\n]+[.!?]?/g) || [];
   voixActive = true; bouton.textContent = '■ Arrêter la lecture'; garderEcran();
   phrases.forEach((p, i) => {
     const u = new SpeechSynthesisUtterance(p.trim()); u.lang = 'fr-FR'; u.rate = 1;
-    if (fr[0]) u.voice = fr.find(v => v.lang === 'fr-FR') || fr[0];
+    const choisie = choisirVoix(); if (choisie) { u.voice = choisie; u.lang = choisie.lang || 'fr-FR'; }
     if (i === phrases.length - 1) u.onend = () => { if (!voixEnAttente) { voixActive = false; libererEcran(); bouton.textContent = '✧ Écouter le hibou'; } };
     speechSynthesis.speak(u);
   });
