@@ -72,6 +72,7 @@ def charger():
     if not hasattr(torch.jit, "script"):
         torch.jit.script = lambda f, *a, **k: f
     from voxcpm import VoxCPM
+    from nombres import en_lettres
     torch.set_num_threads(4)
     modele = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, optimize=False)
     analyser, memoire = modele.tts_model.build_prompt_cache, {}
@@ -86,6 +87,7 @@ def charger():
     ref = str(ICI / "reference" / "reference-coach.wav")
 
     def dire(texte):
+        texte = en_lettres(texte)   # le manifeste garde les chiffres
         for graine in (1, 2):
             torch.manual_seed(graine)
             y = modele.generate(text=texte, reference_wav_path=ref, prompt_wav_path=ref, prompt_text=TEXTE_REFERENCE,

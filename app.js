@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '0.26123101';
+const APP_VERSION = '0.26123102';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
