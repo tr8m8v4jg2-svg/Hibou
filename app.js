@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = '0.26122203';
+const APP_VERSION = '0.26123101';
 
 /* ---------- Catalogue des thèmes ---------- */
 const FAMILLES = [
@@ -155,9 +155,76 @@ async function envoyerCompte() {
     body: JSON.stringify({ fields: { reglages: { stringValue: JSON.stringify(R) }, maj: { timestampValue: new Date().toISOString() } } }) });
   // Ce que le hibou doit préparer chaque matin : villes, rubriques et façon de lire (aucun nom ni adresse).
   const villes = [R.ville, ...(R.autres || [])].filter(Boolean).map(v => ({ mapValue: { fields: { nom: { stringValue: v.nom }, cp: { stringValue: v.cp || '' }, lat: { doubleValue: +v.lat || 0 }, lon: { doubleValue: +v.lon || 0 } } } }));
-  await fetch(`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/villes/${s.uid}`, { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
+  await fetch(`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/villes/${s.uid}?${['villes', 'themes', 'facon', 'enfants', 'maj'].map(c => 'updateMask.fieldPaths=' + c).join('&')}`, { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' },
     body: JSON.stringify({ fields: { villes: { arrayValue: { values: villes } }, themes: { arrayValue: { values: (R.themes || []).map(t => ({ stringValue: t })) } }, facon: { stringValue: R.facon || 'detaille' }, enfants: { booleanValue: !!R.enfants }, maj: { timestampValue: new Date().toISOString() } } }) }).catch(() => {});
 }
+/* ---------- Notification de 6 h 30 ---------- */
+// L'adresse d'envoi de l'appareil est chiffrée ici : seul le programme du matin peut l'ouvrir.
+const AVIS = { vapid: 'BBrybb_gZUu6s4xVelojv8ONb9ecJyXYLlcXvmBmTgkuB8IfotAMhhP4AE5xe-dxSHFJKLnJJy28FB4abfEAcn8', boite: 'BJHUxndtATq4BPUAokclYyzojhemziycEEYAN-w_L5MAIJ_ChGww-__6J8SQVzFRX4tCcEkdmigEPjrLoTOu2mI' };
+const CLE_A = 'hibou.avis';
+const avisLocal = () => { try { return JSON.parse(localStorage.getItem(CLE_A)) || {}; } catch (e) { return {}; } };
+const garderAvis = a => { try { localStorage.setItem(CLE_A, JSON.stringify(a)); } catch (e) {} };
+const avisPossible = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const octets = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const enB64 = o => btoa(String.fromCharCode(...o)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+async function chiffrerAvis(objet) {
+  const C = crypto.subtle, courbe = { name: 'ECDH', namedCurve: 'P-256' };
+  const e = await C.generateKey(courbe, true, ['deriveBits']), eph = new Uint8Array(await C.exportKey('raw', e.publicKey));
+  const z = await C.deriveBits({ name: 'ECDH', public: await C.importKey('raw', octets(AVIS.boite), courbe, false, []) }, e.privateKey, 256);
+  const k = await C.deriveKey({ name: 'HKDF', hash: 'SHA-256', salt: eph, info: new TextEncoder().encode('hibou-avis') }, await C.importKey('raw', z, 'HKDF', false, ['deriveKey']), { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+  const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await C.encrypt({ name: 'AES-GCM', iv }, k, new TextEncoder().encode(JSON.stringify(objet))));
+  return enB64(new Uint8Array([...eph, ...iv, ...c]));
+}
+// Un compte peut avoir plusieurs appareils : chacun garde sa propre inscription.
+async function inscrireAvis(colis) {
+  const s = await jetonValide(), a = avisLocal();
+  const url = `https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/villes/${s.uid}`;
+  const l = await fetch(url, { headers: { Authorization: 'Bearer ' + s.idToken }, cache: 'no-store' });
+  if (!l.ok && l.status !== 404) throw new Error('réseau');
+  const d = l.ok ? await l.json() : {};
+  const autres = (((d.fields || {}).avis || {}).arrayValue || {}).values || [];
+  const values = autres.filter(v => v.stringValue !== a.colis).concat(colis ? [{ stringValue: colis }] : []).slice(-6);
+  const r = await fetch(url + '?updateMask.fieldPaths=avis', { method: 'PATCH', headers: { Authorization: 'Bearer ' + s.idToken, 'Content-Type': 'application/json' }, body: JSON.stringify({ fields: { avis: { arrayValue: { values } } } }) });
+  if (!r.ok) throw new Error('réseau');
+}
+async function activerAvis() {
+  if (!avisPossible()) throw new Error("Ouvrez Hibou depuis son icône sur l'écran d'accueil, puis réessayez.");
+  // La demande doit partir du toucher lui-même : rien avant cette ligne.
+  if (await Notification.requestPermission() !== 'granted') throw new Error("Les notifications sont bloquées. Sur iPhone : Réglages, Notifications, Hibou, puis « Autoriser ».");
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    const abo = await reg.pushManager.getSubscription() || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: octets(AVIS.vapid) });
+    const colis = await chiffrerAvis(abo.toJSON());
+    await inscrireAvis(colis);
+    garderAvis({ actif: true, colis, adresse: abo.endpoint });
+  } catch (e) { throw new Error("Le hibou n'a pas pu noter votre demande. Vérifiez la connexion, puis réessayez."); }
+}
+async function couperAvis() {
+  try { await inscrireAvis(null); } catch (e) { throw new Error("Le hibou n'a pas pu noter votre demande. Vérifiez la connexion, puis réessayez."); }
+  garderAvis({ vu: true });
+  try { const abo = await (await navigator.serviceWorker.ready).pushManager.getSubscription(); if (abo) await abo.unsubscribe(); } catch (e) {}
+}
+// Au démarrage : si le téléphone a changé d'adresse d'envoi, on la remplace sans rien demander.
+async function verifierAvis() {
+  const a = avisLocal(); if (!S || !a.actif || !avisPossible()) return;
+  try {
+    if (Notification.permission !== 'granted') { await inscrireAvis(null); garderAvis({}); return; }
+    const abo = await (await navigator.serviceWorker.ready).pushManager.getSubscription();
+    if (!abo || abo.endpoint !== a.adresse) await activerAvis();
+  } catch (e) {}
+}
+function inviterAvis() {
+  const a = avisLocal(), z = $('#avis'); if (!z || a.actif || a.vu || !avisPossible()) return;
+  z.innerHTML = `<div class="invite"><p class="titre-invite">Être prévenu à 6 h 30 ?</p><p>Chaque matin, une notification vous dit que vos missives sont prêtes. Un toucher ouvre la lettre.</p>
+  <div class="choix-invite"><button class="btn btn-maison" id="avisOui">Me prévenir</button><button class="btn-lien" id="avisNon">Non merci</button></div><p class="erreur" id="avisErr" hidden></p></div>`;
+  $('#avisNon').onclick = () => { garderAvis({ vu: true }); z.innerHTML = ''; };
+  $('#avisOui').onclick = async () => {
+    const b = $('#avisOui'), err = $('#avisErr'); b.disabled = true; err.hidden = true;
+    try { await activerAvis(); z.innerHTML = '<p class="bandeau">C\'est noté : le hibou vous préviendra à 6 h 30.</p>'; }
+    catch (e) { err.textContent = e.message; err.hidden = false; b.disabled = false; }
+  };
+}
+if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'matin') { if (location.hash === '#matin') afficher(); else aller('matin'); } });
 function pageConnexion() {
   let creer = false;
   const rendre = () => {
@@ -193,7 +260,9 @@ function pageConnexion() {
   };
   rendre();
 }
-function deconnexion() { garderS(null); R = null; try { localStorage.removeItem(CLE); } catch (e) {} location.hash = ''; afficher(); }
+async function deconnexion() {
+  if (avisLocal().actif) await couperAvis().catch(() => {});
+  garderS(null); R = null; try { localStorage.removeItem(CLE); } catch (e) {} location.hash = ''; afficher(); }
 // Au démarrage : on récupère les réglages du compte s'ils sont plus récents (autre appareil).
 async function synchroDepart() {
   if (!S) return;
@@ -318,6 +387,8 @@ function pageGrimoire() {
   <p class="note-livre" id="noteAutres">Jusqu'à 3 villes en plus de la vôtre.</p>
   ${inter('voix', 'Lecture à voix haute', 'Le hibou lit ses missives quand vous décachetez sa lettre.', R.voix)}
   ${inter('enfants', "J'ai des enfants à préparer pour l'école", "Un conseil d'habillement pour eux, selon la météo du matin et de la sortie d'école.", !!R.enfants)}
+  ${inter('avis6h30', 'Me prévenir à 6 h 30', 'Une notification quand les missives sont prêtes, sur cet appareil.', !!avisLocal().actif)}
+  <p class="erreur" id="errAvis" hidden></p>
   <p class="erreur" id="err" hidden></p>
   <button class="sceller" id="sceller">Sceller ✦</button>
   <button class="lien-livre" id="maison">Changer de maison (${esc(MAISONS[R.maison].nom)})</button>
@@ -332,6 +403,13 @@ function pageGrimoire() {
     b.setAttribute('aria-pressed', choix.has(id)); nb();
   });
   brancherInter();
+  // Ce réglage agit tout de suite : le téléphone exige que la demande suive le toucher.
+  $('#avis6h30').onclick = async () => {
+    const b = $('#avis6h30'), err = $('#errAvis'), on = !coche('avis6h30');
+    b.setAttribute('aria-checked', on); b.disabled = true; err.hidden = true;
+    try { await (on ? activerAvis() : couperAvis()); } catch (e) { b.setAttribute('aria-checked', !on); err.textContent = e.message; err.hidden = false; }
+    b.disabled = false;
+  };
   let facon = R.facon || 'detaille';
   const NOTES_FACON = { bref: "L'essentiel en quelques lignes par rubrique.", detaille: 'Chaque nouvelle racontée en détail.', analyse: 'Les chiffres décortiqués et le contexte, en plus du détail.' };
   const dessinerFacon = () => { document.querySelectorAll('.facon').forEach(b => b.setAttribute('aria-checked', b.dataset.id === facon)); $('#noteFacon').textContent = NOTES_FACON[facon]; };
@@ -450,10 +528,11 @@ async function tableau(lireAussitot) {
     <div class="boule"><div class="verre chargement" id="boule"><span class="t">…</span></div><div class="socle"></div></div>
   </div>
   <div class="ciel-txt" id="ciel"><p class="muted">Le hibou consulte la boule de cristal…</p></div>
-  <div class="contenu"><div id="missives"></div>
+  <div class="contenu"><div id="avis"></div><div id="missives"></div>
   ${R.voix ? '<div class="barre"><button class="btn btn-maison" id="lire">✧ Écouter le hibou</button><button class="rond" id="grim2" aria-label="Mon grimoire">📖</button></div>' : ''}
   </div>`;
   $('#grim').onclick = () => aller('grimoire');
+  inviterAvis();
   const g2 = $('#grim2'); if (g2) g2.onclick = () => aller('grimoire');
   // Si la lecture est demandée, on la démarre tout de suite (le toucher sur « Décacheter » l'autorise).
   let texte = null, bouton = $('#lire');
@@ -599,3 +678,4 @@ if ('speechSynthesis' in window) { try { speechSynthesis.getVoices(); } catch (e
 document.addEventListener('input', () => { const e = $('#err'); if (e) e.hidden = true; });
 afficher();
 synchroDepart();
+verifierAvis();
