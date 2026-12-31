@@ -140,3 +140,9 @@ main.plein>.ciel-txt{margin-left:max(18px,calc(50% - 262px));margin-right:max(18
 .facons{display:flex;gap:6px}
 .facon{flex:1;font-family:var(--serif);font-size:14px;padding:9px 4px;border:1px solid #c9a76a;border-radius:8px;color:#6b4510;background:#f7ead0;min-height:44px}
 .facon[aria-checked=true]{background:#a3741b;color:#fff;border-color:#a3741b}
+/* ---- Notification de 6 h 30 ---- */
+.invite{margin-top:16px;padding:14px 16px;border-radius:14px;background:#1a1540cc;border:1px solid var(--acc);font-size:14px;line-height:1.45}
+.invite .titre-invite{font-family:var(--serif);font-size:18px;color:var(--light);margin-bottom:4px}
+.choix-invite{display:flex;gap:10px;align-items:center;margin-top:12px}
+.choix-invite .btn{flex:1;padding:11px;min-height:46px}
+.contenu:has(.invite) .barre{position:static}

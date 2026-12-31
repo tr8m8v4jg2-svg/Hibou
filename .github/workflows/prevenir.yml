@@ -1,0 +1,25 @@
+name: Prévenir à 6 h 30
+# Part dès que les missives du matin sont publiées (vers 5 h 55), attend 6 h 30 à Paris, puis prévient.
+on:
+  push:
+    branches: [main]
+    paths: [data/missives.json]
+  workflow_dispatch: # essai : envoie tout de suite
+permissions:
+  contents: read
+concurrency:
+  group: prevenir-${{ github.event_name }}
+  cancel-in-progress: true
+jobs:
+  prevenir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: node outils/prevenir.mjs
+        env:
+          HIBOU_NOTIF: ${{ secrets.HIBOU_NOTIF }}
+          ESSAI: ${{ github.event_name == 'workflow_dispatch' }}
