@@ -1,61 +1,64 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "exemple": false,
  "themes": {
-  "geopolitique": {
-   "bref": "La deuxième trêve des fêtes entre la Russie et l'Ukraine doit commencer ce mercredi soir à 22 heures 01, heure de Paris, pour 48 heures. Kiev redit craindre une grosse frappe juste avant.",
-   "texte": "La trêve du Nouvel An doit entrer en vigueur ce mercredi 30 décembre à 22 heures 01, heure de Paris, et s'achever vendredi soir à la même heure. C'est la deuxième des trois pauses de 48 heures négociées sous l'égide des États-Unis, après celle de Noël et avant celle du Noël orthodoxe, début janvier.\nMardi, Volodymyr Zelensky a répété, pour la troisième fois en une semaine, son alerte sur une frappe massive préparée par Moscou juste avant cette pause. Il rappelle que le même scénario s'était produit avant et après la trêve de Noël.\nDe cette première trêve, Euronews retient l'absence d'attaque d'envergure, mais aussi des accusations croisées de centaines de violations le long du front. La semaine dernière, Kiev et ses alliés avaient demandé en vain de la prolonger de deux semaines.\nAilleurs, le Conseil de sécurité de l'ONU s'est réuni en urgence mardi au sujet de Cuba, à la demande de la Russie et de la Chine.",
-   "analyse": "Ces trêves courtes, de 48 heures chacune, ressemblent davantage à des gestes encadrés par Washington qu'à un début de cessez-le-feu : elles ne règlent ni la ligne de front ni les garanties de sécurité. Le refus d'une prolongation de deux semaines montre que Moscou garde la main sur le calendrier. Pour Kiev, multiplier les alertes publiques sert à prendre les alliés à témoin : si une frappe survient juste avant la pause, la responsabilité russe sera plus difficile à contester. Le vrai test sera le bilan de vendredi soir, puis la tenue de la troisième trêve début janvier. Les décomptes de violations des deux camps restent impossibles à vérifier de façon indépendante.",
-   "sources": [
-    {
-     "nom": "Euronews",
-     "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an"
-    },
-    {
-     "nom": "MoneyVox",
-     "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026"
-    }
-   ]
-  },
   "economie": {
-   "bref": "La Bourse de Paris a fini mardi quasiment stable, à 8 396 points, dans des volumes très faibles. Ce soir, la Réserve fédérale américaine publie le compte rendu de sa réunion de décembre.",
-   "texte": "Le CAC 40 a clôturé mardi à 8 396 points, en recul de 0,06 pour cent, dans un marché très peu actif en cette fin d'année. Depuis janvier, l'indice gagne 3 pour cent hors dividendes, et 6,3 pour cent dividendes réinvestis.\nÀ Wall Street, le S&P 500 et le Nasdaq ont reculé d'environ 0,3 pour cent. Deux raisons sont avancées : de nouvelles restrictions américaines sur les exportations de semi-conducteurs vers la Chine, et un taux d'emprunt à dix ans de l'État américain repassé au-dessus de 5 pour cent.\nÀ Paris, Société Générale a gagné 0,7 pour cent, à 70,95 euros ; son rachat d'actions de 1,25 milliard d'euros est réalisé à 43 pour cent. L'opérateur de satellites SES a bondi de plus de 5 pour cent. Aux États-Unis, Alphabet a souffert de l'annonce du vol du code de deux de ses modèles d'intelligence artificielle Gemini.\nCe mercredi à 20 heures, heure de Paris, la Fed publie le compte rendu de sa réunion de décembre, qui a abouti à une hausse de ses taux directeurs.",
-   "analyse": "Une progression de 3 pour cent sur l'année hors dividendes reste modeste pour le CAC 40 : l'essentiel du gain vient des dividendes versés. Le signal le plus important est ailleurs : un taux américain à dix ans au-dessus de 5 pour cent renchérit le crédit dans le monde entier, pèse sur les entreprises endettées et rend les obligations plus attractives que les actions. Le compte rendu de la Fed de ce soir dira si d'autres hausses de taux sont envisagées, ce qui orientera les marchés début janvier. Les restrictions sur les puces vers la Chine rappellent enfin que la rivalité commerciale entre Washington et Pékin peut toucher les chaînes industrielles européennes, automobile comprise.",
+   "bref": "Dernière séance de l'année écourtée à Paris, avec une clôture à 14 heures. Les marchés misent sur une nouvelle hausse des taux américains dès janvier.",
+   "texte": "Ce jeudi 31 décembre, la Bourse de Paris ne cote que la matinée : la séance s'arrête à 14 heures, comme chaque dernier jour de l'année. Les volumes devraient rester très faibles.\nCôté américain, la réunion des 8 et 9 décembre de la Réserve fédérale s'était conclue par un vote unanime, douze voix contre zéro, pour porter ses taux directeurs entre 4 et 4,25 pour cent. C'était la deuxième hausse de l'année, après celle du 16 septembre. Selon un relevé des marchés à terme du 21 décembre, les investisseurs estimaient à environ 83 pour cent la probabilité d'une nouvelle hausse dès janvier. À Wall Street, le S&P 500 a fini lundi en baisse pour la deuxième séance d'affilée, autour de 7 393 points.",
+   "analyse": "Une banque centrale qui remonte ses taux alors que les marchés anticipent un troisième tour de vis en janvier, c'est le signe que l'inflation américaine ne cède pas. Pour l'Europe, cela maintient un dollar ferme et un coût du crédit élevé, deux freins pour l'investissement industriel. Pour un secteur comme l'automobile, très dépendant du financement des achats, des taux durablement hauts pèsent sur les commandes des particuliers comme sur les flottes d'entreprise. La séance écourtée d'aujourd'hui ne dira pas grand-chose : le vrai rendez-vous sera la reprise du 4 janvier, avec un marché qui devra digérer la politique monétaire américaine.",
    "sources": [
     {
-     "nom": "MoneyVox",
-     "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026"
+     "nom": "Political.org",
+     "url": "https://political.org/2026/12/26/federal-reserve-minutes-dominate-holiday-shortened-week-as-markets-assess-inflation-fight/"
     }
    ]
   },
   "stellantis": {
-   "bref": "L'Italie demande à Stellantis un plan industriel révisé avant une réunion fixée au 22 janvier. En France, la justice a débloqué la livraison de 1 565 voitures retenues chez un grand distributeur alsacien en difficulté.",
-   "texte": "Lundi 28 décembre, le ministre italien de l'Industrie, Adolfo Urso, a demandé à Stellantis de mettre à jour son plan industriel pour l'Italie. Une réunion entre le groupe et le gouvernement est prévue le 22 janvier 2027 ; Rome compte y présenter un plan de soutien à l'automobile d'environ 1,4 milliard d'euros. Mardi, à New York, l'action a peu bougé, à 3,09 dollars, avec des échanges cinq fois plus faibles que la moyenne ; sur un an, elle a oscillé entre 2,70 et 11,47 dollars.\nEn France, le tribunal de commerce de Paris a permis le 22 décembre la livraison de 1 565 véhicules bloqués chez Grand Est Automobiles, distributeur alsacien en redressement judiciaire : 48 sites, environ 645 millions d'euros de chiffre d'affaires, dont près des trois quarts liés à Stellantis, et plus de 600 salariés. Parmi ces clients, 250 attendaient une prime à la reprise à utiliser avant le 31 décembre, et 49 une location sociale. Stellantis &You facturera aux conditions initiales. Sur environ 2 200 véhicules en souffrance, 635 restent hors de l'accord et devraient être débloqués en 2027.",
-   "analyse": "Côté italien, l'enjeu est politique autant qu'industriel : Rome conditionne son aide de 1,4 milliard d'euros à des engagements de production, alors que le groupe réduit ses cadences. La réunion du 22 janvier tombera six jours avant les résultats annuels, attendus le 28 janvier, ce qui laisse peu de marge à la direction. L'affaire alsacienne illustre un autre risque, plus discret : la fragilité financière de certains gros distributeurs. Quand un réseau qui dépend aux trois quarts d'une seule marque vacille, ce sont des livraisons de fin d'année, donc des immatriculations de décembre, qui glissent. Les 635 véhicules encore bloqués ne compteront pas dans le bilan 2026.",
+   "bref": "Stellantis a fini lundi lanterne rouge du CAC 40, en recul de 2,18 pour cent à 2,91 euros, sur fond de tensions commerciales entre Washington et Pékin.",
+   "texte": "Lors de la séance de lundi 28 décembre à Paris, Stellantis a été la plus forte baisse du CAC 40 : moins 2,18 pour cent, à 2,91 euros. Renault a aussi reculé, de 1,03 pour cent, à 28,90 euros.\nEn cause, selon Idéal Investisseur, l'inquiétude autour du commerce mondial : la loi américaine qui durcit les licences d'exportation de puces et d'équipements d'intelligence artificielle vers la Chine entrera en vigueur le 1er janvier, Donald Trump l'ayant laissée passer sans la signer. Pékin a dénoncé le texte et menace de contre-mesures.",
+   "analyse": "Sous les 3 euros, l'action Stellantis évolue à des niveaux très bas, ce qui montre à quel point le marché doute du redressement avant les résultats annuels. La chute de lundi tient moins au groupe lui-même qu'au risque de représailles chinoises : les constructeurs européens dépendent de la Chine pour une partie de leurs composants électroniques et de leurs batteries, et toute escalade peut perturber les approvisionnements. Renault, moins exposé aux États-Unis, a reculé deux fois moins, ce qui illustre la sensibilité particulière de Stellantis à la relation commerciale entre Washington et Pékin.",
    "sources": [
     {
-     "nom": "JKN",
-     "url": "https://news.jkn.co.kr/editions/english/post/1209335"
-    },
-    {
-     "nom": "ClubAlfa",
-     "url": "https://clubalfa.it/en/a-paris-judge-just-saved-1565-stellantis-buyers-from-a-year-end-nightmare-50266"
+     "nom": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/cac-40-les-banques-et-le-petrole-maintiennent-paris-a-flot-en-fin-d-apres-midi-l-auto-decroche-34346.html"
     }
    ]
   },
-  "auto-normes": {
-   "bref": "Dès vendredi 1er janvier, le malus sur le CO2 se durcit : il démarre à 103 grammes par kilomètre et peut atteindre 90 000 euros. Les bornes rapides des grands axes doivent accepter la carte bancaire.",
-   "texte": "Pour toute voiture neuve immatriculée à partir du 1er janvier 2027, le malus lié au CO2 commence à 103 grammes par kilomètre, contre 108 en 2026, avec un premier montant de 50 euros. C'est la date d'immatriculation qui compte, pas celle de la commande. Le plafond passe de 80 000 à 90 000 euros au-delà de 189 grammes. Exemples relevés par le Mondial de l'Auto : à 130 grammes, 1 504 euros au lieu de 983 ; à 150 grammes, 5 715 euros au lieu de 4 279. Électriques et hydrogène restent exonérés, et les familles d'au moins trois enfants gardent un abattement de 20 grammes par enfant, pour un seul véhicule d'au moins cinq places.\nLe malus au poids garde son barème, à partir de 1 500 kilos, mais les hybrides légers, dont le moteur électrique fait moins de 30 kilowatts, perdent leur abattement de 100 kilos.\nEnfin, les bornes publiques d'au moins 50 kilowatts installées sur les grands axes devront accepter la carte bancaire, y compris les plus anciennes.",
-   "analyse": "La hausse est forte au cœur du marché : à 130 grammes, niveau de nombreux SUV compacts thermiques, le malus grimpe de plus de 50 pour cent, et de 34 pour cent à 150 grammes. Comme seule la date d'immatriculation compte, on peut s'attendre à des immatriculations avancées au 30 et au 31 décembre, souvent par les réseaux eux-mêmes, ce qui gonflera le canal des ventes tactiques en fin d'année puis creusera janvier. La fin de l'abattement au poids pour les hybrides légers touche directement les motorisations essence à micro-hybridation, très présentes chez les généralistes européens. Le tout pousse un peu plus vers l'hybride complet et l'électrique.",
+  "jeux-video": {
+   "bref": "Hideaki Itsuno, le réalisateur de Devil May Cry, espère dévoiler en 2027 le premier jeu de son nouveau studio. Sur ordinateur, un mod ajoute la coopération en écran partagé au premier Dead Rising.",
+   "texte": "Hideaki Itsuno, connu pour la série Devil May Cry, dit espérer annoncer en 2027 le premier jeu d'action de LightSpeed Japan Studio, qu'il a rejoint.\nSur ordinateur, des passionnés ont publié un mod qui ajoute la coopération en écran partagé au Dead Rising original de 2006. Il propose 91 personnages pour le second joueur, 50 pour cent de zombies en plus, et laisse 90 secondes pour relever un partenaire à terre.",
    "sources": [
     {
-     "nom": "Mondial de l'Auto",
-     "url": "https://mondial.paris/actualites/auto-pratique/1er-janvier-2027-malus-aides-et-bornes-les-changements-pour-les-automobilistes-99959.html"
+     "nom": "GamesHub",
+     "url": "https://www.gameshub.com/keyword/pupperazzi"
     }
    ]
   }
  },
- "local": {},
- "bonneNouvelle": "Le laboratoire Moderna annonce qu'un traitement expérimental contre le mélanome, testé sur 1 137 patients, réduit de 42 pour cent le risque de récidive ou de décès.",
- "formule": "Que cette journée ait la douceur d'un feu de cheminée et la légèreté d'un flocon qui prend son temps pour tomber."
+ "local": {
+  "vesoul": {
+   "titre": "Vesoul et environs",
+   "communes": [
+    "vesoul",
+    "chariez",
+    "noidans-les-vesoul",
+    "vaivre-et-montoille",
+    "navenne",
+    "quincey",
+    "pusey",
+    "echenoz-la-meline",
+    "frotey-les-vesoul"
+   ],
+   "bref": "Un habitant de Vesoul a lancé VESUGO, une application gratuite qui montre en temps réel la position des bus du réseau Moova.",
+   "texte": "Un Vésulien a mis en ligne ce mois-ci une application gratuite baptisée VESUGO. Elle affiche en temps réel l'emplacement des bus du réseau Moova, qui dessert l'agglomération de Vesoul. Pratique pour savoir s'il faut presser le pas ou si l'on a le temps à l'arrêt, surtout par temps de pluie.",
+   "sources": [
+    {
+     "nom": "macommune.info",
+     "url": "https://www.macommune.info/actualite/vesoul"
+    }
+   ]
+  }
+ },
+ "bonneNouvelle": "L'entreprise Abéo, installée à Rioz en Haute-Saône, a été retenue comme équipementier des Jeux olympiques de Los Angeles 2028.",
+ "formule": "Que cette dernière journée de l'année range vos soucis au grenier et vous laisse les bras libres pour accueillir ce qui vient."
 }
