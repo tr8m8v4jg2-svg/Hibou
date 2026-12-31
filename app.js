@@ -430,6 +430,7 @@ const DATE_LONGUE = () => new Date().toLocaleDateString('fr-FR', { weekday: 'lon
 const cri = () => { const c = MAISONS[R.maison].cris; return c[new Date().getDate() % c.length]; };
 
 function pageMatin() {
+  if (!lettre || lettre.date !== aujourdhui()) chargerLettre();
   // Une fois par jour, le hibou arrive en volant avec sa lettre.
   if (R.vuLe !== aujourdhui()) return arrivee();
   return tableau(false);
@@ -552,23 +553,90 @@ function choisirVoix() {
   const fr = toutes.filter(v => v.lang && v.lang.startsWith('fr'));
   return fr.find(v => v.lang === 'fr-FR') || fr[0] || null;
 }
+/* Voix du coach : la lettre du jour, enregistrée chaque matin sur la branche « voix » du dépôt.
+   <fichier>.json : { date, morceaux: [{ texte, son, duree }] }. Un morceau sans « son » est lu par le téléphone. */
+const VOIX_COACH = 'https://raw.githubusercontent.com/tr8m8v4jg2-svg/hibou/voix/';
+const SILENCE = 'data:audio/wav;base64,UklGRiUAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQEAAACA';
+const lecteurSon = new Audio(); // un seul lecteur : l'iPhone n'autorise le son que sur un lecteur lancé par un geste
+let lettre = null, tour = 0;
+const sonsPrets = new Map();
+async function chargerLettre() {
+  if (!R || !R.voix || !S) return;
+  try {
+    const { lecteurs } = await json('config/lecteurs.json');
+    const moi = lecteurs.find(l => l.uid === S.uid); if (!moi) return;
+    const adresse = `${VOIX_COACH}${moi.fichier.replace('.txt', '')}.json`;
+    const l = await json(`${adresse}?v=${Date.now()}`);
+    if (l.date !== aujourdhui() || !l.morceaux.some(x => x.son)) return;
+    lettre = { ...l, adresse };
+    for (const x of l.morceaux) if (x.son) await sonDe(x).catch(() => {}); // un par un, dans l'ordre de lecture
+  } catch (e) {}
+}
+async function completerLettre() {
+  try {
+    const l = await json(`${lettre.adresse}?v=${Date.now()}`, 3000);
+    if (l.date === lettre.date) l.morceaux.forEach((n, i) => { const x = lettre.morceaux[i]; if (n.son && x && x.texte === n.texte) x.son = n.son; });
+  } catch (e) {}
+}
+function sonDe(x) {
+  if (!sonsPrets.has(x.son)) {
+    const p = fetch(VOIX_COACH + x.son).then(r => { if (!r.ok) throw new Error('son'); return r.arrayBuffer(); })
+      .then(b => URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' })));
+    p.catch(() => sonsPrets.delete(x.son));
+    sonsPrets.set(x.son, p);
+  }
+  return sonsPrets.get(x.son);
+}
+const jouerSon = url => new Promise((ok, ko) => {
+  const moi = tour;
+  lecteurSon.onended = () => { if (lecteurSon.ended) ok(); }; // ignore la fin tardive du son précédent
+  lecteurSon.onpause = () => { if (moi !== tour) ok(); }; lecteurSon.onerror = ko;
+  lecteurSon.src = url; lecteurSon.play().catch(ko);
+});
+const direTelephone = texte => new Promise(ok => {
+  if (!('speechSynthesis' in window)) return ok();
+  const phrases = texte.replace(/%/g, ' pour cent').match(/[^.!?\n]+[.!?]?/g) || [];
+  if (!phrases.length) return ok();
+  phrases.forEach((p, i) => { const u = enonce(p); if (i === phrases.length - 1) u.onend = u.onerror = ok; speechSynthesis.speak(u); });
+});
+async function lireLettre(bouton) {
+  const moi = ++tour, morceaux = lettre.morceaux;
+  voixActive = true; bouton.textContent = '■ Arrêter la lecture'; garderEcran();
+  lecteurSon.src = SILENCE; lecteurSon.play().catch(() => {}); // dans le geste, pour autoriser la suite
+  if ('speechSynthesis' in window) speechSynthesis.speak(new SpeechSynthesisUtterance(''));
+  for (const x of morceaux) {
+    let fait = false;
+    if (!x.son) await completerLettre(); // l'enregistrement a pu avancer depuis l'ouverture
+    if (moi !== tour) return;
+    if (x.son) try { const url = await sonDe(x); if (moi !== tour) return; await jouerSon(url); fait = true; } catch (e) {}
+    if (moi !== tour) return;
+    if (!fait) await direTelephone(x.texte);
+    if (moi !== tour) return;
+  }
+  voixActive = false; libererEcran(); bouton.textContent = '✧ Écouter le hibou';
+}
+function enonce(p) {
+  const u = new SpeechSynthesisUtterance(p.trim()); u.lang = 'fr-FR'; u.rate = 1;
+  const choisie = choisirVoix(); if (choisie) { u.voice = choisie; u.lang = choisie.lang || 'fr-FR'; }
+  return u;
+}
 let voixActive = false;
 // Garde l'écran allumé pendant la lecture : sinon le téléphone se met en veille et la voix s'arrête.
 let verrouEcran = null;
 async function garderEcran() { try { if ('wakeLock' in navigator && !verrouEcran) { verrouEcran = await navigator.wakeLock.request('screen'); verrouEcran.addEventListener('release', () => { verrouEcran = null; }); } } catch (e) {} }
 function libererEcran() { try { if (verrouEcran) verrouEcran.release(); } catch (e) {} verrouEcran = null; }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && voixActive) garderEcran(); });
-function arreterVoix() { try { speechSynthesis.cancel(); } catch (e) {} voixActive = false; libererEcran(); }
+function arreterVoix() { tour++; lecteurSon.pause(); try { speechSynthesis.cancel(); } catch (e) {} voixActive = false; libererEcran(); }
 function basculerVoix(texte, bouton, forcer = false, suite = false) {
-  if (!('speechSynthesis' in window)) { bouton.textContent = 'Lecture indisponible sur cet appareil'; return; }
   if (voixActive && !forcer) { arreterVoix(); bouton.textContent = '✧ Écouter le hibou'; return; }
+  if (lettre && lettre.date === aujourdhui() && !suite) { voixEnAttente = false; lireLettre(bouton); return; }
+  if (!('speechSynthesis' in window)) { bouton.textContent = 'Lecture indisponible sur cet appareil'; return; }
   if (suite) texte = texte.split('\n').slice(1).join('\n'); // la salutation a déjà été dite
   // On découpe par phrases : certains téléphones coupent les textes longs.
   const phrases = texte.replace(/%/g, ' pour cent').match(/[^.!?\n]+[.!?]?/g) || [];
   voixActive = true; bouton.textContent = '■ Arrêter la lecture'; garderEcran();
   phrases.forEach((p, i) => {
-    const u = new SpeechSynthesisUtterance(p.trim()); u.lang = 'fr-FR'; u.rate = 1;
-    const choisie = choisirVoix(); if (choisie) { u.voice = choisie; u.lang = choisie.lang || 'fr-FR'; }
+    const u = enonce(p);
     if (i === phrases.length - 1) u.onend = () => { if (!voixEnAttente) { voixActive = false; libererEcran(); bouton.textContent = '✧ Écouter le hibou'; } };
     speechSynthesis.speak(u);
   });
