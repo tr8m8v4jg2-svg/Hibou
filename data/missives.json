@@ -1,64 +1,89 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "exemple": false,
  "themes": {
-  "economie": {
-   "bref": "Dernière séance de l'année écourtée à Paris, avec une clôture à 14 heures. Les marchés misent sur une nouvelle hausse des taux américains dès janvier.",
-   "texte": "Ce jeudi 31 décembre, la Bourse de Paris ne cote que la matinée : la séance s'arrête à 14 heures, comme chaque dernier jour de l'année. Les volumes devraient rester très faibles.\nCôté américain, la réunion des 8 et 9 décembre de la Réserve fédérale s'était conclue par un vote unanime, douze voix contre zéro, pour porter ses taux directeurs entre 4 et 4,25 pour cent. C'était la deuxième hausse de l'année, après celle du 16 septembre. Selon un relevé des marchés à terme du 21 décembre, les investisseurs estimaient à environ 83 pour cent la probabilité d'une nouvelle hausse dès janvier. À Wall Street, le S&P 500 a fini lundi en baisse pour la deuxième séance d'affilée, autour de 7 393 points.",
-   "analyse": "Une banque centrale qui remonte ses taux alors que les marchés anticipent un troisième tour de vis en janvier, c'est le signe que l'inflation américaine ne cède pas. Pour l'Europe, cela maintient un dollar ferme et un coût du crédit élevé, deux freins pour l'investissement industriel. Pour un secteur comme l'automobile, très dépendant du financement des achats, des taux durablement hauts pèsent sur les commandes des particuliers comme sur les flottes d'entreprise. La séance écourtée d'aujourd'hui ne dira pas grand-chose : le vrai rendez-vous sera la reprise du 4 janvier, avec un marché qui devra digérer la politique monétaire américaine.",
+  "geopolitique": {
+   "bref": "La trêve du Nouvel An entre l'Ukraine et la Russie est entrée en vigueur et tenait cette nuit, prévue jusqu'au 2 janvier. Elle reste jugée fragile.",
+   "texte": "La trêve annoncée pour les fêtes est désormais en place entre l'Ukraine et la Russie. Les agences la décrivent en vigueur depuis la soirée du 31 décembre, avec un cessez-le-feu censé durer jusqu'au 2 janvier.\nSon entrée en vigueur a été précédée de frappes, et les premiers comptes rendus de la nuit du Nouvel An indiquent qu'elle tenait pour l'instant. Les commentateurs parlent cependant d'une pause fragile, accueillie sans euphorie côté ukrainien, et rien n'indique à ce stade qu'elle ouvrira sur une négociation plus large.",
+   "analyse": "Une trêve de quarante-huit heures ne change pas le rapport de force sur le terrain. Son intérêt est surtout de tester la capacité des deux camps à tenir un engagement, même court. Le vrai signal viendra après le 2 janvier : reprise immédiate des frappes massives, ou prolongation discrète. C'est ce qu'il faudra regarder ce week-end.",
    "sources": [
     {
-     "nom": "Political.org",
-     "url": "https://political.org/2026/12/26/federal-reserve-minutes-dominate-holiday-shortened-week-as-markets-assess-inflation-fight/"
+     "nom": "France 24",
+     "url": "https://www.france24.com/fr/info-en-continu/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie"
+    },
+    {
+     "nom": "Europe 1",
+     "url": "https://www.europe1.fr/international/la-treve-de-nouvel-an-en-vigueur-entre-lukraine-et-la-russie-1266607"
+    },
+    {
+     "nom": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428"
+    },
+    {
+     "nom": "Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/fragile-treve-de-nouvel-an-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
+    }
+   ]
+  },
+  "economie": {
+   "bref": "Le CAC 40 termine 2026 sur une hausse de seulement 2,80 pour cent, loin derrière les actions européennes, qui gagnent près de 12 pour cent.",
+   "texte": "La Bourse de Paris a bouclé l'année 2026 sur un gain modeste : le CAC 40 progresse de 2,80 pour cent sur douze mois, et de 6,15 pour cent en comptant les dividendes réinvestis. La dernière séance, écourtée, s'est finie dans le rouge.\nParis reste ainsi à la traîne : l'ensemble des actions européennes affiche une progression proche de 12 pour cent sur l'année.\nLes écarts entre valeurs ont été énormes. Soitec s'envole de 375 pour cent et STMicroelectronics de 86 pour cent, portés par les semi-conducteurs.",
+   "analyse": "L'écart entre Paris et le reste de l'Europe tient surtout à la composition de l'indice : le CAC 40 pèse lourd dans le luxe et l'automobile, deux secteurs chahutés cette année, alors que les grands gagnants sont venus des semi-conducteurs. Les dividendes ont plus que doublé le rendement de l'indice, un rappel utile : sur une année terne, c'est la distribution qui fait l'essentiel du gain de l'épargnant.",
+   "sources": [
+    {
+     "nom": "Boursedirect, AFP",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-l-annee-2026-en-modeste-hausse-et-a-la-traine-a-l-echelle-mondiale-afp-2bf28bf663db16f5ebb3457815e003c2399270af"
+    },
+    {
+     "nom": "France Épargne",
+     "url": "https://www.france-epargne.fr/news/cac-40-paris-gagne-moins-de-3-en-2026-contre-pres-de-12-pour-les-actions-europeennes"
+    },
+    {
+     "nom": "Le Conseil Patrimoine",
+     "url": "https://www.leconseilpatrimoine.fr/actualites/cac-40-bilan-2026-classement-40-valeurs/"
+    },
+    {
+     "nom": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
     }
    ]
   },
   "stellantis": {
-   "bref": "Stellantis a fini lundi lanterne rouge du CAC 40, en recul de 2,18 pour cent à 2,91 euros, sur fond de tensions commerciales entre Washington et Pékin.",
-   "texte": "Lors de la séance de lundi 28 décembre à Paris, Stellantis a été la plus forte baisse du CAC 40 : moins 2,18 pour cent, à 2,91 euros. Renault a aussi reculé, de 1,03 pour cent, à 28,90 euros.\nEn cause, selon Idéal Investisseur, l'inquiétude autour du commerce mondial : la loi américaine qui durcit les licences d'exportation de puces et d'équipements d'intelligence artificielle vers la Chine entrera en vigueur le 1er janvier, Donald Trump l'ayant laissée passer sans la signer. Pékin a dénoncé le texte et menace de contre-mesures.",
-   "analyse": "Sous les 3 euros, l'action Stellantis évolue à des niveaux très bas, ce qui montre à quel point le marché doute du redressement avant les résultats annuels. La chute de lundi tient moins au groupe lui-même qu'au risque de représailles chinoises : les constructeurs européens dépendent de la Chine pour une partie de leurs composants électroniques et de leurs batteries, et toute escalade peut perturber les approvisionnements. Renault, moins exposé aux États-Unis, a reculé deux fois moins, ce qui illustre la sensibilité particulière de Stellantis à la relation commerciale entre Washington et Pékin.",
+   "bref": "Sur l'ensemble de 2026, l'action Stellantis a perdu 69 pour cent, la pire performance du CAC 40.",
+   "texte": "Le bilan boursier de l'année est sévère pour Stellantis : son action a chuté de 69 pour cent en 2026, ce qui en fait la plus forte baisse du CAC 40.\nLa presse belge résume l'humeur du moment d'une formule sans détour, « Rien ne va plus chez Stellantis », et plusieurs médias spécialisés dressent déjà la liste des chantiers qui attendent le groupe en 2027.",
+   "analyse": "Perdre plus des deux tiers de sa valeur en un an place le groupe dans une position délicate face aux investisseurs : chaque annonce de 2027, à commencer par les ventes annuelles et les résultats, sera lue comme un test de crédibilité du redressement. Pour les salariés et les sous-traitants, la question concrète est celle des volumes de production et des plans d'économies qui pourraient suivre.",
    "sources": [
     {
      "nom": "Idéal Investisseur",
-     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/cac-40-les-banques-et-le-petrole-maintiennent-paris-a-flot-en-fin-d-apres-midi-l-auto-decroche-34346.html"
+     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/bourse-280-pour-le-cac-40-375-pour-soitec-69-pour-stellantis-les-grands-ecarts-de-2026-34380.html"
+    },
+    {
+     "nom": "La Libre",
+     "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/31/rien-ne-va-plus-chez-stellantis-KTVOTD57CVALNJZ5BSDYO64GMU/"
+    },
+    {
+     "nom": "Ecoloauto",
+     "url": "https://ecoloauto.com/stellantis-voici-ce-qui-nous-attend-en-2027/"
     }
    ]
   },
-  "jeux-video": {
-   "bref": "Hideaki Itsuno, le réalisateur de Devil May Cry, espère dévoiler en 2027 le premier jeu de son nouveau studio. Sur ordinateur, un mod ajoute la coopération en écran partagé au premier Dead Rising.",
-   "texte": "Hideaki Itsuno, connu pour la série Devil May Cry, dit espérer annoncer en 2027 le premier jeu d'action de LightSpeed Japan Studio, qu'il a rejoint.\nSur ordinateur, des passionnés ont publié un mod qui ajoute la coopération en écran partagé au Dead Rising original de 2006. Il propose 91 personnages pour le second joueur, 50 pour cent de zombies en plus, et laisse 90 secondes pour relever un partenaire à terre.",
+  "auto-marche": {
+   "bref": "Selon la PFA, les ventes de voitures neuves en France sont en hausse en décembre et sur l'ensemble de 2026, dopées par les achats faits avant le durcissement du malus.",
+   "texte": "La filière automobile a publié cette nuit ses chiffres de décembre. D'après la PFA, les immatriculations de voitures neuves progressent sur le mois et terminent aussi l'année 2026 en hausse.\nPlusieurs titres spécialisés parlent d'un mois de décembre record, gonflé par les clients qui ont voulu immatriculer avant l'entrée en vigueur du nouveau barème de malus.\nLe détail par marque, par énergie et par canal de vente n'a pas pu être vérifié ce matin ; il sera à regarder dans la publication complète.",
+   "analyse": "Un mois de décembre tiré par un effet d'anticipation fiscale gonfle mécaniquement les volumes, et se paie souvent en janvier et février par un trou d'air. La répartition entre particuliers, sociétés et ventes tactiques, ainsi que la comparaison à nombre de jours ouvrés égal, diront si la hausse vient d'une vraie demande ou d'immatriculations poussées en fin d'année pour les objectifs.",
    "sources": [
     {
-     "nom": "GamesHub",
-     "url": "https://www.gameshub.com/keyword/pupperazzi"
+     "nom": "Boursorama, Reuters",
+     "url": "https://www.boursorama.com/bourse/actualites/france-les-ventes-de-voitures-neuves-en-hausse-en-decembre-et-sur-l-annee-2026-pfa-d56d37d4fe04a2d0e94733e055aadfea"
+    },
+    {
+     "nom": "Mes4roues",
+     "url": "https://www.mes4roues.fr/ventes-de-voitures-neuves-decembre-2026-vire-au-record-en-france-juste-avant-le-malus-2027/"
     }
    ]
   }
  },
- "local": {
-  "vesoul": {
-   "titre": "Vesoul et environs",
-   "communes": [
-    "vesoul",
-    "chariez",
-    "noidans-les-vesoul",
-    "vaivre-et-montoille",
-    "navenne",
-    "quincey",
-    "pusey",
-    "echenoz-la-meline",
-    "frotey-les-vesoul"
-   ],
-   "bref": "Un habitant de Vesoul a lancé VESUGO, une application gratuite qui montre en temps réel la position des bus du réseau Moova.",
-   "texte": "Un Vésulien a mis en ligne ce mois-ci une application gratuite baptisée VESUGO. Elle affiche en temps réel l'emplacement des bus du réseau Moova, qui dessert l'agglomération de Vesoul. Pratique pour savoir s'il faut presser le pas ou si l'on a le temps à l'arrêt, surtout par temps de pluie.",
-   "sources": [
-    {
-     "nom": "macommune.info",
-     "url": "https://www.macommune.info/actualite/vesoul"
-    }
-   ]
-  }
- },
- "bonneNouvelle": "L'entreprise Abéo, installée à Rioz en Haute-Saône, a été retenue comme équipementier des Jeux olympiques de Los Angeles 2028.",
- "formule": "Que cette dernière journée de l'année range vos soucis au grenier et vous laisse les bras libres pour accueillir ce qui vient."
+ "local": {},
+ "bonneNouvelle": "Les pensions de retraite sont revalorisées à partir de janvier 2027.",
+ "formule": "Voici une année toute neuve, encore pliée comme une carte : dépliez-la doucement, elle vous réserve de jolis chemins."
 }
