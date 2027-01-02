@@ -1,89 +1,49 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "exemple": false,
  "themes": {
   "geopolitique": {
-   "bref": "La trêve du Nouvel An entre l'Ukraine et la Russie est entrée en vigueur et tenait cette nuit, prévue jusqu'au 2 janvier. Elle reste jugée fragile.",
-   "texte": "La trêve annoncée pour les fêtes est désormais en place entre l'Ukraine et la Russie. Les agences la décrivent en vigueur depuis la soirée du 31 décembre, avec un cessez-le-feu censé durer jusqu'au 2 janvier.\nSon entrée en vigueur a été précédée de frappes, et les premiers comptes rendus de la nuit du Nouvel An indiquent qu'elle tenait pour l'instant. Les commentateurs parlent cependant d'une pause fragile, accueillie sans euphorie côté ukrainien, et rien n'indique à ce stade qu'elle ouvrira sur une négociation plus large.",
-   "analyse": "Une trêve de quarante-huit heures ne change pas le rapport de force sur le terrain. Son intérêt est surtout de tester la capacité des deux camps à tenir un engagement, même court. Le vrai signal viendra après le 2 janvier : reprise immédiate des frappes massives, ou prolongation discrète. C'est ce qu'il faudra regarder ce week-end.",
+   "bref": "La trêve de Nouvel An s'est achevée vendredi soir, chaque camp accusant l'autre de milliers de violations ; Kiev compte 16 civils tués. Une nouvelle pause est prévue pour le Noël orthodoxe.",
+   "texte": "La deuxième trêve de fin d'année entre l'Ukraine et la Russie a pris fin vendredi soir, à 21 h 01 heure de Greenwich. Quelques secondes avant l'échéance, une alerte aérienne a retenti à Kiev avant d'être levée quelques minutes plus tard.\nChaque camp accuse l'autre de l'avoir violée. Moscou parle de plus de 4 000 violations ukrainiennes, surtout des attaques de drones. L'état-major ukrainien en compte près de 9 800 côté russe, dont plus de 8 000 frappes de drones et 92 assauts, et fait état de 16 civils tués et 44 blessés. Selon Kiev, aucun missile ni aucune bombe aérienne n'ont toutefois été utilisés. Ces chiffres n'ont pas été vérifiés de façon indépendante.\nDans son discours du Nouvel An, Volodymyr Zelensky a comparé son pays à une lionne blessée et souhaité que 2027 accélère l'entrée dans l'Union européenne. Il s'est entretenu vendredi avec le président lituanien, dont le pays prend la présidence tournante du Conseil de l'Union. Le discours de Vladimir Poutine est resté bref et convenu.\nUne troisième pause est prévue autour du Noël orthodoxe, le 7 janvier. Sur le fond, les pourparlers menés sous l'égide américaine n'ont abouti qu'à des échanges de prisonniers, Moscou exigeant toujours le retrait ukrainien de la région de Donetsk.",
+   "analyse": "Le bilan de cette trêve tient surtout à sa nature : une pause des frappes à longue portée, pas un arrêt des combats. Les deux camps publient des décomptes de violations très éloignés, qui servent autant à la communication qu'à la mesure. Le point notable, selon Kiev, est l'absence de missiles et de bombes aériennes pendant quarante-huit heures. D'après les données de l'Institut pour l'étude de la guerre reprises par l'AFP, l'armée russe a très peu progressé en 2026 : le front est figé, et c'est la question du Donbass qui bloque tout accord plus large.",
    "sources": [
     {
-     "nom": "France 24",
-     "url": "https://www.france24.com/fr/info-en-continu/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie"
+     "nom": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/treve-de-nouvel-an-fragile-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
     },
     {
-     "nom": "Europe 1",
-     "url": "https://www.europe1.fr/international/la-treve-de-nouvel-an-en-vigueur-entre-lukraine-et-la-russie-1266607"
-    },
-    {
-     "nom": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428"
-    },
-    {
-     "nom": "Boursorama",
-     "url": "https://www.boursorama.com/actualite-economique/actualites/fragile-treve-de-nouvel-an-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
-    }
-   ]
-  },
-  "economie": {
-   "bref": "Le CAC 40 termine 2026 sur une hausse de seulement 2,80 pour cent, loin derrière les actions européennes, qui gagnent près de 12 pour cent.",
-   "texte": "La Bourse de Paris a bouclé l'année 2026 sur un gain modeste : le CAC 40 progresse de 2,80 pour cent sur douze mois, et de 6,15 pour cent en comptant les dividendes réinvestis. La dernière séance, écourtée, s'est finie dans le rouge.\nParis reste ainsi à la traîne : l'ensemble des actions européennes affiche une progression proche de 12 pour cent sur l'année.\nLes écarts entre valeurs ont été énormes. Soitec s'envole de 375 pour cent et STMicroelectronics de 86 pour cent, portés par les semi-conducteurs.",
-   "analyse": "L'écart entre Paris et le reste de l'Europe tient surtout à la composition de l'indice : le CAC 40 pèse lourd dans le luxe et l'automobile, deux secteurs chahutés cette année, alors que les grands gagnants sont venus des semi-conducteurs. Les dividendes ont plus que doublé le rendement de l'indice, un rappel utile : sur une année terne, c'est la distribution qui fait l'essentiel du gain de l'épargnant.",
-   "sources": [
-    {
-     "nom": "Boursedirect, AFP",
-     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-l-annee-2026-en-modeste-hausse-et-a-la-traine-a-l-echelle-mondiale-afp-2bf28bf663db16f5ebb3457815e003c2399270af"
-    },
-    {
-     "nom": "France Épargne",
-     "url": "https://www.france-epargne.fr/news/cac-40-paris-gagne-moins-de-3-en-2026-contre-pres-de-12-pour-les-actions-europeennes"
-    },
-    {
-     "nom": "Le Conseil Patrimoine",
-     "url": "https://www.leconseilpatrimoine.fr/actualites/cac-40-bilan-2026-classement-40-valeurs/"
-    },
-    {
-     "nom": "MoneyVox",
-     "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
-    }
-   ]
-  },
-  "stellantis": {
-   "bref": "Sur l'ensemble de 2026, l'action Stellantis a perdu 69 pour cent, la pire performance du CAC 40.",
-   "texte": "Le bilan boursier de l'année est sévère pour Stellantis : son action a chuté de 69 pour cent en 2026, ce qui en fait la plus forte baisse du CAC 40.\nLa presse belge résume l'humeur du moment d'une formule sans détour, « Rien ne va plus chez Stellantis », et plusieurs médias spécialisés dressent déjà la liste des chantiers qui attendent le groupe en 2027.",
-   "analyse": "Perdre plus des deux tiers de sa valeur en un an place le groupe dans une position délicate face aux investisseurs : chaque annonce de 2027, à commencer par les ventes annuelles et les résultats, sera lue comme un test de crédibilité du redressement. Pour les salariés et les sous-traitants, la question concrète est celle des volumes de production et des plans d'économies qui pourraient suivre.",
-   "sources": [
-    {
-     "nom": "Idéal Investisseur",
-     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/bourse-280-pour-le-cac-40-375-pour-soitec-69-pour-stellantis-les-grands-ecarts-de-2026-34380.html"
-    },
-    {
-     "nom": "La Libre",
-     "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/31/rien-ne-va-plus-chez-stellantis-KTVOTD57CVALNJZ5BSDYO64GMU/"
-    },
-    {
-     "nom": "Ecoloauto",
-     "url": "https://ecoloauto.com/stellantis-voici-ce-qui-nous-attend-en-2027/"
+     "nom": "Le Grand Continent",
+     "url": "https://legrandcontinent.eu/fr/2026/12/30/en-ukraine-les-cessez-le-feu-de-fin-dannee-favorisent-la-russie/"
     }
    ]
   },
   "auto-marche": {
-   "bref": "Selon la PFA, les ventes de voitures neuves en France sont en hausse en décembre et sur l'ensemble de 2026, dopées par les achats faits avant le durcissement du malus.",
-   "texte": "La filière automobile a publié cette nuit ses chiffres de décembre. D'après la PFA, les immatriculations de voitures neuves progressent sur le mois et terminent aussi l'année 2026 en hausse.\nPlusieurs titres spécialisés parlent d'un mois de décembre record, gonflé par les clients qui ont voulu immatriculer avant l'entrée en vigueur du nouveau barème de malus.\nLe détail par marque, par énergie et par canal de vente n'a pas pu être vérifié ce matin ; il sera à regarder dans la publication complète.",
-   "analyse": "Un mois de décembre tiré par un effet d'anticipation fiscale gonfle mécaniquement les volumes, et se paie souvent en janvier et février par un trou d'air. La répartition entre particuliers, sociétés et ventes tactiques, ainsi que la comparaison à nombre de jours ouvrés égal, diront si la hausse vient d'une vraie demande ou d'immatriculations poussées en fin d'année pour les objectifs.",
+   "bref": "Décembre a compté 204 597 immatriculations, plus 18 pour cent, portées par les particuliers ; l'année 2026 finit à 1,74 million de voitures, plus 7 pour cent.",
+   "texte": "Les chiffres détaillés de décembre sont tombés. Selon AAA Data, 204 597 voitures neuves ont été immatriculées le mois dernier en France, 18 pour cent de plus qu'en décembre 2025. Sur l'année, le marché atteint 1 739 058 voitures, contre 1 632 137 en 2025, soit une hausse de 7 pour cent.\nCe sont les particuliers qui tirent le marché : 111 406 immatriculations en décembre, en hausse de 32 pour cent, soit 54 pour cent du total. Les sociétés hors secteur automobile reculent au contraire de 8 pour cent, à 24 448 voitures.\nL'électrique fait jeu égal avec l'hybride en décembre : 87 092 voitures électriques, soit 43 pour cent du marché, contre 88 367 hybrides. Chez les particuliers, l'électrique a plus que doublé et pèse 52 pour cent de leurs achats. Sur toute l'année, 607 155 électriques ont été vendues, en hausse de 86 pour cent, pour une part de 35 pour cent contre 20 pour cent en 2025.\nLe marché de l'occasion, lui, recule : 393 375 transactions en décembre, moins 13 pour cent, et un peu plus de 5,1 millions sur l'année, moins 5 pour cent.",
+   "analyse": "En décortiquant décembre : particuliers et sociétés hors automobile totalisent environ 135 850 voitures. Il reste donc près de 68 700 immatriculations, environ un tiers du marché, pour les loueurs courte durée, les ventes tactiques et le commerce automobile : un volume élevé. La publication d'AAA Data ne donne ni le détail des ventes tactiques ni la comparaison à nombre de jours ouvrés égal ; il faudra attendre le détail par canal pour savoir quelle part relève des ventes tactiques. En novembre, à jours ouvrés égaux, la hausse n'était que de 7,3 pour cent contre 13 pour cent en brut, ce qui invite à la prudence sur les 18 pour cent de décembre. Le basculement vers l'électrique chez les particuliers, à plus d'une voiture sur deux, est en revanche un changement de fond. Le risque pour janvier : un trou d'air après ce mois dopé.",
    "sources": [
     {
-     "nom": "Boursorama, Reuters",
-     "url": "https://www.boursorama.com/bourse/actualites/france-les-ventes-de-voitures-neuves-en-hausse-en-decembre-et-sur-l-annee-2026-pfa-d56d37d4fe04a2d0e94733e055aadfea"
+     "nom": "Auto Infos",
+     "url": "https://www.auto-infos.fr/article/automobile-un-mois-de-decembre-a-18-porte-la-croissance-du-marche-francais-a-7-en-2026.295004"
     },
     {
-     "nom": "Mes4roues",
-     "url": "https://www.mes4roues.fr/ventes-de-voitures-neuves-decembre-2026-vire-au-record-en-france-juste-avant-le-malus-2027/"
+     "nom": "Auto Infos (novembre)",
+     "url": "https://www.auto-infos.fr/article/automobile-les-particuliers-reprennent-le-pouvoir-sur-le-marche-francais.294646"
+    }
+   ]
+  },
+  "jeux-video": {
+   "bref": "Janvier réserve Stranger Than Heaven le 15, Titan Quest II le 19, puis Until Dawn 2 et Tropico 7 le 28.",
+   "texte": "Le mois de janvier s'annonce chargé pour les joueurs. Le 15 janvier sort Stranger Than Heaven, le nouveau jeu du studio RGG, sur PC, PlayStation 5 et Xbox Series. Le 19, c'est au tour de Titan Quest II, jeu de rôle et d'action de Grimlore Games, sur les mêmes plateformes.\nLa fin du mois est la plus dense : le 28 janvier arrivent Until Dawn 2, exclusivité PlayStation 5 développée par Firesprite, Tropico 7, jeu de gestion disponible aussi sur Switch 2, et Witchbrook, un jeu de vie à la campagne teinté de magie. Les éditeurs préviennent que certaines dates peuvent encore bouger.",
+   "sources": [
+    {
+     "nom": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/guides/239440-video-game-releases-in-january-2027-the-schedule-of-new-titles-on-pc-and-consoles"
     }
    ]
   }
  },
  "local": {},
- "bonneNouvelle": "Les pensions de retraite sont revalorisées à partir de janvier 2027.",
- "formule": "Voici une année toute neuve, encore pliée comme une carte : dépliez-la doucement, elle vous réserve de jolis chemins."
+ "bonneNouvelle": "Depuis le 1er janvier, le nouveau calcul du diagnostic de performance énergétique peut faire gagner une meilleure note à de nombreux logements chauffés à l'électricité.",
+ "formule": "Ce samedi est une page blanche posée sur la table : prenez votre temps, la plus belle écriture est celle qu'on trace sans se presser."
 }
